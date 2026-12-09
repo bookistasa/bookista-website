@@ -1,39 +1,26 @@
 import * as React from 'react'
 import { render } from '@react-email/render'
-import { GatewayError, streamResponse, transcribeAudio } from '@lovable.dev/ai-gateway'
+import { AwsAiError, generateText, sendEmail, transcribeAudioFile } from '@/lib/aws.server'
 import { supabaseAdmin } from '@/integrations/supabase/client.server'
 import type { Database, Json } from '@/integrations/supabase/types'
 import { TEMPLATES } from '@/lib/email-templates/registry'
 import { isNearlyUnchanged, normalizeFeedback, type FeedbackInput } from '@/lib/feedback-schema'
 
-const SITE_NAME = 'Bookista'
-const SENDER_DOMAIN = 'notify.bookista.sa'
-const FROM_DOMAIN = 'notify.bookista.sa'
 const TEMPLATE_NAME = 'client-feedback'
 
 export type AiFailure = 'credits' | 'busy' | 'empty' | 'failed'
 export type AiResult = { ok: true; text: string } | { ok: false; reason: AiFailure }
 
 function aiFailure(error: unknown, what: string): AiResult {
-  if (error instanceof GatewayError) {
-    console.error(`[feedback] ${what} failed`, error.code, error.httpStatus, error.ids)
-    if (error.httpStatus === 402) return { ok: false, reason: 'credits' }
-    if (error.httpStatus === 429) return { ok: false, reason: 'busy' }
-  } else {
-    console.error(`[feedback] ${what} failed`, error)
-  }
+  console.error(`[feedback] ${what} failed`, error instanceof Error ? error.message : error)
+  if (error instanceof AwsAiError && error.kind === 'busy') return { ok: false, reason: 'busy' }
   return { ok: false, reason: 'failed' }
 }
 
 /** Speech to text. No language is passed so Arabic and English are detected automatically. */
 export async function transcribeFeedbackAudio(file: Blob): Promise<AiResult> {
   try {
-    const result = await transcribeAudio({
-      model: 'openai/gpt-transcribe',
-      file,
-      keywords: ['Bookista', 'بوكيستا'],
-    })
-    const text = (typeof result === 'string' ? result : result.text).trim()
+    const text = await transcribeAudioFile(file)
     return text ? { ok: true, text } : { ok: false, reason: 'empty' }
   } catch (error) {
     return aiFailure(error, 'transcription')
@@ -65,18 +52,7 @@ const POLISH_RETRY_INSTRUCTIONS = [
 ].join(' ')
 
 async function runPolish(text: string, instructions: string): Promise<string> {
-  // Streamed and read to the end on the server, with no time limit, so long answers finish.
-  const stream = await streamResponse({
-    model: 'openai/gpt-6-astra',
-    instructions,
-    input: text,
-    reasoning: { effort: 'medium' },
-  })
-  let out = ''
-  for await (const event of stream) {
-    if (event.type === 'response.output_text.delta') out += event.delta
-  }
-  return out.trim()
+  return generateText(instructions, text)
 }
 
 export async function polishFeedbackText(text: string): Promise<AiResult> {
@@ -93,69 +69,14 @@ export async function polishFeedbackText(text: string): Promise<AiResult> {
   }
 }
 
-async function unsubscribeTokenFor(recipient: string): Promise<string> {
-  const { data: existing } = await supabaseAdmin
-    .from('email_unsubscribe_tokens')
-    .select('token')
-    .eq('email', recipient)
-    .maybeSingle()
-  if (existing?.token) return existing.token
-  const token = crypto.randomUUID().replace(/-/g, '') + crypto.randomUUID().replace(/-/g, '')
-  const { data: inserted } = await supabaseAdmin
-    .from('email_unsubscribe_tokens')
-    .insert({ email: recipient, token })
-    .select('token')
-    .single()
-  return inserted?.token ?? token
-}
-
-async function notifyOwner(id: string, data: FeedbackInput): Promise<boolean> {
+async function notifyOwner(data: FeedbackInput): Promise<boolean> {
   const template = TEMPLATES[TEMPLATE_NAME]
   if (!template) return false
-  const recipient = template.to || 'info@bookista.sa'
-  const messageId = `${TEMPLATE_NAME}-${id}`
   const element = React.createElement(template.component, data)
   const html = await render(element)
   const text = await render(element, { plainText: true })
   const subject = typeof template.subject === 'function' ? template.subject(data) : template.subject
-  const unsubscribeToken = await unsubscribeTokenFor(recipient)
-
-  await supabaseAdmin.from('email_send_log').insert({
-    message_id: messageId,
-    template_name: TEMPLATE_NAME,
-    recipient_email: recipient,
-    status: 'pending',
-  })
-
-  const { error } = await supabaseAdmin.rpc('enqueue_email', {
-    queue_name: 'transactional_emails',
-    payload: {
-      message_id: messageId,
-      to: recipient,
-      from: `${SITE_NAME} <noreply@${FROM_DOMAIN}>`,
-      sender_domain: SENDER_DOMAIN,
-      subject,
-      html,
-      text,
-      purpose: 'transactional',
-      label: TEMPLATE_NAME,
-      idempotency_key: messageId,
-      unsubscribe_token: unsubscribeToken,
-      queued_at: new Date().toISOString(),
-    },
-  })
-  if (error) {
-    console.error('[feedback] failed to enqueue notification', error)
-    await supabaseAdmin.from('email_send_log').insert({
-      message_id: messageId,
-      template_name: TEMPLATE_NAME,
-      recipient_email: recipient,
-      status: 'failed',
-      error_message: 'enqueue failed',
-    })
-    return false
-  }
-  return true
+  return sendEmail({ to: template.to || 'info@bookista.sa', subject, html, text })
 }
 
 type FeedbackRow = Database['public']['Tables']['client_feedback']['Row']
@@ -269,7 +190,7 @@ export async function saveFeedback(input: FeedbackInput): Promise<{ ok: boolean 
     return { ok: false }
   }
   // The answer is already stored; integration problems must not lose it or fail the submission.
-  const [notification, sheet] = await Promise.allSettled([notifyOwner(row.id, data), pushToSheet(row)])
+  const [notification, sheet] = await Promise.allSettled([notifyOwner(data), pushToSheet(row)])
   if (notification.status === 'rejected') console.error('[feedback] notification error', notification.reason)
   if (sheet.status === 'rejected') console.error('[feedback] sheet webhook error', sheet.reason)
   return { ok: true }

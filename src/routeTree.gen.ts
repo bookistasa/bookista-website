@@ -16,15 +16,9 @@ import { Route as FeedbackRouteImport } from './routes/feedback'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as RequestAProjectRouteImport } from './routes/request-a-project'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as UnsubscribeRouteImport } from './routes/unsubscribe'
 import { Route as ArEmployeeRecognitionCampaignsRouteImport } from './routes/ar.employee-recognition-campaigns'
-import { Route as EmailUnsubscribeRouteImport } from './routes/email/unsubscribe'
 import { Route as EnEmployeeRecognitionCampaignsRouteImport } from './routes/en_.employee-recognition-campaigns'
 import { Route as ApiPublicProjectRequestRouteImport } from './routes/api/public/project-request'
-import { Route as LovableEmailSuppressionRouteImport } from './routes/lovable/email/suppression'
-import { Route as LovableEmailQueueProcessRouteImport } from './routes/lovable/email/queue/process'
-import { Route as LovableEmailTransactionalPreviewRouteImport } from './routes/lovable/email/transactional/preview'
-import { Route as LovableEmailTransactionalSendRouteImport } from './routes/lovable/email/transactional/send'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -62,22 +56,12 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
-const UnsubscribeRoute = UnsubscribeRouteImport.update({
-  id: '/unsubscribe',
-  path: '/unsubscribe',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ArEmployeeRecognitionCampaignsRoute =
   ArEmployeeRecognitionCampaignsRouteImport.update({
     id: '/ar/employee-recognition-campaigns',
     path: '/ar/employee-recognition-campaigns',
     getParentRoute: () => rootRouteImport,
   } as any)
-const EmailUnsubscribeRoute = EmailUnsubscribeRouteImport.update({
-  id: '/email/unsubscribe',
-  path: '/email/unsubscribe',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const EnEmployeeRecognitionCampaignsRoute =
   EnEmployeeRecognitionCampaignsRouteImport.update({
     id: '/en_/employee-recognition-campaigns',
@@ -89,29 +73,6 @@ const ApiPublicProjectRequestRoute = ApiPublicProjectRequestRouteImport.update({
   path: '/api/public/project-request',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LovableEmailSuppressionRoute = LovableEmailSuppressionRouteImport.update({
-  id: '/lovable/email/suppression',
-  path: '/lovable/email/suppression',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LovableEmailQueueProcessRoute =
-  LovableEmailQueueProcessRouteImport.update({
-    id: '/lovable/email/queue/process',
-    path: '/lovable/email/queue/process',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const LovableEmailTransactionalPreviewRoute =
-  LovableEmailTransactionalPreviewRouteImport.update({
-    id: '/lovable/email/transactional/preview',
-    path: '/lovable/email/transactional/preview',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const LovableEmailTransactionalSendRoute =
-  LovableEmailTransactionalSendRouteImport.update({
-    id: '/lovable/email/transactional/send',
-    path: '/lovable/email/transactional/send',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -121,15 +82,9 @@ export interface FileRoutesByFullPath {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/request-a-project': typeof RequestAProjectRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/unsubscribe': typeof UnsubscribeRoute
   '/ar/employee-recognition-campaigns': typeof ArEmployeeRecognitionCampaignsRoute
-  '/email/unsubscribe': typeof EmailUnsubscribeRoute
   '/en/employee-recognition-campaigns': typeof EnEmployeeRecognitionCampaignsRoute
   '/api/public/project-request': typeof ApiPublicProjectRequestRoute
-  '/lovable/email/suppression': typeof LovableEmailSuppressionRoute
-  '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
-  '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
-  '/lovable/email/transactional/send': typeof LovableEmailTransactionalSendRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -139,15 +94,9 @@ export interface FileRoutesByTo {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/request-a-project': typeof RequestAProjectRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/unsubscribe': typeof UnsubscribeRoute
   '/ar/employee-recognition-campaigns': typeof ArEmployeeRecognitionCampaignsRoute
-  '/email/unsubscribe': typeof EmailUnsubscribeRoute
   '/en/employee-recognition-campaigns': typeof EnEmployeeRecognitionCampaignsRoute
   '/api/public/project-request': typeof ApiPublicProjectRequestRoute
-  '/lovable/email/suppression': typeof LovableEmailSuppressionRoute
-  '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
-  '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
-  '/lovable/email/transactional/send': typeof LovableEmailTransactionalSendRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -158,15 +107,9 @@ export interface FileRoutesById {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/request-a-project': typeof RequestAProjectRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/unsubscribe': typeof UnsubscribeRoute
   '/ar/employee-recognition-campaigns': typeof ArEmployeeRecognitionCampaignsRoute
-  '/email/unsubscribe': typeof EmailUnsubscribeRoute
   '/en_/employee-recognition-campaigns': typeof EnEmployeeRecognitionCampaignsRoute
   '/api/public/project-request': typeof ApiPublicProjectRequestRoute
-  '/lovable/email/suppression': typeof LovableEmailSuppressionRoute
-  '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
-  '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
-  '/lovable/email/transactional/send': typeof LovableEmailTransactionalSendRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -178,15 +121,9 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/request-a-project'
     | '/sitemap.xml'
-    | '/unsubscribe'
     | '/ar/employee-recognition-campaigns'
-    | '/email/unsubscribe'
     | '/en/employee-recognition-campaigns'
     | '/api/public/project-request'
-    | '/lovable/email/suppression'
-    | '/lovable/email/queue/process'
-    | '/lovable/email/transactional/preview'
-    | '/lovable/email/transactional/send'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -196,15 +133,9 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/request-a-project'
     | '/sitemap.xml'
-    | '/unsubscribe'
     | '/ar/employee-recognition-campaigns'
-    | '/email/unsubscribe'
     | '/en/employee-recognition-campaigns'
     | '/api/public/project-request'
-    | '/lovable/email/suppression'
-    | '/lovable/email/queue/process'
-    | '/lovable/email/transactional/preview'
-    | '/lovable/email/transactional/send'
   id:
     | '__root__'
     | '/'
@@ -214,15 +145,9 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/request-a-project'
     | '/sitemap.xml'
-    | '/unsubscribe'
     | '/ar/employee-recognition-campaigns'
-    | '/email/unsubscribe'
     | '/en_/employee-recognition-campaigns'
     | '/api/public/project-request'
-    | '/lovable/email/suppression'
-    | '/lovable/email/queue/process'
-    | '/lovable/email/transactional/preview'
-    | '/lovable/email/transactional/send'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -233,15 +158,9 @@ export interface RootRouteChildren {
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   RequestAProjectRoute: typeof RequestAProjectRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
-  UnsubscribeRoute: typeof UnsubscribeRoute
   ArEmployeeRecognitionCampaignsRoute: typeof ArEmployeeRecognitionCampaignsRoute
-  EmailUnsubscribeRoute: typeof EmailUnsubscribeRoute
   EnEmployeeRecognitionCampaignsRoute: typeof EnEmployeeRecognitionCampaignsRoute
   ApiPublicProjectRequestRoute: typeof ApiPublicProjectRequestRoute
-  LovableEmailSuppressionRoute: typeof LovableEmailSuppressionRoute
-  LovableEmailQueueProcessRoute: typeof LovableEmailQueueProcessRoute
-  LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
-  LovableEmailTransactionalSendRoute: typeof LovableEmailTransactionalSendRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -295,25 +214,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/unsubscribe': {
-      id: '/unsubscribe'
-      path: '/unsubscribe'
-      fullPath: '/unsubscribe'
-      preLoaderRoute: typeof UnsubscribeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/ar/employee-recognition-campaigns': {
       id: '/ar/employee-recognition-campaigns'
       path: '/ar/employee-recognition-campaigns'
       fullPath: '/ar/employee-recognition-campaigns'
       preLoaderRoute: typeof ArEmployeeRecognitionCampaignsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/email/unsubscribe': {
-      id: '/email/unsubscribe'
-      path: '/email/unsubscribe'
-      fullPath: '/email/unsubscribe'
-      preLoaderRoute: typeof EmailUnsubscribeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en_/employee-recognition-campaigns': {
@@ -330,34 +235,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiPublicProjectRequestRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/lovable/email/suppression': {
-      id: '/lovable/email/suppression'
-      path: '/lovable/email/suppression'
-      fullPath: '/lovable/email/suppression'
-      preLoaderRoute: typeof LovableEmailSuppressionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lovable/email/queue/process': {
-      id: '/lovable/email/queue/process'
-      path: '/lovable/email/queue/process'
-      fullPath: '/lovable/email/queue/process'
-      preLoaderRoute: typeof LovableEmailQueueProcessRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lovable/email/transactional/preview': {
-      id: '/lovable/email/transactional/preview'
-      path: '/lovable/email/transactional/preview'
-      fullPath: '/lovable/email/transactional/preview'
-      preLoaderRoute: typeof LovableEmailTransactionalPreviewRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lovable/email/transactional/send': {
-      id: '/lovable/email/transactional/send'
-      path: '/lovable/email/transactional/send'
-      fullPath: '/lovable/email/transactional/send'
-      preLoaderRoute: typeof LovableEmailTransactionalSendRouteImport
-      parentRoute: typeof rootRouteImport
-    }
   }
 }
 
@@ -370,15 +247,9 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   RequestAProjectRoute: RequestAProjectRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
-  UnsubscribeRoute: UnsubscribeRoute,
   ArEmployeeRecognitionCampaignsRoute: ArEmployeeRecognitionCampaignsRoute,
-  EmailUnsubscribeRoute: EmailUnsubscribeRoute,
   EnEmployeeRecognitionCampaignsRoute: EnEmployeeRecognitionCampaignsRoute,
   ApiPublicProjectRequestRoute: ApiPublicProjectRequestRoute,
-  LovableEmailSuppressionRoute: LovableEmailSuppressionRoute,
-  LovableEmailQueueProcessRoute: LovableEmailQueueProcessRoute,
-  LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,
-  LovableEmailTransactionalSendRoute: LovableEmailTransactionalSendRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

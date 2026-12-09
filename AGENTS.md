@@ -1,13 +1,16 @@
-<!-- LOVABLE:BEGIN -->
-> [!IMPORTANT]
-> This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
-> published git history — force pushing, or rebasing/amending/squashing commits
-> that are already pushed — as it rewrites history on Lovable's side and the
-> user will likely lose their project history.
->
-> Commits you push to the connected branch sync back to Lovable and show up in
-> the editor, so keep the branch in a working state.
-<!-- LOVABLE:END -->
+# bookista.sa
+
+Hosted on AWS Amplify Hosting (account "Bookista", region eu-west-3), built from the `main`
+branch of this repo. Every push to `main` publishes the site. Build settings are in
+`amplify.yml`; the server build target is Nitro's `aws_amplify` preset.
+
+- Database: Supabase project `bookista-website` (org "Bookista").
+- AI (feedback polish) uses Claude on Amazon Bedrock; voice notes use Amazon Transcribe;
+  notification emails use Amazon SES. See `src/lib/aws.server.ts`. AWS access comes from
+  the Amplify compute role, not from keys.
+- Server settings (Supabase keys, bucket name, sender) are Amplify environment variables
+  and are written into the server build by `vite.config.ts`. Never prefix secrets with VITE_.
+- Images and fonts live in `public/__l5e/assets-v1/...` (same paths the Lovable version used).
 
 - Display client logos in a static, wrapping layout with uniform slots so all brands remain visible without animation gaps in either language.
 - Mount consent and advertising measurement once in the root layout so all existing and future routes share privacy controls.
