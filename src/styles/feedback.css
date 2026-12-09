@@ -1,0 +1,136 @@
+/* Motion and glow for the client feedback page only. Colours come from the brand tokens in styles.css. */
+.fb-glow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.fb-glow::before,
+.fb-glow::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  animation: fb-drift 16s ease-in-out infinite alternate;
+}
+.fb-glow::before {
+  width: min(80vw, 620px);
+  aspect-ratio: 1;
+  top: -18%;
+  inset-inline-end: -16%;
+  background: color-mix(in oklab, var(--pink) 30%, transparent);
+}
+.fb-glow::after {
+  width: min(90vw, 720px);
+  aspect-ratio: 1;
+  bottom: -28%;
+  inset-inline-start: -22%;
+  background: color-mix(in oklab, var(--violet) 26%, transparent);
+  animation-delay: -6s;
+}
+.fb-glow[data-warm="true"]::before { background: color-mix(in oklab, var(--pink) 44%, transparent); }
+.fb-glow[data-warm="true"]::after { background: color-mix(in oklab, var(--violet) 38%, transparent); }
+@keyframes fb-drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(0, 6%, 0) scale(1.12); }
+}
+
+.fb-step { animation: fb-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes fb-in {
+  from { opacity: 0; transform: translate3d(var(--fb-x, 28px), 0, 0); }
+  to { opacity: 1; transform: none; }
+}
+
+.fb-progress { transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+
+.fb-chip { transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s, color 0.2s; }
+.fb-chip:active { transform: scale(0.9); }
+.fb-chip[aria-checked="true"] { transform: scale(1.12); }
+.fb-chip[aria-checked="true"]:active { transform: scale(1.02); }
+
+.fb-press { transition: transform 0.15s ease, filter 0.2s ease; }
+.fb-press:active { transform: scale(0.96); }
+
+.fb-fade { animation: fb-fade 0.35s ease both; }
+@keyframes fb-fade {
+  from { opacity: 0; transform: translate3d(0, 6px, 0); }
+  to { opacity: 1; transform: none; }
+}
+
+.fb-mic { position: relative; }
+.fb-mic[data-recording="true"]::before,
+.fb-mic[data-recording="true"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--pink);
+  animation: fb-ring 1.8s ease-out infinite;
+}
+.fb-mic[data-recording="true"]::after { border-color: var(--violet); animation-delay: 0.9s; }
+@keyframes fb-ring {
+  from { transform: scale(1); opacity: 0.7; }
+  to { transform: scale(1.75); opacity: 0; }
+}
+
+.fb-shimmer { position: relative; overflow: hidden; }
+.fb-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 20%, color-mix(in oklab, var(--violet) 28%, transparent) 50%, transparent 80%);
+  transform: translateX(-100%);
+  animation: fb-shimmer 1.2s linear infinite;
+}
+@keyframes fb-shimmer { to { transform: translateX(100%); } }
+
+/* Soft gradient flash on the answer box right after polishing. A colour fade only, so it also suits reduced motion. */
+.fb-flash { animation: fb-flash 1.6s ease-out both; }
+@keyframes fb-flash {
+  0%, 25% {
+    border-color: var(--pink);
+    background-image: linear-gradient(120deg, color-mix(in oklab, var(--pink) 16%, transparent), color-mix(in oklab, var(--violet) 16%, transparent));
+    box-shadow: 0 0 0 6px color-mix(in oklab, var(--magenta) 16%, transparent);
+  }
+  100% {
+    border-color: var(--haze);
+    background-image: linear-gradient(120deg, transparent, transparent);
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+.fb-pop { animation: fb-pop 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes fb-pop {
+  from { opacity: 0; transform: translate3d(0, 24px, 0) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+
+.fb-confetti { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.fb-confetti i {
+  position: absolute;
+  top: -6%;
+  width: 10px;
+  height: 18px;
+  border-radius: 999px;
+  opacity: 0;
+  animation: fb-fall 2.8s cubic-bezier(0.3, 0.6, 0.5, 1) forwards;
+}
+.fb-confetti i:nth-child(3n + 1) { background: var(--pink); }
+.fb-confetti i:nth-child(3n + 2) { background: var(--violet); }
+.fb-confetti i:nth-child(3n) { background: var(--magenta); width: 12px; height: 12px; }
+@keyframes fb-fall {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(0deg); }
+  10% { opacity: 1; }
+  100% { opacity: 0; transform: translate3d(var(--fb-sway, 0px), 105vh, 0) rotate(var(--fb-spin, 540deg)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fb-glow::before, .fb-glow::after, .fb-step, .fb-fade, .fb-pop, .fb-shimmer::after,
+  .fb-mic[data-recording="true"]::before, .fb-mic[data-recording="true"]::after {
+    animation: none;
+  }
+  .fb-chip, .fb-press, .fb-progress { transition: none; }
+  .fb-chip:active, .fb-press:active { transform: none; }
+  .fb-chip[aria-checked="true"] { transform: none; }
+  .fb-confetti { display: none; }
+}

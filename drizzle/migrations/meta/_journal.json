@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796737096356,
+      "tag": "0000_create_client_feedback",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796739372693,
+      "tag": "0001_create_integration_settings",
+      "breakpoints": true
+    }
+  ]
+}

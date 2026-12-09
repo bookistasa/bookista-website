@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /unsubscribe
+Disallow: /lovable/
+Disallow: /api/
+
+Sitemap: https://bookista.sa/sitemap.xml

@@ -1,0 +1,16 @@
+# Requested updates
+- [x] Make the shared consent popup more prominent without blocking browsing and verify both languages on phone and desktop.
+- [x] Request publishing of the verified consent popup to bookista.sa.
+- [x] Ask every visitor with a minimal bilingual bottom banner, equal Accept/Reject controls and permanent choice settings.
+- [x] Install isolated, consent-gated LinkedIn page tracking across all routes without form data or duplicate page events.
+- [x] Verify existing GA4, update privacy controls, and test navigation and withdrawal.
+- [x] Publish and verify live tracking after publishing permission and consent coverage are settled.
+- [x] Replace the three-office statistic with coverage of all major Saudi cities.
+- [x] Add the three supplied office addresses and new worldwide tagline in both languages.
+- [x] Verify the updated statistics and locations on phone and desktop.
+- [x] Add standalone English guide page at /employee-appreciation-programs-films-live-events with exact copy, tables, Article + FAQPage JSON-LD, sitemap entry, and footer link.
+- [x] Add bilingual employee recognition guide at /ar/employee-recognition-campaigns and /en/employee-recognition-campaigns with direct article-to-article header language switching, SSR HTML, Article JSON-LD, hreflang, sitemap entries, contextual service/project links, and localized inquiry CTA.
+- [x] Verify SSR HTML and desktop/mobile views for all new routes before committing.- [x] Add unlisted, noindex bilingual client feedback page at /feedback with voice-to-text, polish helper, stored answers and owner notification email.
+- [x] Feedback page v2: restore shared language settings, client-supplied Arabic copy, dialect-safe polish rules, stepper redesign with brand glow and motion.
+- [x] Fix polish returning near-identical text: testimonial rewrite rules, unchanged-text retry, post-polish highlight.
+- [x] Open referrals at scores 7–10, add bilingual upcoming-service chips with consistent stored values, and verify feedback tests and types.
