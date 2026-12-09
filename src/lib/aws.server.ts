@@ -15,7 +15,7 @@ import {
 const REGION = process.env.APP_AWS_REGION || 'eu-west-3'
 
 // Claude on Bedrock through the EU cross-region inference profile.
-const BEDROCK_MODEL_ID = process.env.BEDROCK_MODEL_ID || 'eu.anthropic.claude-sonnet-4-5-20250929-v1:0'
+const BEDROCK_MODEL_ID = process.env.BEDROCK_MODEL_ID || 'eu.anthropic.claude-sonnet-4-6'
 const TRANSCRIBE_BUCKET = process.env.TRANSCRIBE_BUCKET || ''
 export const MAIL_FROM = process.env.MAIL_FROM || 'Bookista <noreply@notify.bookista.sa>'
 
