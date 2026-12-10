@@ -4,13 +4,8 @@ import { openContact } from "@/lib/contact";
 import logo from "@/assets/brand/logo-color.svg.asset.json";
 import { useT, type Lang } from "@/lib/i18n";
 
-export type SwitchHref =
-  | "/ar/blog"
-  | "/en/blog"
-  | "/ar/blog/employee-recognition-campaigns"
-  | "/en/blog/employee-recognition-campaigns"
-  | "/ar/blog/employee-appreciation-programs-films-live-events"
-  | "/en/blog/employee-appreciation-programs-films-live-events";
+/** Same page in the other language, e.g. "/en/blog/some-post" */
+export type SwitchHref = string;
 
 type NavProps = {
   alwaysVisible?: boolean;
@@ -89,25 +84,25 @@ export function Nav({
                 <span aria-current="page" className="rounded-full bg-ink text-white px-2.5 py-1.5 leading-none">
                   AR
                 </span>
-                <Link
-                  to={switchToHref}
+                <a
+                  href={switchToHref}
                   hrefLang="en"
                   aria-label="Switch to English"
                   className="rounded-full px-2.5 py-1.5 leading-none text-ink hover:text-pink transition-colors"
                 >
                   EN
-                </Link>
+                </a>
               </>
             ) : (
               <>
-                <Link
-                  to={switchToHref}
+                <a
+                  href={switchToHref}
                   hrefLang="ar"
                   aria-label="التبديل إلى العربية"
                   className="rounded-full px-2.5 py-1.5 leading-none text-ink hover:text-pink transition-colors"
                 >
                   AR
-                </Link>
+                </a>
                 <span aria-current="page" className="rounded-full bg-ink text-white px-2.5 py-1.5 leading-none">
                   EN
                 </span>

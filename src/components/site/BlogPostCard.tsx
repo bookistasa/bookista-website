@@ -13,8 +13,21 @@ export function PostCard({ post, locale, featured }: { post: BlogPost; locale: B
   return (
     <a
       href={post.path}
-      className="group flex h-full flex-col rounded-3xl border border-haze bg-white p-7 md:p-9 transition-all hover:-translate-y-1 hover:border-pink/40 hover:shadow-[0_18px_50px_-24px_rgba(255,0,102,0.35)]"
+      className={`group flex h-full flex-col ${featured && post.image ? "md:flex-row" : ""} overflow-hidden rounded-3xl border border-haze bg-white transition-all hover:-translate-y-1 hover:border-pink/40 hover:shadow-[0_18px_50px_-24px_rgba(255,0,102,0.35)]`}
     >
+      {post.image && (
+        <img
+          src={post.image}
+          alt={post.imageAlt ?? ""}
+          width={1600}
+          height={838}
+          loading="lazy"
+          className={`block w-full h-auto bg-ink ${
+            featured ? "md:w-1/2 md:shrink-0 md:self-center" : ""
+          }`}
+        />
+      )}
+      <div className="flex flex-1 flex-col p-7 md:p-9">
       <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
         <span className="rounded-full border border-pink/60 bg-pink/5 px-3 py-1 text-pink">
           {post.category[locale]}
@@ -28,7 +41,7 @@ export function PostCard({ post, locale, featured }: { post: BlogPost; locale: B
         dir={textDir}
         lang={post.lang}
         className={`mt-6 font-display text-ink leading-snug group-hover:text-pink transition-colors ${
-          featured ? "text-3xl md:text-4xl max-w-3xl" : "text-2xl md:text-[1.7rem]"
+          featured ? (post.image ? "text-2xl md:text-3xl" : "text-3xl md:text-4xl max-w-3xl") : "text-2xl md:text-[1.7rem]"
         } ${otherLang ? (post.lang === "en" ? "text-left" : "text-right") : ""}`}
       >
         {post.title}
@@ -53,6 +66,7 @@ export function PostCard({ post, locale, featured }: { post: BlogPost; locale: B
             {locale === "ar" ? "←" : "→"}
           </span>
         </span>
+      </div>
       </div>
     </a>
   );
