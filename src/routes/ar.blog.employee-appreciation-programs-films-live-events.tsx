@@ -6,7 +6,8 @@ const H1 = "برامج تقدير الموظفين بالأفلام والفعا
 const PAGE_TITLE = `${H1} | بوكيستا`;
 const PAGE_DESCRIPTION =
   "كم ياخذ برنامج تقدير فيه فيلم وفعالية حضورية (من 10 إلى 14 أسبوع)، وكيف تصممونه، وكيف تخلونه يشبه ثقافة شركتكم.";
-const PAGE_URL = "https://bookista.sa/ar/blog/employee-appreciation-programs-films-live-events";
+const POST_PATH = "/ar/blog/employee-appreciation-programs-films-live-events";
+const PAGE_URL = `https://bookista.sa${POST_PATH}`;
 const EN_URL = "https://bookista.sa/en/blog/employee-appreciation-programs-films-live-events";
 const PUBLISHED = "2026-11-25";
 
@@ -172,7 +173,7 @@ function ArabicAppreciationGuidePage() {
       locale="ar"
       alternateHref="/en/blog/employee-appreciation-programs-films-live-events"
       ctaHref="/request-a-project?lang=ar"
-      showBlogBack
+      postPath={POST_PATH}
     >
       <article lang="ar" dir="rtl">
         <div className="bg-pearl border-b border-haze py-12 md:py-16">
@@ -371,7 +372,7 @@ function ArabicAppreciationGuidePage() {
             </li>
             <li>
               <strong className={STRONG}>سلسلة صوتية:</strong>{" "}
-              <IntLink href={URLS.bookista}>بودكاست «Coffee Break» لـ stc</IntLink> من بوكيستا يقرّب الموظفين من بعض ومن
+              <IntLink href={URLS.bookista}>بودكاست «استراحة قهوة» لـ stc</IntLink> من بوكيستا يقرّب الموظفين من بعض ومن
               قصص الشركة.
             </li>
           </ul>

@@ -8,6 +8,7 @@ import { Work } from "../components/site/Work";
 import { Stats } from "../components/site/Stats";
 import { Contact } from "../components/site/Contact";
 import { QuickContact } from "../components/site/QuickContact";
+import { BlogTeaser } from "../components/site/BlogTeaser";
 import teamShare from "@/assets/brand/hero-team-social.jpg.asset.json";
 
 
@@ -54,6 +55,7 @@ function Index() {
       <Work />
       <Stats />
       <Services />
+      <BlogTeaser />
       <Contact />
       <QuickContact />
       

@@ -4,6 +4,14 @@
 
 ## Pages
 
-- [Home](/): Overview of Bookista's services, work, clients, and process.
+- [Home](/): Overview of Bookista's services, work, clients, and process (Arabic).
+- [Home in English](/en): Overview of Bookista in English.
 - [Request a Project](/request-a-project): Submit a project brief to work with Bookista.
 - [Privacy Policy](/privacy-policy): How Bookista collects, uses, stores, and protects personal data.
+
+## Bookista Blog (مدونة بوكيستا)
+
+- [Bookista Blog, Arabic](/ar/blog): Guides and ideas on internal communications and company culture, in Arabic.
+- [Bookista Blog, English](/en/blog): The same blog in English.
+- [How to plan an employee recognition campaign in Saudi Arabia](/en/blog/employee-recognition-campaigns): Choosing whose work to celebrate, when a film or live event fits, and how to measure impact. Arabic: [كيف تخطط لحملة تقدير الموظفين في شركتك؟](/ar/blog/employee-recognition-campaigns)
+- [Employee appreciation programs built around films and live events](/en/blog/employee-appreciation-programs-films-live-events): Design guide and 12-week launch timeline, budget benchmarks and agency comparison. Arabic: [برامج تقدير الموظفين بالأفلام والفعاليات](/ar/blog/employee-appreciation-programs-films-live-events)

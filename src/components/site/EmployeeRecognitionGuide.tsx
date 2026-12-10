@@ -11,10 +11,11 @@ export const RECOGNITION_GUIDE_PUBLISHED = "2026-11-25";
 export function EmployeeRecognitionGuide({ locale }: { locale: Lang }) {
   const isAr = locale === "ar";
   const alternateHref = isAr ? "/en/blog/employee-recognition-campaigns" : "/ar/blog/employee-recognition-campaigns";
+  const POST_PATH = isAr ? "/ar/blog/employee-recognition-campaigns" : "/en/blog/employee-recognition-campaigns";
   const inquiryHref = isAr ? "/request-a-project?lang=ar" : "/request-a-project?lang=en";
 
   return (
-    <ArticleLayout locale={locale} alternateHref={alternateHref} ctaHref={inquiryHref} showBlogBack>
+    <ArticleLayout locale={locale} alternateHref={alternateHref} ctaHref={inquiryHref} postPath={POST_PATH}>
       <div className="bg-pearl border-b border-haze py-12 md:py-16">
         <div className="max-w-[760px] mx-auto px-6 md:px-12">
           <h1 className="font-display text-3xl sm:text-4xl md:text-5xl text-ink leading-tight">

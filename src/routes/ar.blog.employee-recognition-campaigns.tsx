@@ -32,6 +32,46 @@ const ARTICLE_JSON_LD = {
   },
 };
 
+const FAQ_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ar-SA",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "هل حملة تقدير الموظفين تحتاج فيلم وفعالية؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ممكن تكتفون بواحد منهم. الفيلم يناسب قصة تبغون توصلونها لموظفين في مواقع أو مناوبات مختلفة. والفعالية تناسب لحظة يكون فيها اجتماع الزملاء جزء من التجربة. اختاروا الاثنين إذا كان لكل واحد دور واضح."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "كيف نشمل الموظفين في المواقع والمناوبات المختلفة؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "اسألوا مسؤولي المواقع والمديرين عن الموظفين اللي ساهموا قبل اعتماد الحملة. بعدين خططوا لطريقة مشاركة كل مجموعة، سواء بعروض تناسب أوقات المناوبات، أو لقاءات في كل موقع، أو نسخة يقدر الموظف يشوفها في الوقت اللي يناسبه."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "كيف نعرف إذا الحملة حققت هدفها؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "اتفقوا من البداية على وش تبغون تقيسون. إذا الهدف الوصول، شوفوا أي مواقع ومناوبات شاركت. وإذا الهدف إن الموظفين يحسون بتقدير جهودهم، اسألوهم إذا الحملة عبّرت عن مساهمتهم بالشكل اللي تستحقه."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "مين يساعدنا في تنفيذ حملة تقدير للموظفين في السعودية؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "بوكيستا وكالة إبداعية سعودية متخصصة في التواصل الداخلي والثقافة المؤسسية. نشتغل مع فرقكم على فكرة الحملة وكتابة رسالتها، وننفّذ الصيغ اللي تخدمها، من الأفلام القيادية إلى تجارب الموظفين."
+      }
+    }
+  ]
+};
+
 export const Route = createFileRoute("/ar/blog/employee-recognition-campaigns")({
   component: ArabicEmployeeRecognitionCampaignsPage,
   head: () => ({
@@ -53,7 +93,10 @@ export const Route = createFileRoute("/ar/blog/employee-recognition-campaigns")(
       { rel: "alternate", hrefLang: "en-SA", href: EN_URL },
       { rel: "alternate", hrefLang: "x-default", href: URL },
     ],
-    scripts: [{ type: "application/ld+json", children: JSON.stringify(ARTICLE_JSON_LD) }],
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(ARTICLE_JSON_LD) },
+      { type: "application/ld+json", children: JSON.stringify(FAQ_JSON_LD) },
+    ],
   }),
 });
 

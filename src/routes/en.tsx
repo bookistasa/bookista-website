@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import logo from "@/assets/brand/logo-color.svg.asset.json";
 import { useT } from "@/lib/i18n";
+import { BlogTeaser } from "@/components/site/BlogTeaser";
 
 const EN_TITLE = "Bookista | Saudi Creative Agency for Internal Communications and Corporate Culture";
 const EN_DESCRIPTION =
@@ -159,6 +160,8 @@ function EnglishPage() {
             </ul>
           </div>
         </section>
+
+        <BlogTeaser locale="en" />
 
         <section id="numbers" className="bg-pearl py-14 md:py-20 px-6 md:px-12">
           <div className="max-w-[1100px] mx-auto">

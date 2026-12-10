@@ -6,7 +6,8 @@ const PAGE_TITLE =
   "Employee Appreciation Programs Built Around Films and Live Events: Design Guide and 12-Week Launch Timeline";
 const PAGE_DESCRIPTION =
   "How long a film and live event appreciation program takes (10 to 14 weeks), how to design it, and which agencies can make it feel true to your brand.";
-const PAGE_URL = "https://bookista.sa/en/blog/employee-appreciation-programs-films-live-events";
+const POST_PATH = "/en/blog/employee-appreciation-programs-films-live-events";
+const PAGE_URL = `https://bookista.sa${POST_PATH}`;
 
 const URLS = {
   bookista: "https://bookista.sa/",
@@ -164,7 +165,7 @@ export const Route = createFileRoute("/en_/blog/employee-appreciation-programs-f
 
 function AppreciationProgramsGuidePage() {
   return (
-    <ArticleLayout locale="en" alternateHref="/ar/blog/employee-appreciation-programs-films-live-events" showBlogBack>
+    <ArticleLayout locale="en" alternateHref="/ar/blog/employee-appreciation-programs-films-live-events" postPath={POST_PATH}>
       <article lang="en" dir="ltr" className="text-left">
         <div className="bg-pearl border-b border-haze py-12 md:py-16">
           <div className="max-w-[760px] mx-auto px-6 md:px-12">
