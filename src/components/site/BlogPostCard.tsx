@@ -49,15 +49,6 @@ export function PostCard({ post, locale, featured }: { post: BlogPost; locale: B
       >
         {post.title}
       </h2>
-      <p
-        dir={textDir}
-        lang={post.lang}
-        className={`mt-4 text-base md:text-lg leading-relaxed text-ink/75 ${featured ? "max-w-3xl" : ""} ${
-          otherLang ? (post.lang === "en" ? "text-left" : "text-right") : ""
-        }`}
-      >
-        {post.excerpt}
-      </p>
 
       <div className="mt-auto pt-8 flex items-center justify-between gap-4 text-sm">
         <time dateTime={post.published} className="text-ink/55">
