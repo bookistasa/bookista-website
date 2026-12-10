@@ -25,7 +25,12 @@ const BLOG_JSON_LD = {
 };
 
 export const Route = createFileRoute("/en_/blog/")({
-  component: () => <BlogHome locale="en" />,
+  validateSearch: (s: Record<string, unknown>): { filter?: string } =>
+    typeof s.filter === "string" ? { filter: s.filter } : {},
+  component: function BlogIndex() {
+    const { filter } = Route.useSearch();
+    return <BlogHome locale="en" filter={filter} />;
+  },
   head: () => ({
     meta: [
       { title: TITLE },

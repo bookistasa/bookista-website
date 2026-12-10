@@ -1,7 +1,7 @@
 import { useMemo, useState, type ReactNode } from "react";
 import { ArticleLayout } from "@/components/site/ArticleLayout";
 import { PostCard } from "@/components/site/BlogPostCard";
-import { DAWAM_TAGS, postsForBlogHome, type BlogLang, type BlogPost } from "@/lib/blog";
+import { DAWAM_CATEGORY, DAWAM_TAGS, postsForBlogHome, type BlogLang, type BlogPost } from "@/lib/blog";
 import { useT } from "@/lib/i18n";
 
 /** The نشرة دوام filter shows the Dawam logo (in the button's text colour) instead of its name. */
@@ -34,7 +34,11 @@ const COPY = {
   },
 } as const;
 
-export function BlogHome({ locale }: { locale: BlogLang }) {
+/**
+ * `filter` comes from the address, e.g. /ar/blog?filter=dawam (the Instagram bio link)
+ * or ?filter=local for one نشرة دوام topic. It only sets the filters the page opens with.
+ */
+export function BlogHome({ locale, filter }: { locale: BlogLang; filter?: string }) {
   const c = COPY[locale];
   const { t } = useT();
   const allPosts = postsForBlogHome(locale);
@@ -46,8 +50,12 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
   const tags = Object.values(DAWAM_TAGS).map((tg) => tg[locale]);
   const [query, setQuery] = useState("");
   // Several filters can be on at once.
-  const [cats, setCats] = useState<string[]>([]);
-  const [tagSel, setTagSel] = useState<string[]>([]);
+  const [cats, setCats] = useState<string[]>(() =>
+    filter === "dawam" ? [DAWAM_CATEGORY[locale]] : [],
+  );
+  const [tagSel, setTagSel] = useState<string[]>(() =>
+    filter && filter in DAWAM_TAGS ? [DAWAM_TAGS[filter as keyof typeof DAWAM_TAGS][locale]] : [],
+  );
   const toggle = (list: string[], v: string) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
   const clearFilters = () => {
     setCats([]);

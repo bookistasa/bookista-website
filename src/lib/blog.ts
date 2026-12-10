@@ -35,6 +35,7 @@ export type BlogStory = {
 
 const GUIDE = { ar: "دليل", en: "Guide" };
 const DAWAM = { ar: "نشرة دوام", en: "Dawam" };
+export const DAWAM_CATEGORY = DAWAM;
 
 /** نشرة دوام topic tags, as on the posts, with their English names. */
 export const DAWAM_TAGS = {
