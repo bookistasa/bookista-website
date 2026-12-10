@@ -49,7 +49,54 @@ export const DAWAM_TAGS = {
   growth: { ar: "تطوير", en: "Growth" },
 } as const;
 
+/**
+ * نشرة دوام stories added by the automatic Dawam blog task: one JSON file per story in
+ * src/content/dawam/ (both languages in one file). See scripts/dawam-blog/README.md.
+ */
+type DawamStoryFile = {
+  id: string;
+  /** YYYY-MM-DD, the day the post went out on Instagram */
+  published: string;
+  tag: keyof typeof DAWAM_TAGS;
+  /** Cover file name under /public/blog without extension; defaults to the id */
+  image?: string;
+  ar: { title: string; excerpt: string; imageAlt: string; story: Omit<BlogStory, "imageNote"> };
+  en: { title: string; excerpt: string; imageAlt: string; story: Omit<BlogStory, "imageNote"> };
+};
+
+function dawamStoriesFromFiles(): BlogPost[] {
+  const files = import.meta.glob<DawamStoryFile>("../content/dawam/*.json", { eager: true, import: "default" });
+  const out: BlogPost[] = [];
+  for (const f of Object.values(files)) {
+    const img = f.image ?? f.id;
+    for (const lang of ["ar", "en"] as const) {
+      const other = lang === "ar" ? "en" : "ar";
+      const t = f[lang];
+      out.push({
+        id: f.id,
+        lang,
+        path: `/${lang}/blog/${f.id}`,
+        title: t.title,
+        excerpt: t.excerpt,
+        published: f.published,
+        category: DAWAM,
+        tag: DAWAM_TAGS[f.tag],
+        translationPath: `/${other}/blog/${f.id}`,
+        image: `/blog/${img}.webp`,
+        imageJpg: `/blog/${img}.jpg`,
+        imageAlt: t.imageAlt,
+        story: {
+          ...t.story,
+          imageNote: lang === "ar" ? "صورة توضيحية مولّدة بالذكاء الاصطناعي" : "Illustrative image generated with AI",
+        },
+      });
+    }
+  }
+  return out;
+}
+
 export const BLOG_POSTS: BlogPost[] = [
+  ...dawamStoriesFromFiles(),
   {
     id: "coffee-decaf-mood",
     lang: "ar",
