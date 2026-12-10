@@ -17,7 +17,6 @@ const COPY = {
     search: "ابحث في المدونة",
     all: "الكل",
     filterLabel: "التصنيف",
-    tagLabel: "مواضيع نشرة دوام",
     empty: "ما لقينا مقالات تطابق بحثك.",
     clear: "امسح البحث",
   },
@@ -30,7 +29,6 @@ const COPY = {
     search: "Search the blog",
     all: "All",
     filterLabel: "Category",
-    tagLabel: "Dawam topics",
     empty: "No articles match your search.",
     clear: "Clear search",
   },
@@ -79,8 +77,8 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
       </section>
 
       <section className="max-w-[1100px] mx-auto px-6 md:px-12 pt-10 md:pt-12" data-blog-tools>
-        <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
-          <label className="relative flex-1 max-w-xl">
+        <div className="flex flex-col gap-5">
+          <label className="relative w-full max-w-xl">
             <span className="sr-only">{c.search}</span>
             <svg
               aria-hidden="true"
@@ -117,26 +115,18 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
                 {DAWAM_NAMES.has(cat) ? <DawamLogo label={cat} /> : cat}
               </FilterChip>
             ))}
-          </div>
-        </div>
-        <div role="group" aria-label={c.tagLabel} className="mt-4 flex flex-wrap items-center gap-2">
-          {tags.map((tg) => {
-            const on = tagSel.includes(tg);
-            return (
-              <button
+            <span aria-hidden="true" className="mx-1 h-6 w-px bg-ink/15" />
+            {tags.map((tg) => (
+              <FilterChip
                 key={tg}
-                type="button"
-                aria-pressed={on}
-                data-blog-tag={tg}
+                active={tagSel.includes(tg)}
                 onClick={() => setTagSel(toggle(tagSel, tg))}
-                className={`rounded-full border px-4 py-1.5 text-xs font-medium transition-colors ${
-                  on ? "border-pink bg-pink text-white" : "border-pink/40 bg-white text-pink hover:border-pink"
-                }`}
+                data-blog-tag={tg}
               >
                 {tg}
-              </button>
-            );
-          })}
+              </FilterChip>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -200,16 +190,10 @@ function normalize(text: string) {
     .trim();
 }
 
-/**
- * Filters combine like this: a نشرة دوام post shows when one of its tags is picked, or when
- * نشرة دوام is picked and no tag is; any other post shows when its category is picked.
- */
+/** Filters: any picked type (دليل، نشرة دوام…) AND any picked topic (صحة، دراسات…). */
 function matchesFilters(p: BlogPost, locale: BlogLang, cats: string[], tags: string[]) {
-  if (cats.length === 0 && tags.length === 0) return true;
-  const cat = p.category[locale];
   const tag = p.tag?.[locale];
-  if (DAWAM_NAMES.has(cat) && tags.length > 0) return !!tag && tags.includes(tag);
-  return cats.includes(cat) || (!!tag && tags.includes(tag));
+  return (cats.length === 0 || cats.includes(p.category[locale])) && (tags.length === 0 || (!!tag && tags.includes(tag)));
 }
 
 function FilterChip({
@@ -217,14 +201,20 @@ function FilterChip({
   onClick,
   children,
   ...rest
-}: { active: boolean; onClick: () => void; children: ReactNode; "data-blog-filter": string }) {
+}: {
+  active: boolean;
+  onClick: () => void;
+  children: ReactNode;
+  "data-blog-filter"?: string;
+  "data-blog-tag"?: string;
+}) {
   return (
     <button
       type="button"
       aria-pressed={active}
       onClick={onClick}
       {...rest}
-      className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-colors ${
+      className={`rounded-full border px-3.5 py-2 text-sm font-medium transition-colors ${
         active ? "border-ink bg-ink text-white" : "border-ink/20 bg-white text-ink hover:border-pink hover:text-pink"
       }`}
     >
