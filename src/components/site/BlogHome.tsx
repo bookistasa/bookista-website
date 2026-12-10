@@ -115,7 +115,6 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
                 {DAWAM_NAMES.has(cat) ? <DawamLogo label={cat} /> : cat}
               </FilterChip>
             ))}
-            <span aria-hidden="true" className="mx-1 h-6 w-px bg-ink/15" />
             {tags.map((tg) => (
               <FilterChip
                 key={tg}
