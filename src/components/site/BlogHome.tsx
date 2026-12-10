@@ -6,10 +6,9 @@ import { useT } from "@/lib/i18n";
 
 const COPY = {
   ar: {
-    kicker: "( المدونة )",
     titleA: "مدونة",
     titleB: "بوكيستا",
-    sub: "أفكار وأخبار تهم بيئة العمل، من فريق بوكيستا.",
+    sub: "أفكار وأخبار تهم بيئة العمل.",
     read: "اقرأ المقال",
     otherLang: "بالإنجليزية",
     search: "ابحث في المدونة",
@@ -19,10 +18,9 @@ const COPY = {
     clear: "امسح البحث",
   },
   en: {
-    kicker: "( Blog )",
     titleA: "Bookista",
     titleB: "Blog",
-    sub: "Ideas and news about the workplace, from the Bookista team.",
+    sub: "Ideas and news about the workplace.",
     read: "Read the article",
     otherLang: "In Arabic",
     search: "Search the blog",
@@ -61,9 +59,8 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
     >
       <section className="bg-pearl border-b border-haze py-14 md:py-20">
         <div className="max-w-[1100px] mx-auto px-6 md:px-12">
-          <p className="text-sm md:text-base text-pink font-medium">{c.kicker}</p>
-          <h1 className="mt-4 font-display text-5xl sm:text-6xl md:text-7xl text-ink leading-[1.1]">
-            {c.titleA} <span className="text-pink">{c.titleB}</span>
+          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl text-ink leading-[1.1]">
+            {c.titleA} {c.titleB}
           </h1>
           <p className="mt-6 text-lg md:text-xl leading-relaxed text-ink/80 max-w-2xl">{c.sub}</p>
         </div>
