@@ -2,8 +2,8 @@ import { ArticleLayout } from "@/components/site/ArticleLayout";
 import { formatBlogDate, type BlogPost } from "@/lib/blog";
 
 const COPY = {
-  ar: { readSource: "اقرأ الخبر من المصدر", sourceLabel: "المصدر" },
-  en: { readSource: "Read the original story", sourceLabel: "Source" },
+  ar: { sourceLabel: "المصادر" },
+  en: { sourceLabel: "Sources" },
 } as const;
 
 /** A short news story (e.g. from نشرة دوام): cover image, lead, a few sections and the source link. */
@@ -72,19 +72,21 @@ export function StoryArticle({ post }: { post: BlogPost }) {
           ))}
 
           <aside className="mt-12 rounded-3xl border border-haze bg-pearl px-7 py-6 md:px-8">
-            <p className="text-sm text-ink/60">{c.sourceLabel}</p>
-            <p className="mt-1 text-base md:text-lg font-medium text-ink">
-              {story.source.label}
-            </p>
-            <a
-              href={story.source.url}
-              target="_blank"
-              rel="noopener"
-              className="mt-3 inline-flex items-center gap-2 text-sm font-medium text-ink underline decoration-pink/70 underline-offset-4 hover:text-pink transition-colors"
-            >
-              {c.readSource}
-              <span aria-hidden="true">↗</span>
-            </a>
+            <h2 className="text-sm font-medium text-ink/60">{c.sourceLabel}</h2>
+            <ul className="mt-3 space-y-2">
+              {story.sources.map((src) => (
+                <li key={src.url}>
+                  <a
+                    href={src.url}
+                    target="_blank"
+                    rel="noopener"
+                    className="text-base font-medium text-ink underline decoration-pink/70 underline-offset-4 hover:text-pink transition-colors"
+                  >
+                    {src.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </aside>
         </div>
       </article>
@@ -112,7 +114,7 @@ export function storyHead(post: BlogPost) {
     ...(image ? { image: [image] } : {}),
     author: { "@type": "Organization", name: post.lang === "ar" ? "بوكيستا" : "Bookista", url: "https://bookista.sa/" },
     publisher: { "@type": "Organization", name: "Bookista", alternateName: "بوكيستا", url: "https://bookista.sa/" },
-    ...(post.story ? { citation: post.story.source.url } : {}),
+    ...(post.story ? { citation: post.story.sources.map((src) => src.url) } : {}),
   };
   return {
     meta: [

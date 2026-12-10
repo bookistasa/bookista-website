@@ -27,7 +27,7 @@ export type BlogPost = {
 export type BlogStory = {
   lead: string;
   sections: { heading?: string; paragraphs?: string[]; bullets?: string[] }[];
-  source: { label: string; url: string };
+  sources: { label: string; url: string }[];
   imageNote?: string;
 };
 
@@ -41,7 +41,7 @@ export const BLOG_POSTS: BlogPost[] = [
     path: "/ar/blog/work-friends-productivity",
     title: "أصحابك في الدوام يخلونك تنتج أكثر وتغيب أقل",
     excerpt:
-      "دراسة من كلية هاملتون: اللي عندهم أصحاب مقربين في الشغل أسعد بوظيفتهم وياخذون إجازات مرضية أقل.",
+      "دراسة من كلية هاملتون: اللي عندهم أصحاب مقربين في الشغل أسعد بوظيفتهم وياخذون إجازات مرضية أقل. وأرقام Gallup وKPMG تقول نفس الشي.",
     published: "2026-12-10",
     category: DAWAM,
     translationPath: "/en/blog/work-friends-productivity",
@@ -52,25 +52,53 @@ export const BLOG_POSTS: BlogPost[] = [
       lead: "إذا عندك صاحب قريب في الدوام، غالباً بتكون أسعد بوظيفتك، وبتاخذ إجازات مرضية أقل، وبيكون حماسك لشغلك وإنتاجيتك أعلى.",
       sections: [
         {
-          heading: "وش قالت الدراسة؟",
+          heading: "اللي قالته الدراسة",
           paragraphs: [
-            "هذا اللي توصلت له دراسة أجرتها كيلا ويليامز، أستاذة علم النفس في كلية هاملتون الأمريكية، بالشراكة مع شركة Predictive Success.",
+            "هذا اللي توصلت له دراسة أجرتها كيلا ويليامز، أستاذة علم النفس في كلية هاملتون الأمريكية، بالشراكة مع شركة Predictive Success. وتكلمت ويليامز عن نتائجها في برنامج Here & Now على إذاعة WBUR التابعة لشبكة NPR، يوم 3 ديسمبر 2026.",
             "حسب الدراسة، الموظفين اللي عندهم أصحاب مقربين في الشغل:",
           ],
           bullets: ["أسعد بوظيفتهم.", "ياخذون إجازات مرضية أقل.", "أكثر حماس لشغلهم.", "إنتاجيتهم أعلى."],
         },
         {
-          heading: "وين انتشر الخبر؟",
+          heading: "Gallup: الصديق المقرّب يفرق في أداء الفريق",
           paragraphs: [
-            "ويليامز تكلمت عن نتائج دراستها، وكيف تنطبق على بيئات العمل اليوم، في برنامج Here & Now على إذاعة WBUR التابعة لشبكة NPR الأمريكية، يوم 3 ديسمبر 2026.",
-            "وأبحاث Gallup بعد أكدت على أهمية الصداقات في مكان العمل.",
+            "Gallup تسأل الموظفين في استبياناتها: «هل عندك صديق مقرّب في الشغل؟»، ولقت إن 2 من كل 10 موظفين في أمريكا بس يجاوبون بنعم.",
+            "وحسب Gallup، وجود صديق مقرّب في الشغل مرتبط بنتائج الشركة نفسها، مثل الربحية والسلامة وبقاء الموظفين. والموظفين اللي عندهم صديق مقرّب أكثر تفاعل مع العملاء والزملاء، وينجزون أكثر في وقت أقل، ويطرحون أفكار جديدة، ويستمتعون بشغلهم أكثر.",
+            "والفرق يصنعه الصديق المقرّب تحديداً: Gallup لقت إن وجود «صديق مقرّب» هو اللي يفرّق بين الفرق عالية الأداء والفرق الأضعف، أما وجود «صديق» عادي فما يصنع نفس الفرق.",
+            "ومن بعد الجائحة صار هالارتباط أقوى، خصوصاً مع رضا الموظف عن شغله، ونيّته إنه يترك الشركة، وإذا كان ينصح غيره يشتغل فيها.",
+          ],
+        },
+        {
+          heading: "موظفين يفضّلون راتب أقل مع أصحابهم",
+          paragraphs: ["في استبيان KPMG لعام 2025 على 1,019 موظف بدوام كامل في أمريكا:"],
+          bullets: [
+            "87% قالوا إن الصداقات القريبة في الشغل مهمة لهم جداً.",
+            "57% يفضّلون وظيفة راتبها أقل من السوق بـ 10% ومعهم أصحاب مقربين، على وظيفة راتبها أعلى من السوق بـ 10% بدونهم.",
+            "45% يحسون بالعزلة في الشغل ولو أحياناً، وهي نسبة قريبة من ضعف نسبة 2024.",
+            "87% قالوا إن ثقافة الشركة اللي تساعد على تكوين الصداقات مهمة عشان يبقون فيها.",
+          ],
+        },
+        {
+          paragraphs: [
+            "وأكثر الأماكن اللي تبدأ فيها هالصداقات حسب KPMG: الأنشطة الاجتماعية (38%)، والمجموعات اللي يجمعها اهتمام مشترك (36%)، والورش والفعاليات اللي تنظمها الشركة (35%).",
+          ],
+        },
+        {
+          heading: "كيف تشجّع الشركات الصداقات في الشغل",
+          paragraphs: ["Gallup تقترح على القيادات ثلاث خطوات:"],
+          bullets: [
+            "الصداقة تبدأ من القيادة: المدراء من الإدارة العليا لين قادة الفرق يشجعون الصداقات ويعطون الموظفين المساحة لها، حتى لو كانت خمس دقايق سوالف قبل اجتماع الفريق.",
+            "مساحة للتفاعل: يتأكدون إن ضغط الشغل يترك وقت للعلاقات، وينظمون فعاليات اجتماعية، ويجمعون الموظفين في مهام مشتركة.",
+            "تواصل مستمر: رسائل أسبوعية للفريق تشكر الناس وتحتفل بالإنجازات، وتواصل مفتوح بين الزملاء.",
           ],
         },
       ],
-      source: {
-        label: "برنامج Here & Now على إذاعة WBUR (NPR)، 3 ديسمبر 2026",
-        url: "https://www.wbur.org/hereandnow/2026/12/03/work-friends",
-      },
+      sources: [
+        { label: "برنامج \u2068Here & Now\u2069 على إذاعة \u2068WBUR (NPR)\u2069، 3 ديسمبر 2026", url: "https://www.wbur.org/hereandnow/2026/12/03/work-friends" },
+        { label: "تقرير Gallup: \u2068The Increasing Importance of a Best Friend at Work\u2069، تحديث يناير 2024", url: "https://www.gallup.com/workplace/397058/increasing-importance-best-friend-work.aspx" },
+        { label: "مقال Gallup: \u2068How a Best Friend at Work Changes Engagement\u2069", url: "https://www.gallup.com/education/260162/best-friend-work-changes-engagement-higher.aspx" },
+        { label: "تقرير KPMG: \u2068Friends at Work 2.0\u2069، يوليو 2025", url: "https://kpmg.com/kpmg-us/content/dam/kpmg/corporate-communications/pdf/2025/KPMG%20Friends%20at%20Work%202.0%20Findings.pdf" },
+      ],
       imageNote: "صورة توضيحية مولّدة بالذكاء الاصطناعي",
     },
   },
@@ -80,7 +108,7 @@ export const BLOG_POSTS: BlogPost[] = [
     path: "/en/blog/work-friends-productivity",
     title: "Friends at work make you more productive and less absent",
     excerpt:
-      "A Hamilton College study: people with close friends at work are happier in their jobs and take fewer sick days.",
+      "A Hamilton College study: people with close friends at work are happier in their jobs and take fewer sick days. Gallup and KPMG data point the same way.",
     published: "2026-12-10",
     category: DAWAM,
     translationPath: "/ar/blog/work-friends-productivity",
@@ -93,23 +121,51 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           heading: "What the study found",
           paragraphs: [
-            "That is the finding of a study by Keelah Williams, a psychology professor at Hamilton College in the US, carried out with Predictive Success Corporation.",
+            "That is the finding of a study by Keelah Williams, a psychology professor at Hamilton College in the US, carried out with Predictive Success Corporation. Williams discussed her findings on Here & Now from WBUR, Boston's NPR station, on December 3, 2026.",
             "According to the study, employees with close friends at work:",
           ],
           bullets: ["Are happier with their jobs.", "Take fewer sick days.", "Are more engaged in their work.", "Are more productive."],
         },
         {
-          heading: "Where it was discussed",
+          heading: "Gallup: a best friend changes how a team performs",
           paragraphs: [
-            "Williams talked about her findings, and what they mean for today's workforce, on Here & Now from WBUR, Boston's NPR station, on December 3, 2026.",
-            "Gallup research has also highlighted the importance of friendships at work.",
+            "Gallup asks employees in its surveys whether they have a best friend at work, and finds that only two in 10 US employees say they do.",
+            "According to Gallup, having a best friend at work is linked to business results such as profitability, safety and retention. Employees with a best friend at work are more likely to engage customers and colleagues, get more done in less time, share new ideas and have fun at work.",
+            "It is the best friend that matters: Gallup finds that having a best friend is what separates high- and low-performing workgroups, while simply having a friend is not.",
+            "Since the pandemic, the link has grown stronger, especially with overall satisfaction, intent to leave and whether employees would recommend their workplace.",
+          ],
+        },
+        {
+          heading: "People would take lower pay to keep their work friends",
+          paragraphs: ["In KPMG's 2025 survey of 1,019 full-time professionals in the US:"],
+          bullets: [
+            "87% said close work friendships are very important to them.",
+            "57% would choose a role paying 10% below market with close work friends over one paying 10% above market without them.",
+            "45% feel isolated and alone at work at least sometimes, nearly double the 2024 level.",
+            "87% said cultures that make friendships possible are crucial to staying with a company.",
+          ],
+        },
+        {
+          paragraphs: [
+            "According to KPMG, these friendships most often start in social activities (38%), groups built around shared interests (36%), and workshops and events organized by the company (35%).",
+          ],
+        },
+        {
+          heading: "How companies can encourage friendships at work",
+          paragraphs: ["Gallup suggests three actions for leaders:"],
+          bullets: [
+            "Start with leaders: managers from the C-suite to team leads champion work friendships and give people room for them, even five minutes of conversation before a team meeting.",
+            "Make room to interact: check that workloads leave time for relationships, plan social events, and pair people on shared tasks.",
+            "Communicate often: weekly team messages that thank people and mark milestones, and open communication between colleagues.",
           ],
         },
       ],
-      source: {
-        label: "Here & Now, WBUR (NPR), December 3, 2026",
-        url: "https://www.wbur.org/hereandnow/2026/12/03/work-friends",
-      },
+      sources: [
+        { label: "Here & Now, WBUR (NPR), December 3, 2026", url: "https://www.wbur.org/hereandnow/2026/12/03/work-friends" },
+        { label: "Gallup: The Increasing Importance of a Best Friend at Work (updated January 2024)", url: "https://www.gallup.com/workplace/397058/increasing-importance-best-friend-work.aspx" },
+        { label: "Gallup: How a Best Friend at Work Changes Engagement", url: "https://www.gallup.com/education/260162/best-friend-work-changes-engagement-higher.aspx" },
+        { label: "KPMG: Friends at Work 2.0 (July 2025)", url: "https://kpmg.com/kpmg-us/content/dam/kpmg/corporate-communications/pdf/2025/KPMG%20Friends%20at%20Work%202.0%20Findings.pdf" },
+      ],
       imageNote: "Illustrative image generated with AI",
     },
   },
