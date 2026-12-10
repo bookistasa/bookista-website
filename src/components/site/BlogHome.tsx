@@ -1,7 +1,7 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { ArticleLayout } from "@/components/site/ArticleLayout";
 import { PostCard } from "@/components/site/BlogPostCard";
-import { postsForBlogHome, type BlogLang } from "@/lib/blog";
+import { DAWAM_TAGS, postsForBlogHome, type BlogLang, type BlogPost } from "@/lib/blog";
 import { useT } from "@/lib/i18n";
 
 /** The نشرة دوام filter shows the Dawam logo (in the button's text colour) instead of its name. */
@@ -17,6 +17,7 @@ const COPY = {
     search: "ابحث في المدونة",
     all: "الكل",
     filterLabel: "التصنيف",
+    tagLabel: "مواضيع نشرة دوام",
     empty: "ما لقينا مقالات تطابق بحثك.",
     clear: "امسح البحث",
   },
@@ -29,6 +30,7 @@ const COPY = {
     search: "Search the blog",
     all: "All",
     filterLabel: "Category",
+    tagLabel: "Dawam topics",
     empty: "No articles match your search.",
     clear: "Clear search",
   },
@@ -43,14 +45,23 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
     () => Array.from(new Set(allPosts.map((p) => p.category[locale]))),
     [allPosts, locale],
   );
+  const tags = Object.values(DAWAM_TAGS).map((tg) => tg[locale]);
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState<string | null>(null);
+  // Several filters can be on at once.
+  const [cats, setCats] = useState<string[]>([]);
+  const [tagSel, setTagSel] = useState<string[]>([]);
+  const toggle = (list: string[], v: string) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
+  const clearFilters = () => {
+    setCats([]);
+    setTagSel([]);
+  };
   const q = normalize(query);
   const posts = allPosts.filter(
     (p) =>
-      (!category || p.category[locale] === category) &&
+      matchesFilters(p, locale, cats, tagSel) &&
       (!q || normalize(`${p.title} ${p.excerpt} ${p.category[locale]} ${p.tag?.[locale] ?? ""}`).includes(q)),
   );
+  const noFilter = cats.length === 0 && tagSel.length === 0;
 
   return (
     <ArticleLayout
@@ -93,46 +104,39 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
             />
           </label>
           <div role="group" aria-label={c.filterLabel} className="flex flex-wrap items-center gap-2">
-            {[null, ...categories].map((cat) => {
-              const active = category === cat;
-              return (
-                <button
-                  key={cat ?? "all"}
-                  type="button"
-                  aria-pressed={active}
-                  data-blog-filter={cat ?? ""}
-                  onClick={() => setCategory(cat)}
-                  className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-colors ${
-                    active
-                      ? "border-ink bg-ink text-white"
-                      : "border-ink/20 bg-white text-ink hover:border-pink hover:text-pink"
-                  }`}
-                >
-                  {cat && DAWAM_NAMES.has(cat) ? (
-                    <>
-                      <span className="sr-only">{cat}</span>
-                      <span
-                        aria-hidden="true"
-                        className="block h-[22px] w-[46px] bg-current"
-                        style={{
-                          WebkitMaskImage: "url(/blog/dawam-logo-black.png)",
-                          maskImage: "url(/blog/dawam-logo-black.png)",
-                          WebkitMaskSize: "contain",
-                          maskSize: "contain",
-                          WebkitMaskRepeat: "no-repeat",
-                          maskRepeat: "no-repeat",
-                          WebkitMaskPosition: "center",
-                          maskPosition: "center",
-                        }}
-                      />
-                    </>
-                  ) : (
-                    (cat ?? c.all)
-                  )}
-                </button>
-              );
-            })}
+            <FilterChip active={noFilter} onClick={clearFilters} data-blog-filter="">
+              {c.all}
+            </FilterChip>
+            {categories.map((cat) => (
+              <FilterChip
+                key={cat}
+                active={cats.includes(cat)}
+                onClick={() => setCats(toggle(cats, cat))}
+                data-blog-filter={cat}
+              >
+                {DAWAM_NAMES.has(cat) ? <DawamLogo label={cat} /> : cat}
+              </FilterChip>
+            ))}
           </div>
+        </div>
+        <div role="group" aria-label={c.tagLabel} className="mt-4 flex flex-wrap items-center gap-2">
+          {tags.map((tg) => {
+            const on = tagSel.includes(tg);
+            return (
+              <button
+                key={tg}
+                type="button"
+                aria-pressed={on}
+                data-blog-tag={tg}
+                onClick={() => setTagSel(toggle(tagSel, tg))}
+                className={`rounded-full border px-4 py-1.5 text-xs font-medium transition-colors ${
+                  on ? "border-pink bg-pink text-white" : "border-pink/40 bg-white text-pink hover:border-pink"
+                }`}
+              >
+                {tg}
+              </button>
+            );
+          })}
         </div>
       </section>
 
@@ -144,7 +148,7 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
               type="button"
               onClick={() => {
                 setQuery("");
-                setCategory(null);
+                clearFilters();
               }}
               className="mt-4 text-sm font-medium text-pink underline underline-offset-4"
             >
@@ -158,6 +162,7 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
               key={post.path}
               data-blog-post
               data-category={post.category[locale]}
+              data-tag={post.tag?.[locale] ?? ""}
               data-text={`${post.title} ${post.excerpt} ${post.category[locale]} ${post.tag?.[locale] ?? ""}`}
             >
               <PostCard post={post} locale={locale} featured={false} />
@@ -193,4 +198,61 @@ function normalize(text: string) {
     .replace(/ى/g, "ي")
     .replace(/ة/g, "ه")
     .trim();
+}
+
+/**
+ * Filters combine like this: a نشرة دوام post shows when one of its tags is picked, or when
+ * نشرة دوام is picked and no tag is; any other post shows when its category is picked.
+ */
+function matchesFilters(p: BlogPost, locale: BlogLang, cats: string[], tags: string[]) {
+  if (cats.length === 0 && tags.length === 0) return true;
+  const cat = p.category[locale];
+  const tag = p.tag?.[locale];
+  if (DAWAM_NAMES.has(cat) && tags.length > 0) return !!tag && tags.includes(tag);
+  return cats.includes(cat) || (!!tag && tags.includes(tag));
+}
+
+function FilterChip({
+  active,
+  onClick,
+  children,
+  ...rest
+}: { active: boolean; onClick: () => void; children: ReactNode; "data-blog-filter": string }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={active}
+      onClick={onClick}
+      {...rest}
+      className={`rounded-full border px-5 py-2.5 text-sm font-medium transition-colors ${
+        active ? "border-ink bg-ink text-white" : "border-ink/20 bg-white text-ink hover:border-pink hover:text-pink"
+      }`}
+    >
+      {children}
+    </button>
+  );
+}
+
+/** The Dawam logo drawn in the button's text colour. */
+function DawamLogo({ label }: { label: string }) {
+  const mask = "url(/blog/dawam-logo-black.png)";
+  return (
+    <>
+      <span className="sr-only">{label}</span>
+      <span
+        aria-hidden="true"
+        className="block h-[22px] w-[46px] bg-current"
+        style={{
+          WebkitMaskImage: mask,
+          maskImage: mask,
+          WebkitMaskSize: "contain",
+          maskSize: "contain",
+          WebkitMaskRepeat: "no-repeat",
+          maskRepeat: "no-repeat",
+          WebkitMaskPosition: "center",
+          maskPosition: "center",
+        }}
+      />
+    </>
+  );
 }
