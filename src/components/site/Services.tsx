@@ -33,7 +33,7 @@ export function Services() {
                       {t(k)}
                     </a>
                     <Link
-                      to={lang === "en" ? "/en/employee-recognition-campaigns" : "/ar/employee-recognition-campaigns"}
+                      to={lang === "en" ? "/en/blog/employee-recognition-campaigns" : "/ar/blog/employee-recognition-campaigns"}
                       className="text-sm font-medium text-white/80 underline underline-offset-4 hover:text-pink transition-colors"
                     >
                       {t("svc_recognition_guide")}

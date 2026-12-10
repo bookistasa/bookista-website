@@ -4,12 +4,18 @@ import { openContact } from "@/lib/contact";
 import logo from "@/assets/brand/logo-color.svg.asset.json";
 import { useT, type Lang } from "@/lib/i18n";
 
+export type SwitchHref =
+  | "/ar/blog"
+  | "/en/blog"
+  | "/ar/blog/employee-recognition-campaigns"
+  | "/en/blog/employee-recognition-campaigns";
+
 type NavProps = {
   alwaysVisible?: boolean;
   homeHref?: "/" | "/en";
   sectionPrefix?: "" | "/" | "/en";
   activeLang?: Lang;
-  switchToHref?: "/ar/employee-recognition-campaigns" | "/en/employee-recognition-campaigns";
+  switchToHref?: SwitchHref;
   ctaHref?: string;
 };
 
@@ -65,6 +71,9 @@ export function Nav({
         <a href={`${sectionPrefix}${servicesHash}`} className="hover:opacity-70 transition-opacity">{t("nav_services")}</a>
         <a href={`${sectionPrefix}#process`} className="hover:opacity-70 transition-opacity">{t("nav_process")}</a>
         <a href={`${sectionPrefix}#contact`} className="hover:opacity-70 transition-opacity">{t("nav_contact")}</a>
+        <Link to={currentLang === "en" ? "/en/blog" : "/ar/blog"} className="hover:opacity-70 transition-opacity">
+          {t("nav_blog")}
+        </Link>
       </nav>
       <div className="flex items-center gap-3">
         {switchToHref ? (

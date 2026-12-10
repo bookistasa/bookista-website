@@ -77,9 +77,14 @@ export function Contact() {
             <div className="text-ink/80">{t("contact_rights")}</div>
           </div>
           <div className="pt-4 border-t border-ink/10 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-ink/75">
-            <span className="font-semibold text-ink/85">{lang === "en" ? "Resources" : "مجلة بوكيستا"}</span>
             <Link
-              to="/employee-appreciation-programs-films-live-events"
+              to={lang === "en" ? "/en/blog" : "/ar/blog"}
+              className="font-semibold text-ink/85 hover:text-pink transition-colors"
+            >
+              {t("blog_name")}
+            </Link>
+            <Link
+              to="/en/blog/employee-appreciation-programs-films-live-events"
               dir="ltr"
               className="hover:text-pink transition-colors underline-offset-4 hover:underline"
             >

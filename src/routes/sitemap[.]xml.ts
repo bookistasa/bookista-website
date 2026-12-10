@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
+import { BLOG_POSTS } from "@/lib/blog";
 
 const BASE_URL = "https://bookista.sa";
 
@@ -17,14 +18,14 @@ export const Route = createFileRoute("/sitemap.xml")({
         const entries: SitemapEntry[] = [
           { path: "/", changefreq: "weekly", priority: "1.0" },
           { path: "/en", changefreq: "weekly", priority: "0.9" },
-          { path: "/ar/employee-recognition-campaigns", changefreq: "monthly", priority: "0.8" },
-          { path: "/en/employee-recognition-campaigns", changefreq: "monthly", priority: "0.8" },
-          {
-            path: "/employee-appreciation-programs-films-live-events",
-            lastmod: "2026-11-25",
-            changefreq: "monthly",
+          { path: "/ar/blog", changefreq: "weekly", priority: "0.8" },
+          { path: "/en/blog", changefreq: "weekly", priority: "0.8" },
+          ...BLOG_POSTS.map((p) => ({
+            path: p.path,
+            lastmod: p.published,
+            changefreq: "monthly" as const,
             priority: "0.8",
-          },
+          })),
           { path: "/request-a-project", changefreq: "monthly", priority: "0.8" },
           { path: "/privacy-policy", changefreq: "yearly", priority: "0.3" },
         ];

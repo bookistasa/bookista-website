@@ -97,6 +97,7 @@ function EnglishPage() {
           <a href="#process" className="hover:text-pink transition-colors">Our process</a>
           <a href="#work" className="hover:text-pink transition-colors">Our work</a>
           <a href="#contact" className="hover:text-pink transition-colors">Contact</a>
+          <Link to="/en/blog" className="hover:text-pink transition-colors">Blog</Link>
         </nav>
         <div className="flex items-center gap-3">
           <Link
@@ -147,7 +148,7 @@ function EnglishPage() {
                   <span>{item}</span>
                   {item === "Recognition and achievement campaigns" && (
                     <Link
-                      to="/en/employee-recognition-campaigns"
+                      to="/en/blog/employee-recognition-campaigns"
                       className="ms-3 inline-block font-sans text-sm font-medium text-white/80 underline underline-offset-4 hover:text-pink transition-colors"
                     >
                       Read the planning guide
@@ -268,9 +269,11 @@ function EnglishPage() {
                 <div className="text-ink/80">© 2026 Bookista. All rights reserved.</div>
               </div>
               <div className="pt-4 border-t border-ink/10 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-ink/75">
-                <span className="font-semibold text-ink/85">Resources</span>
+                <Link to="/en/blog" className="font-semibold text-ink/85 hover:text-pink transition-colors">
+                  Bookista Blog
+                </Link>
                 <Link
-                  to="/employee-appreciation-programs-films-live-events"
+                  to="/en/blog/employee-appreciation-programs-films-live-events"
                   className="hover:text-pink transition-colors underline-offset-4 hover:underline"
                 >
                   Employee appreciation programs: films, live events and a 12-week launch timeline

@@ -1,23 +1,26 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import logo from "@/assets/brand/logo-color.svg.asset.json";
-import { Nav } from "@/components/site/Nav";
+import { Nav, type SwitchHref } from "@/components/site/Nav";
 import { QuickContact } from "@/components/site/QuickContact";
 import { useT, type Lang } from "@/lib/i18n";
 
 type ArticleLayoutProps = {
   locale?: Lang;
-  alternateHref?: "/ar/employee-recognition-campaigns" | "/en/employee-recognition-campaigns";
+  alternateHref?: SwitchHref;
   ctaHref?: string;
+  /** Show a "back to the blog" link under the header (on blog posts) */
+  showBlogBack?: boolean;
   children: ReactNode;
 };
 
-export function ArticleLayout({ locale, alternateHref, ctaHref, children }: ArticleLayoutProps) {
+export function ArticleLayout({ locale, alternateHref, ctaHref, showBlogBack, children }: ArticleLayoutProps) {
   const { t, lang } = useT();
   const displayLang = locale ?? lang;
   const homeHref: "/" | "/en" = displayLang === "en" ? "/en" : "/";
   const sectionPrefix: "/" | "/en" = displayLang === "en" ? "/en" : "/";
   const servicesHash = displayLang === "en" ? "#what-we-make" : "#services";
+  const blogHref: "/ar/blog" | "/en/blog" = displayLang === "en" ? "/en/blog" : "/ar/blog";
 
   return (
     <div
@@ -34,7 +37,22 @@ export function ArticleLayout({ locale, alternateHref, ctaHref, children }: Arti
         ctaHref={ctaHref}
       />
 
-      <main className="flex-1">{children}</main>
+      <main className="flex-1">
+        {showBlogBack && (
+          <div className="bg-pearl">
+            <div className="max-w-[760px] mx-auto px-6 md:px-12 pt-8 -mb-4 md:-mb-8">
+              <Link
+                to={blogHref}
+                className="inline-flex items-center gap-2 text-sm font-medium text-ink/70 hover:text-pink transition-colors"
+              >
+                <span aria-hidden="true">{displayLang === "en" ? "←" : "→"}</span>
+                {t("blog_name")}
+              </Link>
+            </div>
+          </div>
+        )}
+        {children}
+      </main>
 
       <footer className="bg-haze text-ink px-6 md:px-12 py-12 mt-16 border-t border-ink/15">
         <div className="max-w-[1400px] mx-auto flex flex-col gap-6 text-sm pb-16 md:pb-0">
@@ -65,9 +83,11 @@ export function ArticleLayout({ locale, alternateHref, ctaHref, children }: Arti
             <div className="text-ink/80">{t("contact_rights")}</div>
           </div>
           <div className="pt-4 border-t border-ink/10 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-ink/75">
-            <span className="font-semibold text-ink/85">{displayLang === "en" ? "Resources" : "مجلة بوكيستا"}</span>
+            <Link to={blogHref} className="font-semibold text-ink/85 hover:text-pink transition-colors">
+              {t("blog_name")}
+            </Link>
             <Link
-              to="/employee-appreciation-programs-films-live-events"
+              to="/en/blog/employee-appreciation-programs-films-live-events"
               dir="ltr"
               className="hover:text-pink transition-colors underline-offset-4 hover:underline"
             >

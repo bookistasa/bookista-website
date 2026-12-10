@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BlogRouteImport } from './routes/blog'
 import { Route as EmployeeAppreciationProgramsFilmsLiveEventsRouteImport } from './routes/employee-appreciation-programs-films-live-events'
 import { Route as EnRouteImport } from './routes/en'
 import { Route as FeedbackRouteImport } from './routes/feedback'
@@ -19,10 +20,20 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ArEmployeeRecognitionCampaignsRouteImport } from './routes/ar.employee-recognition-campaigns'
 import { Route as EnEmployeeRecognitionCampaignsRouteImport } from './routes/en_.employee-recognition-campaigns'
 import { Route as ApiPublicProjectRequestRouteImport } from './routes/api/public/project-request'
+import { Route as ArBlogIndexRouteImport } from './routes/ar.blog.index'
+import { Route as ArBlogEmployeeRecognitionCampaignsRouteImport } from './routes/ar.blog.employee-recognition-campaigns'
+import { Route as EnBlogIndexRouteImport } from './routes/en_.blog.index'
+import { Route as EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRouteImport } from './routes/en_.blog.employee-appreciation-programs-films-live-events'
+import { Route as EnBlogEmployeeRecognitionCampaignsRouteImport } from './routes/en_.blog.employee-recognition-campaigns'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogRoute = BlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EmployeeAppreciationProgramsFilmsLiveEventsRoute =
@@ -73,9 +84,38 @@ const ApiPublicProjectRequestRoute = ApiPublicProjectRequestRouteImport.update({
   path: '/api/public/project-request',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ArBlogIndexRoute = ArBlogIndexRouteImport.update({
+  id: '/ar/blog/',
+  path: '/ar/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArBlogEmployeeRecognitionCampaignsRoute =
+  ArBlogEmployeeRecognitionCampaignsRouteImport.update({
+    id: '/ar/blog/employee-recognition-campaigns',
+    path: '/ar/blog/employee-recognition-campaigns',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnBlogIndexRoute = EnBlogIndexRouteImport.update({
+  id: '/en_/blog/',
+  path: '/en/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRoute =
+  EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRouteImport.update({
+    id: '/en_/blog/employee-appreciation-programs-films-live-events',
+    path: '/en/blog/employee-appreciation-programs-films-live-events',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnBlogEmployeeRecognitionCampaignsRoute =
+  EnBlogEmployeeRecognitionCampaignsRouteImport.update({
+    id: '/en_/blog/employee-recognition-campaigns',
+    path: '/en/blog/employee-recognition-campaigns',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/blog': typeof BlogRoute
   '/employee-appreciation-programs-films-live-events': typeof EmployeeAppreciationProgramsFilmsLiveEventsRoute
   '/en': typeof EnRoute
   '/feedback': typeof FeedbackRoute
@@ -85,9 +125,15 @@ export interface FileRoutesByFullPath {
   '/ar/employee-recognition-campaigns': typeof ArEmployeeRecognitionCampaignsRoute
   '/en/employee-recognition-campaigns': typeof EnEmployeeRecognitionCampaignsRoute
   '/api/public/project-request': typeof ApiPublicProjectRequestRoute
+  '/ar/blog/employee-recognition-campaigns': typeof ArBlogEmployeeRecognitionCampaignsRoute
+  '/en/blog/employee-appreciation-programs-films-live-events': typeof EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRoute
+  '/en/blog/employee-recognition-campaigns': typeof EnBlogEmployeeRecognitionCampaignsRoute
+  '/ar/blog/': typeof ArBlogIndexRoute
+  '/en/blog/': typeof EnBlogIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/blog': typeof BlogRoute
   '/employee-appreciation-programs-films-live-events': typeof EmployeeAppreciationProgramsFilmsLiveEventsRoute
   '/en': typeof EnRoute
   '/feedback': typeof FeedbackRoute
@@ -97,10 +143,16 @@ export interface FileRoutesByTo {
   '/ar/employee-recognition-campaigns': typeof ArEmployeeRecognitionCampaignsRoute
   '/en/employee-recognition-campaigns': typeof EnEmployeeRecognitionCampaignsRoute
   '/api/public/project-request': typeof ApiPublicProjectRequestRoute
+  '/ar/blog/employee-recognition-campaigns': typeof ArBlogEmployeeRecognitionCampaignsRoute
+  '/en/blog/employee-appreciation-programs-films-live-events': typeof EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRoute
+  '/en/blog/employee-recognition-campaigns': typeof EnBlogEmployeeRecognitionCampaignsRoute
+  '/ar/blog': typeof ArBlogIndexRoute
+  '/en/blog': typeof EnBlogIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/blog': typeof BlogRoute
   '/employee-appreciation-programs-films-live-events': typeof EmployeeAppreciationProgramsFilmsLiveEventsRoute
   '/en': typeof EnRoute
   '/feedback': typeof FeedbackRoute
@@ -110,11 +162,17 @@ export interface FileRoutesById {
   '/ar/employee-recognition-campaigns': typeof ArEmployeeRecognitionCampaignsRoute
   '/en_/employee-recognition-campaigns': typeof EnEmployeeRecognitionCampaignsRoute
   '/api/public/project-request': typeof ApiPublicProjectRequestRoute
+  '/ar/blog/employee-recognition-campaigns': typeof ArBlogEmployeeRecognitionCampaignsRoute
+  '/en_/blog/employee-appreciation-programs-films-live-events': typeof EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRoute
+  '/en_/blog/employee-recognition-campaigns': typeof EnBlogEmployeeRecognitionCampaignsRoute
+  '/ar/blog/': typeof ArBlogIndexRoute
+  '/en_/blog/': typeof EnBlogIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/blog'
     | '/employee-appreciation-programs-films-live-events'
     | '/en'
     | '/feedback'
@@ -124,9 +182,15 @@ export interface FileRouteTypes {
     | '/ar/employee-recognition-campaigns'
     | '/en/employee-recognition-campaigns'
     | '/api/public/project-request'
+    | '/ar/blog/employee-recognition-campaigns'
+    | '/en/blog/employee-appreciation-programs-films-live-events'
+    | '/en/blog/employee-recognition-campaigns'
+    | '/ar/blog/'
+    | '/en/blog/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/blog'
     | '/employee-appreciation-programs-films-live-events'
     | '/en'
     | '/feedback'
@@ -136,9 +200,15 @@ export interface FileRouteTypes {
     | '/ar/employee-recognition-campaigns'
     | '/en/employee-recognition-campaigns'
     | '/api/public/project-request'
+    | '/ar/blog/employee-recognition-campaigns'
+    | '/en/blog/employee-appreciation-programs-films-live-events'
+    | '/en/blog/employee-recognition-campaigns'
+    | '/ar/blog'
+    | '/en/blog'
   id:
     | '__root__'
     | '/'
+    | '/blog'
     | '/employee-appreciation-programs-films-live-events'
     | '/en'
     | '/feedback'
@@ -148,10 +218,16 @@ export interface FileRouteTypes {
     | '/ar/employee-recognition-campaigns'
     | '/en_/employee-recognition-campaigns'
     | '/api/public/project-request'
+    | '/ar/blog/employee-recognition-campaigns'
+    | '/en_/blog/employee-appreciation-programs-films-live-events'
+    | '/en_/blog/employee-recognition-campaigns'
+    | '/ar/blog/'
+    | '/en_/blog/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BlogRoute: typeof BlogRoute
   EmployeeAppreciationProgramsFilmsLiveEventsRoute: typeof EmployeeAppreciationProgramsFilmsLiveEventsRoute
   EnRoute: typeof EnRoute
   FeedbackRoute: typeof FeedbackRoute
@@ -161,6 +237,11 @@ export interface RootRouteChildren {
   ArEmployeeRecognitionCampaignsRoute: typeof ArEmployeeRecognitionCampaignsRoute
   EnEmployeeRecognitionCampaignsRoute: typeof EnEmployeeRecognitionCampaignsRoute
   ApiPublicProjectRequestRoute: typeof ApiPublicProjectRequestRoute
+  ArBlogEmployeeRecognitionCampaignsRoute: typeof ArBlogEmployeeRecognitionCampaignsRoute
+  EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRoute: typeof EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRoute
+  EnBlogEmployeeRecognitionCampaignsRoute: typeof EnBlogEmployeeRecognitionCampaignsRoute
+  ArBlogIndexRoute: typeof ArBlogIndexRoute
+  EnBlogIndexRoute: typeof EnBlogIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -170,6 +251,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog': {
+      id: '/blog'
+      path: '/blog'
+      fullPath: '/blog'
+      preLoaderRoute: typeof BlogRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/employee-appreciation-programs-films-live-events': {
@@ -235,11 +323,47 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiPublicProjectRequestRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ar/blog/': {
+      id: '/ar/blog/'
+      path: '/ar/blog'
+      fullPath: '/ar/blog/'
+      preLoaderRoute: typeof ArBlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/blog/employee-recognition-campaigns': {
+      id: '/ar/blog/employee-recognition-campaigns'
+      path: '/ar/blog/employee-recognition-campaigns'
+      fullPath: '/ar/blog/employee-recognition-campaigns'
+      preLoaderRoute: typeof ArBlogEmployeeRecognitionCampaignsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en_/blog/': {
+      id: '/en_/blog/'
+      path: '/en/blog'
+      fullPath: '/en/blog/'
+      preLoaderRoute: typeof EnBlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en_/blog/employee-appreciation-programs-films-live-events': {
+      id: '/en_/blog/employee-appreciation-programs-films-live-events'
+      path: '/en/blog/employee-appreciation-programs-films-live-events'
+      fullPath: '/en/blog/employee-appreciation-programs-films-live-events'
+      preLoaderRoute: typeof EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en_/blog/employee-recognition-campaigns': {
+      id: '/en_/blog/employee-recognition-campaigns'
+      path: '/en/blog/employee-recognition-campaigns'
+      fullPath: '/en/blog/employee-recognition-campaigns'
+      preLoaderRoute: typeof EnBlogEmployeeRecognitionCampaignsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BlogRoute: BlogRoute,
   EmployeeAppreciationProgramsFilmsLiveEventsRoute:
     EmployeeAppreciationProgramsFilmsLiveEventsRoute,
   EnRoute: EnRoute,
@@ -250,6 +374,14 @@ const rootRouteChildren: RootRouteChildren = {
   ArEmployeeRecognitionCampaignsRoute: ArEmployeeRecognitionCampaignsRoute,
   EnEmployeeRecognitionCampaignsRoute: EnEmployeeRecognitionCampaignsRoute,
   ApiPublicProjectRequestRoute: ApiPublicProjectRequestRoute,
+  ArBlogEmployeeRecognitionCampaignsRoute:
+    ArBlogEmployeeRecognitionCampaignsRoute,
+  EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRoute:
+    EnBlogEmployeeAppreciationProgramsFilmsLiveEventsRoute,
+  EnBlogEmployeeRecognitionCampaignsRoute:
+    EnBlogEmployeeRecognitionCampaignsRoute,
+  ArBlogIndexRoute: ArBlogIndexRoute,
+  EnBlogIndexRoute: EnBlogIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
