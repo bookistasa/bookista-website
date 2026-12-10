@@ -48,8 +48,6 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
       (!category || p.category[locale] === category) &&
       (!q || normalize(`${p.title} ${p.excerpt} ${p.category[locale]}`).includes(q)),
   );
-  // A wide first card only when it keeps the two-column rows even (odd count, 3 or more).
-  const featureFirst = posts.length >= 3 && posts.length % 2 === 1;
 
   return (
     <ArticleLayout
@@ -131,16 +129,15 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
             </button>
           </div>
         )}
-        <ul className="grid md:grid-cols-2 gap-6 md:gap-8">
-          {posts.map((post, i) => (
+        <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+          {posts.map((post) => (
             <li
               key={post.path}
-              className={featureFirst && i === 0 ? "md:col-span-2" : undefined}
               data-blog-post
               data-category={post.category[locale]}
               data-text={`${post.title} ${post.excerpt} ${post.category[locale]}`}
             >
-              <PostCard post={post} locale={locale} featured={featureFirst && i === 0} />
+              <PostCard post={post} locale={locale} featured={false} />
             </li>
           ))}
         </ul>

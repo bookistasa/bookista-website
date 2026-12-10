@@ -45,8 +45,8 @@ export const BLOG_POSTS: BlogPost[] = [
     published: "2026-12-10",
     category: DAWAM,
     translationPath: "/en/blog/work-friends-productivity",
-    image: "/blog/work-friends-ar.webp",
-    imageJpg: "/blog/work-friends-ar.jpg",
+    image: "/blog/work-friends.webp",
+    imageJpg: "/blog/work-friends.jpg",
     imageAlt: "موظفين اثنين في مطبخ المكتب، واحد حاط يده على كتف صاحبه وهم يطالعون من الشباك",
     story: {
       lead: "إذا عندك صاحب قريب في الدوام، غالباً بتكون أسعد بوظيفتك، وبتاخذ إجازات مرضية أقل، وبيكون حماسك لشغلك وإنتاجيتك أعلى.",
@@ -112,8 +112,8 @@ export const BLOG_POSTS: BlogPost[] = [
     published: "2026-12-10",
     category: DAWAM,
     translationPath: "/ar/blog/work-friends-productivity",
-    image: "/blog/work-friends-en.webp",
-    imageJpg: "/blog/work-friends-en.jpg",
+    image: "/blog/work-friends.webp",
+    imageJpg: "/blog/work-friends.jpg",
     imageAlt: "Two colleagues in an office kitchen, one with his arm around the other, looking out of the window",
     story: {
       lead: "If you have a close friend at work, you are likely to be happier in your job, take fewer sick days, and be more engaged and more productive.",
