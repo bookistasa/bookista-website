@@ -220,7 +220,7 @@ export const BLOG_POSTS: BlogPost[] = [
     path: "/en/blog/employee-appreciation-programs-films-live-events",
     image: "/blog/employee-appreciation-programs.webp",
     imageJpg: "/blog/employee-appreciation-programs.jpg",
-    imageAlt: "Employees in an event hall watching a film on a large screen",
+    imageAlt: "An employee awards night in a ballroom: a colleague receives an award on stage while others applaud at their tables",
     title:
       "Employee appreciation programs built around films and live events: design guide and 12-week launch timeline",
     excerpt:
@@ -235,7 +235,7 @@ export const BLOG_POSTS: BlogPost[] = [
     path: "/ar/blog/employee-appreciation-programs-films-live-events",
     image: "/blog/employee-appreciation-programs.webp",
     imageJpg: "/blog/employee-appreciation-programs.jpg",
-    imageAlt: "موظفين وموظفات في قاعة فعالية يشاهدون فيلم على شاشة كبيرة",
+    imageAlt: "حفل تكريم موظفين في قاعة، موظف يستلم درع على المسرح والحضور يصفقون حول الطاولات",
     title: "برامج تقدير الموظفين بالأفلام والفعاليات: دليل التصميم وخطة إطلاق في 12 أسبوع",
     excerpt:
       "كم ياخذ برنامج تقدير فيه فيلم وفعالية حضورية (من 10 إلى 14 أسبوع)، وكيف تصممونه، وكيف تخلونه يشبه ثقافة شركتكم.",
