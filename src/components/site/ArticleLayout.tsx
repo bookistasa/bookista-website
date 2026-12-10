@@ -122,7 +122,7 @@ export function ArticleLayout({ locale, alternateHref, ctaHref, postPath, childr
               </Link>
               <span className="text-ink/80 max-w-sm leading-relaxed">{t("contact_tagline")}</span>
             </div>
-            <nav aria-label="Footer" className="flex flex-wrap gap-6 md:gap-8 text-ink/90">
+            <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-3 text-ink/90">
               <a href={`${sectionPrefix}#work`} className="hover:text-pink transition-colors">
                 {t("nav_work")}
               </a>
@@ -135,31 +135,14 @@ export function ArticleLayout({ locale, alternateHref, ctaHref, postPath, childr
               <a href={`${sectionPrefix}#contact`} className="hover:text-pink transition-colors">
                 {t("nav_contact")}
               </a>
+              <Link to={blogHref} className="hover:text-pink transition-colors">
+                {t("nav_blog")}
+              </Link>
               <Link to="/privacy-policy" className="hover:text-pink transition-colors">
                 {t("privacy_footer")}
               </Link>
             </nav>
-            <div className="text-ink/80">{t("contact_rights")}</div>
-          </div>
-          <div className="pt-4 border-t border-ink/10 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-ink/75">
-            <Link to={blogHref} className="font-semibold text-ink/85 hover:text-pink transition-colors">
-              {t("blog_name")}
-            </Link>
-            {displayLang === "en" ? (
-              <Link
-                to="/en/blog/employee-appreciation-programs-films-live-events"
-                className="hover:text-pink transition-colors underline-offset-4 hover:underline"
-              >
-                Employee appreciation programs: films, live events and a 12-week launch timeline
-              </Link>
-            ) : (
-              <Link
-                to="/ar/blog/employee-appreciation-programs-films-live-events"
-                className="hover:text-pink transition-colors underline-offset-4 hover:underline"
-              >
-                برامج تقدير الموظفين بالأفلام والفعاليات
-              </Link>
-            )}
+            <div className="text-ink/80 md:whitespace-nowrap">{t("contact_rights")}</div>
           </div>
         </div>
       </footer>

@@ -67,37 +67,15 @@ export function Contact() {
               <img src={logo.url} alt="Bookista" className="h-8 md:h-10 w-auto" />
               <span className="text-ink/80 max-w-sm leading-relaxed">{t("contact_tagline")}</span>
             </div>
-            <nav className="flex flex-wrap gap-8 text-ink/90">
+            <nav className="flex flex-wrap gap-x-6 gap-y-3 text-ink/90">
               <a href="#work" className="hover:text-pink">{t("nav_work")}</a>
               <a href="#services" className="hover:text-pink">{t("nav_services")}</a>
               <a href="#process" className="hover:text-pink">{t("nav_process")}</a>
               <a href="#contact" className="hover:text-pink">{t("nav_contact")}</a>
+              <Link to={lang === "en" ? "/en/blog" : "/ar/blog"} className="hover:text-pink">{t("nav_blog")}</Link>
               <Link to="/privacy-policy" className="hover:text-pink">{t("privacy_footer")}</Link>
             </nav>
-            <div className="text-ink/80">{t("contact_rights")}</div>
-          </div>
-          <div className="pt-4 border-t border-ink/10 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-ink/75">
-            <Link
-              to={lang === "en" ? "/en/blog" : "/ar/blog"}
-              className="font-semibold text-ink/85 hover:text-pink transition-colors"
-            >
-              {t("blog_name")}
-            </Link>
-            {lang === "en" ? (
-              <Link
-                to="/en/blog/employee-appreciation-programs-films-live-events"
-                className="hover:text-pink transition-colors underline-offset-4 hover:underline"
-              >
-                Employee appreciation programs: films, live events and a 12-week launch timeline
-              </Link>
-            ) : (
-              <Link
-                to="/ar/blog/employee-appreciation-programs-films-live-events"
-                className="hover:text-pink transition-colors underline-offset-4 hover:underline"
-              >
-                برامج تقدير الموظفين بالأفلام والفعاليات
-              </Link>
-            )}
+            <div className="text-ink/80 md:whitespace-nowrap">{t("contact_rights")}</div>
           </div>
         </footer>
       </div>
