@@ -18,7 +18,7 @@ export type BlogPost = {
   translationPath?: string;
 };
 
-const GUIDES = { ar: "أدلة", en: "Guides" };
+const GUIDE = { ar: "دليل", en: "Guide" };
 
 export const BLOG_POSTS: BlogPost[] = [
   {
@@ -29,7 +29,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "دليل لتخطيط حملات تقدير الموظفين في السعودية، من تحديد الإنجاز والفريق إلى اختيار الفيلم أو الفعالية وطريقة قياس الأثر.",
     published: "2026-11-25",
-    category: GUIDES,
+    category: GUIDE,
     translationPath: "/en/blog/employee-recognition-campaigns",
   },
   {
@@ -40,7 +40,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "From choosing whose work to celebrate to deciding when a film or live event makes sense, and how to measure the impact.",
     published: "2026-11-25",
-    category: GUIDES,
+    category: GUIDE,
     translationPath: "/ar/blog/employee-recognition-campaigns",
   },
   {
@@ -52,7 +52,19 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "How long a film and live event appreciation program takes (10 to 14 weeks), how to design it, and how to keep it true to your culture.",
     published: "2026-11-25",
-    category: GUIDES,
+    category: GUIDE,
+    translationPath: "/ar/blog/employee-appreciation-programs-films-live-events",
+  },
+  {
+    id: "employee-appreciation-programs-films-live-events",
+    lang: "ar",
+    path: "/ar/blog/employee-appreciation-programs-films-live-events",
+    title: "برامج تقدير الموظفين بالأفلام والفعاليات: دليل التصميم وخطة إطلاق في 12 أسبوع",
+    excerpt:
+      "كم ياخذ برنامج تقدير فيه فيلم وفعالية حضورية (من 10 إلى 14 أسبوع)، وكيف تصممونه، وكيف تخلونه يشبه ثقافة شركتكم.",
+    published: "2026-11-25",
+    category: GUIDE,
+    translationPath: "/en/blog/employee-appreciation-programs-films-live-events",
   },
 ];
 

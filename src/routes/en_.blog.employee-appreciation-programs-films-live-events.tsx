@@ -149,7 +149,12 @@ export const Route = createFileRoute("/en_/blog/employee-appreciation-programs-f
       { name: "twitter:title", content: PAGE_TITLE },
       { name: "twitter:description", content: PAGE_DESCRIPTION },
     ],
-    links: [{ rel: "canonical", href: PAGE_URL }],
+    links: [
+      { rel: "canonical", href: PAGE_URL },
+      { rel: "alternate", hrefLang: "ar-SA", href: "https://bookista.sa/ar/blog/employee-appreciation-programs-films-live-events" },
+      { rel: "alternate", hrefLang: "en-SA", href: PAGE_URL },
+      { rel: "alternate", hrefLang: "x-default", href: "https://bookista.sa/ar/blog/employee-appreciation-programs-films-live-events" },
+    ],
     scripts: [
       { type: "application/ld+json", children: JSON.stringify(ARTICLE_JSON_LD) },
       { type: "application/ld+json", children: JSON.stringify(FAQ_JSON_LD) },
@@ -159,7 +164,7 @@ export const Route = createFileRoute("/en_/blog/employee-appreciation-programs-f
 
 function AppreciationProgramsGuidePage() {
   return (
-    <ArticleLayout locale="en" alternateHref="/ar/blog" showBlogBack>
+    <ArticleLayout locale="en" alternateHref="/ar/blog/employee-appreciation-programs-films-live-events" showBlogBack>
       <article lang="en" dir="ltr" className="text-left">
         <div className="bg-pearl border-b border-haze py-12 md:py-16">
           <div className="max-w-[760px] mx-auto px-6 md:px-12">

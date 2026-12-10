@@ -86,13 +86,21 @@ export function ArticleLayout({ locale, alternateHref, ctaHref, showBlogBack, ch
             <Link to={blogHref} className="font-semibold text-ink/85 hover:text-pink transition-colors">
               {t("blog_name")}
             </Link>
-            <Link
-              to="/en/blog/employee-appreciation-programs-films-live-events"
-              dir="ltr"
-              className="hover:text-pink transition-colors underline-offset-4 hover:underline"
-            >
-              Employee appreciation programs: films, live events and a 12-week launch timeline
-            </Link>
+            {displayLang === "en" ? (
+              <Link
+                to="/en/blog/employee-appreciation-programs-films-live-events"
+                className="hover:text-pink transition-colors underline-offset-4 hover:underline"
+              >
+                Employee appreciation programs: films, live events and a 12-week launch timeline
+              </Link>
+            ) : (
+              <Link
+                to="/ar/blog/employee-appreciation-programs-films-live-events"
+                className="hover:text-pink transition-colors underline-offset-4 hover:underline"
+              >
+                برامج تقدير الموظفين بالأفلام والفعاليات
+              </Link>
+            )}
           </div>
         </div>
       </footer>

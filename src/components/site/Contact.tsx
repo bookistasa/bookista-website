@@ -83,13 +83,21 @@ export function Contact() {
             >
               {t("blog_name")}
             </Link>
-            <Link
-              to="/en/blog/employee-appreciation-programs-films-live-events"
-              dir="ltr"
-              className="hover:text-pink transition-colors underline-offset-4 hover:underline"
-            >
-              Employee appreciation programs: films, live events and a 12-week launch timeline
-            </Link>
+            {lang === "en" ? (
+              <Link
+                to="/en/blog/employee-appreciation-programs-films-live-events"
+                className="hover:text-pink transition-colors underline-offset-4 hover:underline"
+              >
+                Employee appreciation programs: films, live events and a 12-week launch timeline
+              </Link>
+            ) : (
+              <Link
+                to="/ar/blog/employee-appreciation-programs-films-live-events"
+                className="hover:text-pink transition-colors underline-offset-4 hover:underline"
+              >
+                برامج تقدير الموظفين بالأفلام والفعاليات
+              </Link>
+            )}
           </div>
         </footer>
       </div>

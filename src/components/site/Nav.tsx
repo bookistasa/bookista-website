@@ -8,7 +8,9 @@ export type SwitchHref =
   | "/ar/blog"
   | "/en/blog"
   | "/ar/blog/employee-recognition-campaigns"
-  | "/en/blog/employee-recognition-campaigns";
+  | "/en/blog/employee-recognition-campaigns"
+  | "/ar/blog/employee-appreciation-programs-films-live-events"
+  | "/en/blog/employee-appreciation-programs-films-live-events";
 
 type NavProps = {
   alwaysVisible?: boolean;
