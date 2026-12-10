@@ -23,9 +23,10 @@ export function StoryArticle({ post }: { post: BlogPost }) {
       <article lang={l} dir={isAr ? "rtl" : "ltr"}>
         <div className="bg-pearl border-b border-haze pt-12 md:pt-16 pb-10">
           <div className="max-w-[760px] mx-auto px-6 md:px-12">
-            <span className="inline-block rounded-full border border-pink/60 bg-pink/5 px-3 py-1 text-xs font-medium text-pink">
-              {post.category[l]}
-            </span>
+            <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
+              <span className="rounded-full border border-pink/60 bg-pink/5 px-3 py-1 text-pink">{post.category[l]}</span>
+              {post.tag && <span className="rounded-full bg-pink px-3 py-1 text-white">{post.tag[l]}</span>}
+            </div>
             <h1 className="mt-5 font-display text-3xl sm:text-4xl md:text-5xl text-ink leading-tight">{post.title}</h1>
             <p className="mt-5 text-sm md:text-base text-muted-foreground">
               <time dateTime={post.published}>{formatBlogDate(post.published, l)}</time>

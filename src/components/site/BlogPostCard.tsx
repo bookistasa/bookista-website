@@ -32,6 +32,9 @@ export function PostCard({ post, locale, featured }: { post: BlogPost; locale: B
         <span className="rounded-full border border-pink/60 bg-pink/5 px-3 py-1 text-pink">
           {post.category[locale]}
         </span>
+        {post.tag && (
+          <span className="rounded-full bg-pink px-3 py-1 text-white">{post.tag[locale]}</span>
+        )}
         {otherLang && (
           <span className="rounded-full border border-ink/20 px-3 py-1 text-ink/70">{c.otherLang}</span>
         )}

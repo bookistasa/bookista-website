@@ -4,6 +4,9 @@ import { PostCard } from "@/components/site/BlogPostCard";
 import { postsForBlogHome, type BlogLang } from "@/lib/blog";
 import { useT } from "@/lib/i18n";
 
+/** The نشرة دوام filter shows the Dawam logo (in the button's text colour) instead of its name. */
+const DAWAM_NAMES = new Set(["نشرة دوام", "Dawam"]);
+
 const COPY = {
   ar: {
     titleA: "مدونة",
@@ -46,7 +49,7 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
   const posts = allPosts.filter(
     (p) =>
       (!category || p.category[locale] === category) &&
-      (!q || normalize(`${p.title} ${p.excerpt} ${p.category[locale]}`).includes(q)),
+      (!q || normalize(`${p.title} ${p.excerpt} ${p.category[locale]} ${p.tag?.[locale] ?? ""}`).includes(q)),
   );
 
   return (
@@ -105,7 +108,27 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
                       : "border-ink/20 bg-white text-ink hover:border-pink hover:text-pink"
                   }`}
                 >
-                  {cat ?? c.all}
+                  {cat && DAWAM_NAMES.has(cat) ? (
+                    <>
+                      <span className="sr-only">{cat}</span>
+                      <span
+                        aria-hidden="true"
+                        className="block h-[22px] w-[46px] bg-current"
+                        style={{
+                          WebkitMaskImage: "url(/blog/dawam-logo-black.png)",
+                          maskImage: "url(/blog/dawam-logo-black.png)",
+                          WebkitMaskSize: "contain",
+                          maskSize: "contain",
+                          WebkitMaskRepeat: "no-repeat",
+                          maskRepeat: "no-repeat",
+                          WebkitMaskPosition: "center",
+                          maskPosition: "center",
+                        }}
+                      />
+                    </>
+                  ) : (
+                    (cat ?? c.all)
+                  )}
                 </button>
               );
             })}
@@ -135,7 +158,7 @@ export function BlogHome({ locale }: { locale: BlogLang }) {
               key={post.path}
               data-blog-post
               data-category={post.category[locale]}
-              data-text={`${post.title} ${post.excerpt} ${post.category[locale]}`}
+              data-text={`${post.title} ${post.excerpt} ${post.category[locale]} ${post.tag?.[locale] ?? ""}`}
             >
               <PostCard post={post} locale={locale} featured={false} />
             </li>

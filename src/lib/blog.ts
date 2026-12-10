@@ -14,6 +14,8 @@ export type BlogPost = {
   /** ISO date, YYYY-MM-DD */
   published: string;
   category: { ar: string; en: string };
+  /** Topic tag, e.g. the نشرة دوام tag the post carried (دراسات، محلي…) */
+  tag?: { ar: string; en: string };
   /** Path of the same post in the other language, if there is one */
   translationPath?: string;
   /** Cover image (1600×838) under /public, and its alt text */
@@ -34,6 +36,19 @@ export type BlogStory = {
 const GUIDE = { ar: "دليل", en: "Guide" };
 const DAWAM = { ar: "نشرة دوام", en: "Dawam" };
 
+/** نشرة دوام topic tags, as on the posts, with their English names. */
+export const DAWAM_TAGS = {
+  local: { ar: "محلي", en: "Local" },
+  global: { ar: "عالمي", en: "Global" },
+  studies: { ar: "دراسات", en: "Studies" },
+  ai: { ar: "ذكاء اصطناعي", en: "AI" },
+  numbers: { ar: "أرقام", en: "Numbers" },
+  quotes: { ar: "قالوا", en: "Quotes" },
+  weird: { ar: "غريبة", en: "Weird" },
+  health: { ar: "صحة", en: "Health" },
+  growth: { ar: "تطوير", en: "Growth" },
+} as const;
+
 export const BLOG_POSTS: BlogPost[] = [
   {
     id: "work-friends-productivity",
@@ -44,6 +59,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "دراسة من كلية هاملتون: اللي عندهم أصحاب مقربين في الشغل أسعد بوظيفتهم وياخذون إجازات مرضية أقل. وأرقام Gallup وKPMG تقول نفس الشي.",
     published: "2026-12-10",
     category: DAWAM,
+    tag: DAWAM_TAGS.studies,
     translationPath: "/en/blog/work-friends-productivity",
     image: "/blog/work-friends.webp",
     imageJpg: "/blog/work-friends.jpg",
@@ -111,6 +127,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "A Hamilton College study: people with close friends at work are happier in their jobs and take fewer sick days. Gallup and KPMG data point the same way.",
     published: "2026-12-10",
     category: DAWAM,
+    tag: DAWAM_TAGS.studies,
     translationPath: "/ar/blog/work-friends-productivity",
     image: "/blog/work-friends.webp",
     imageJpg: "/blog/work-friends.jpg",
