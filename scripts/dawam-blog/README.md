@@ -1,8 +1,9 @@
 # نشرة دوام → blog (automatic)
 
 Every نشرة دوام post that goes out on Instagram gets its own story on the Bookista blog
-(«مدونة بوكيستا», bookista.sa/ar/blog and /en/blog). The scheduled task «Dawam blog» does this
-shortly after each Instagram post, following the steps below.
+(«مدونة بوكيستا», bookista.sa/ar/blog and /en/blog). The scheduled task «Dawam publisher» makes
+the story about 45 minutes before the post, following the steps below, then posts on Instagram
+with «حاب تعرف التفاصيل؟» and the story's link at the end of the caption.
 
 ## What one story is
 
