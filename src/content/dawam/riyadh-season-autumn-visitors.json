@@ -1,0 +1,88 @@
+{
+  "id": "riyadh-season-autumn-visitors",
+  "published": "2026-12-10",
+  "tag": "local",
+  "ar": {
+    "title": "أكثر من 1.2 مليون زائر حضروا موسم الرياض في إجازة الخريف",
+    "excerpt": "الإجازة جات مع افتتاح وندر جاردن ومهرجان الإثنوسبورت بـ38 رياضة ولعبة تقليدية.",
+    "imageAlt": "زوار يمشون في ممر مضاء بالأنوار في إحدى مناطق موسم الرياض بالليل",
+    "story": {
+      "lead": "أعلن رئيس مجلس إدارة الهيئة العامة للترفيه تركي آل الشيخ إن موسم الرياض استقبل أكثر من مليون و200 ألف زائر خلال إجازة الخريف، اللي شهدت إقبال على مناطق الموسم وفعالياته مع افتتاح وجهات جديدة.",
+      "sections": [
+        {
+          "heading": "مهرجان الإثنوسبورت: 38 رياضة ولعبة تقليدية",
+          "paragraphs": [
+            "تزامنت الإجازة مع مهرجان الإثنوسبورت الثقافي في المربع الجديد، وهي أول نسخة له تُقام خارج تركيا.",
+            "المهرجان عرّف الزوار على موروث الشعوب من خلال 38 رياضة ولعبة تقليدية، منها المصارعة والفروسية والرماية بالقوس والألعاب الشعبية، مع تجارب تفاعلية مصاحبة."
+          ]
+        },
+        {
+          "heading": "وندر جاردن في بوليفارد سيتي",
+          "paragraphs": [
+            "شهدت الفترة افتتاح وندر جاردن في بوليفارد سيتي، وفيه ألعاب وتجارب ترفيهية وعروض للعائلات والأطفال، منها العرض العالمي «مس ريتشل»."
+          ]
+        },
+        {
+          "heading": "وش كان فيه بعد",
+          "bullets": [
+            "بوليفارد وورلد: مناطق تستحضر ثقافات دول العالم، فيها عروض وألعاب ومطاعم وتجارب تفاعلية.",
+            "متاهة الحصن: تحديات للي يدورون المغامرة، تحتاج مهارة وقدرة على تجاوز العقبات.",
+            "المسرح: عدد من المسرحيات والعروض اللي تناولت موضوعات اجتماعية متنوعة."
+          ]
+        },
+        {
+          "heading": "النسخة السابعة",
+          "paragraphs": [
+            "موسم الرياض في نسخته السابعة، ويقدّم برنامج يجمع الترفيه العائلي والمسرح والحفلات والفعاليات الرياضية، إلى جانب وجهات المطاعم والتسوق، ويستقطب زوار من داخل المملكة وخارجها."
+          ]
+        }
+      ],
+      "sources": [
+        { "label": "سبق، 30 نوفمبر 2026", "url": "https://sabq.org/article/47mo1zy" },
+        { "label": "الوطن، 30 نوفمبر 2026", "url": "https://www.alwatan.com.sa/ampArticle/1190253" },
+        { "label": "⁨Saudi Gazette⁩، 30 نوفمبر 2026", "url": "https://saudigazette.com.sa/article/666643/saudi-arabia/riyadh-season-draws-over-12-million-visitors-during-autumn-break" }
+      ]
+    }
+  },
+  "en": {
+    "title": "Over 1.2 million people visited Riyadh Season during the autumn break",
+    "excerpt": "The break came with the opening of Wonder Garden and an Ethnosport festival of 38 traditional sports and games.",
+    "imageAlt": "Visitors walking along a lit-up path in one of Riyadh Season's zones at night",
+    "story": {
+      "lead": "General Entertainment Authority chairman Turki Al-Sheikh announced that Riyadh Season welcomed more than 1.2 million visitors during the autumn break, as new destinations opened and families flocked to the season's zones and events.",
+      "sections": [
+        {
+          "heading": "Ethnosport: 38 traditional sports and games",
+          "paragraphs": [
+            "The break coincided with the Ethnosport Cultural Festival at New Murabba, the festival's first edition held outside Türkiye.",
+            "It introduced visitors to the heritage of communities around the world through 38 traditional sports and games, including wrestling, horse riding, archery and folk games, alongside interactive experiences."
+          ]
+        },
+        {
+          "heading": "Wonder Garden at Boulevard City",
+          "paragraphs": [
+            "Wonder Garden opened at Boulevard City during the break, with rides, entertainment experiences and shows for families and children, including the international show Ms Rachel."
+          ]
+        },
+        {
+          "heading": "What else was on",
+          "bullets": [
+            "Boulevard World: zones themed on cultures from around the world, with shows, games, restaurants and interactive experiences.",
+            "The Fortress maze: challenges for adventure seekers that take skill and the ability to get past obstacles.",
+            "Theatre: several plays and shows on a range of social topics."
+          ]
+        },
+        {
+          "heading": "The seventh edition",
+          "paragraphs": [
+            "Riyadh Season is in its seventh edition, with a programme that combines family entertainment, theatre, concerts and sports events, plus dining and shopping destinations, drawing visitors from Saudi Arabia and abroad."
+          ]
+        }
+      ],
+      "sources": [
+        { "label": "Saudi Gazette, November 30, 2026", "url": "https://saudigazette.com.sa/article/666643/saudi-arabia/riyadh-season-draws-over-12-million-visitors-during-autumn-break" },
+        { "label": "Sabq, November 30, 2026", "url": "https://sabq.org/article/47mo1zy" }
+      ]
+    }
+  }
+}
