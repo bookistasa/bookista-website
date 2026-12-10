@@ -2,8 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { BlogHome } from "@/components/site/BlogHome";
 import { BLOG_POSTS } from "@/lib/blog";
 
-const TITLE = "Bookista Blog | Internal Communications and Company Culture";
-const DESCRIPTION = "The Bookista Blog: guides and ideas on internal communications and company culture in Saudi Arabia, from recognition campaigns to films and live events.";
+const TITLE = "Bookista Blog | Ideas and News About the Workplace";
+const DESCRIPTION = "The Bookista Blog: ideas and news about the workplace in Saudi Arabia, from internal communications and recognition guides to employee news.";
 const URL = "https://bookista.sa/en/blog";
 const OTHER_URL = "https://bookista.sa/ar/blog";
 

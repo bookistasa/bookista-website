@@ -2,8 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { BlogHome } from "@/components/site/BlogHome";
 import { BLOG_POSTS } from "@/lib/blog";
 
-const TITLE = "مدونة بوكيستا | أدلة وأفكار عن التواصل الداخلي وثقافة الشركات";
-const DESCRIPTION = "مدونة بوكيستا: أدلة وأفكار عن التواصل الداخلي وثقافة الشركات في السعودية، من حملات تقدير الموظفين إلى الأفلام والفعاليات.";
+const TITLE = "مدونة بوكيستا | أفكار وأخبار تهم بيئة العمل";
+const DESCRIPTION = "مدونة بوكيستا: أفكار وأخبار تهم بيئة العمل في السعودية، من أدلة التواصل الداخلي وتقدير الموظفين إلى أخبار الموظفين.";
 const URL = "https://bookista.sa/ar/blog";
 const OTHER_URL = "https://bookista.sa/en/blog";
 
