@@ -1,5 +1,5 @@
 import { ArticleLayout } from "@/components/site/ArticleLayout";
-import { formatBlogDate, type BlogPost } from "@/lib/blog";
+import { formatBlogDate, isDawam, type BlogPost } from "@/lib/blog";
 
 const COPY = {
   ar: { sourceLabel: "المصادر" },
@@ -24,8 +24,8 @@ export function StoryArticle({ post }: { post: BlogPost }) {
         <div className="bg-pearl border-b border-haze pt-12 md:pt-16 pb-10">
           <div className="max-w-[760px] mx-auto px-6 md:px-12">
             <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
-              <span className="rounded-full border border-pink/60 bg-pink/5 px-3 py-1 text-pink">{post.category[l]}</span>
-              {post.tag && <span className="rounded-full bg-pink px-3 py-1 text-white">{post.tag[l]}</span>}
+              <span className={isDawam(post) ? "rounded-full border border-purple/60 bg-purple/5 px-3 py-1 text-purple" : "rounded-full border border-pink/60 bg-pink/5 px-3 py-1 text-pink"}>{post.category[l]}</span>
+              {post.tag && <span className={isDawam(post) ? "rounded-full bg-purple px-3 py-1 text-white" : "rounded-full bg-pink px-3 py-1 text-white"}>{post.tag[l]}</span>}
             </div>
             <h1 className="mt-5 font-display text-3xl sm:text-4xl md:text-5xl text-ink leading-tight">{post.title}</h1>
             <p className="mt-5 text-sm md:text-base text-muted-foreground">

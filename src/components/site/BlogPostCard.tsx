@@ -1,4 +1,4 @@
-import { formatBlogDate, type BlogLang, type BlogPost } from "@/lib/blog";
+import { formatBlogDate, isDawam, type BlogLang, type BlogPost } from "@/lib/blog";
 
 const CARD_COPY = {
   ar: { read: "اقرأ المقال", otherLang: "بالإنجليزية" },
@@ -29,11 +29,11 @@ export function PostCard({ post, locale, featured }: { post: BlogPost; locale: B
       )}
       <div className="flex flex-1 flex-col p-7 md:p-9">
       <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
-        <span className="rounded-full border border-pink/60 bg-pink/5 px-3 py-1 text-pink">
+        <span className={isDawam(post) ? "rounded-full border border-purple/60 bg-purple/5 px-3 py-1 text-purple" : "rounded-full border border-pink/60 bg-pink/5 px-3 py-1 text-pink"}>
           {post.category[locale]}
         </span>
         {post.tag && (
-          <span className="rounded-full bg-pink px-3 py-1 text-white">{post.tag[locale]}</span>
+          <span className={isDawam(post) ? "rounded-full bg-purple px-3 py-1 text-white" : "rounded-full bg-pink px-3 py-1 text-white"}>{post.tag[locale]}</span>
         )}
         {otherLang && (
           <span className="rounded-full border border-ink/20 px-3 py-1 text-ink/70">{c.otherLang}</span>

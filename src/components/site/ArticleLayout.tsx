@@ -101,7 +101,7 @@ export function ArticleLayout({ locale, alternateHref, ctaHref, postPath, childr
                   {isEn ? "All articles" : "كل المقالات"}
                 </Link>
               </div>
-              <ul className="mt-8 grid md:grid-cols-2 gap-6 md:gap-8">
+              <ul className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
                 {related.map((p) => (
                   <li key={p.path}>
                     <PostCard post={p} locale={displayLang} featured={false} />
