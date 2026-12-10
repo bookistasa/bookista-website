@@ -3,6 +3,7 @@ import {
   EmployeeRecognitionGuide,
   RECOGNITION_GUIDE_PUBLISHED,
 } from "@/components/site/EmployeeRecognitionGuide";
+import { coverMeta } from "@/lib/blog";
 
 const TITLE = "كيف تخطط لحملة تقدير الموظفين في السعودية؟ | بوكيستا";
 const DESCRIPTION =
@@ -83,7 +84,8 @@ export const Route = createFileRoute("/ar/blog/employee-recognition-campaigns")(
       { property: "og:type", content: "article" },
       { property: "og:url", content: URL },
       { property: "og:locale", content: "ar_SA" },
-      { name: "twitter:card", content: "summary" },
+      ...coverMeta("/ar/blog/employee-recognition-campaigns"),
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITLE },
       { name: "twitter:description", content: DESCRIPTION },
     ],

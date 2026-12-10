@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { ArticleLayout } from "@/components/site/ArticleLayout";
+import { coverMeta, postCover } from "@/lib/blog";
 
 const H1 = "برامج تقدير الموظفين بالأفلام والفعاليات: دليل التصميم وخطة إطلاق في 12 أسبوع";
 const PAGE_TITLE = `${H1} | بوكيستا`;
@@ -150,7 +151,8 @@ export const Route = createFileRoute("/ar/blog/employee-appreciation-programs-fi
       { property: "og:url", content: PAGE_URL },
       { property: "og:locale", content: "ar_SA" },
       { property: "og:site_name", content: "Bookista" },
-      { name: "twitter:card", content: "summary" },
+      ...coverMeta(POST_PATH),
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: PAGE_TITLE },
       { name: "twitter:description", content: PAGE_DESCRIPTION },
     ],
@@ -168,6 +170,8 @@ export const Route = createFileRoute("/ar/blog/employee-appreciation-programs-fi
 });
 
 function ArabicAppreciationGuidePage() {
+  const cover = postCover(POST_PATH);
+  const COVER_NOTE = "صورة توضيحية مولّدة بالذكاء الاصطناعي";
   return (
     <ArticleLayout
       locale="ar"
@@ -186,6 +190,13 @@ function ArabicAppreciationGuidePage() {
             </p>
           </div>
         </div>
+
+        {cover && (
+          <figure className="max-w-[960px] mx-auto px-6 md:px-12 mt-10">
+            <img src={cover.src} alt={cover.alt} width={1600} height={838} className="block w-full rounded-3xl bg-ink" />
+            <figcaption className="mt-3 text-xs text-ink/55">{COVER_NOTE}</figcaption>
+          </figure>
+        )}
 
         <div className="max-w-[760px] mx-auto px-6 md:px-12 py-10 md:py-14">
           <p className="text-lg md:text-xl leading-relaxed text-ink/90">

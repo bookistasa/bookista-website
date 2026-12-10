@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { ArticleLayout } from "@/components/site/ArticleLayout";
+import { coverMeta, postCover } from "@/lib/blog";
 
 const PAGE_TITLE =
   "Employee Appreciation Programs Built Around Films and Live Events: Design Guide and 12-Week Launch Timeline";
@@ -146,7 +147,8 @@ export const Route = createFileRoute("/en_/blog/employee-appreciation-programs-f
       { property: "og:type", content: "article" },
       { property: "og:url", content: PAGE_URL },
       { property: "og:site_name", content: "Bookista" },
-      { name: "twitter:card", content: "summary" },
+      ...coverMeta(POST_PATH),
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: PAGE_TITLE },
       { name: "twitter:description", content: PAGE_DESCRIPTION },
     ],
@@ -164,6 +166,8 @@ export const Route = createFileRoute("/en_/blog/employee-appreciation-programs-f
 });
 
 function AppreciationProgramsGuidePage() {
+  const cover = postCover(POST_PATH);
+  const COVER_NOTE = "Illustrative image generated with AI";
   return (
     <ArticleLayout locale="en" alternateHref="/ar/blog/employee-appreciation-programs-films-live-events" postPath={POST_PATH}>
       <article lang="en" dir="ltr" className="text-left">
@@ -175,6 +179,13 @@ function AppreciationProgramsGuidePage() {
             <p className="mt-5 text-sm md:text-base text-muted-foreground">Last updated: November 2026</p>
           </div>
         </div>
+
+        {cover && (
+          <figure className="max-w-[960px] mx-auto px-6 md:px-12 mt-10">
+            <img src={cover.src} alt={cover.alt} width={1600} height={838} className="block w-full rounded-3xl bg-ink" />
+            <figcaption className="mt-3 text-xs text-ink/55">{COVER_NOTE}</figcaption>
+          </figure>
+        )}
 
         <div className="max-w-[760px] mx-auto px-6 md:px-12 py-10 md:py-14">
           <p className="text-lg md:text-xl leading-relaxed text-ink/90">

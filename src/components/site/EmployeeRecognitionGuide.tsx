@@ -1,5 +1,6 @@
 import { ArticleLayout } from "@/components/site/ArticleLayout";
 import type { Lang } from "@/lib/i18n";
+import { postCover } from "@/lib/blog";
 
 const LINK_CLS = "font-medium text-ink underline decoration-pink/70 underline-offset-4 hover:text-pink transition-colors";
 const H2_CLS = "font-display text-2xl md:text-3xl text-ink mt-12 mb-4";
@@ -12,6 +13,8 @@ export function EmployeeRecognitionGuide({ locale }: { locale: Lang }) {
   const isAr = locale === "ar";
   const alternateHref = isAr ? "/en/blog/employee-recognition-campaigns" : "/ar/blog/employee-recognition-campaigns";
   const POST_PATH = isAr ? "/ar/blog/employee-recognition-campaigns" : "/en/blog/employee-recognition-campaigns";
+  const cover = postCover(POST_PATH);
+  const COVER_NOTE = isAr ? "صورة توضيحية مولّدة بالذكاء الاصطناعي" : "Illustrative image generated with AI";
   const inquiryHref = isAr ? "/request-a-project?lang=ar" : "/request-a-project?lang=en";
 
   return (
@@ -32,6 +35,13 @@ export function EmployeeRecognitionGuide({ locale }: { locale: Lang }) {
           </p>
         </div>
       </div>
+
+      {cover && (
+        <figure className="max-w-[960px] mx-auto px-6 md:px-12 mt-10">
+          <img src={cover.src} alt={cover.alt} width={1600} height={838} className="block w-full rounded-3xl bg-ink" />
+          <figcaption className="mt-3 text-xs text-ink/55">{COVER_NOTE}</figcaption>
+        </figure>
+      )}
 
       <article className="max-w-[760px] mx-auto px-6 md:px-12 py-10 md:py-14">
         {isAr ? <ArabicBody inquiryHref={inquiryHref} /> : <EnglishBody inquiryHref={inquiryHref} />}

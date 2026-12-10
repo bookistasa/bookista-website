@@ -190,6 +190,9 @@ export const BLOG_POSTS: BlogPost[] = [
     id: "employee-recognition-campaigns",
     lang: "ar",
     path: "/ar/blog/employee-recognition-campaigns",
+    image: "/blog/employee-recognition-campaigns.webp",
+    imageJpg: "/blog/employee-recognition-campaigns.jpg",
+    imageAlt: "أيادي موظفين يصفقون حول طاولة اجتماعات عليها درع تكريم زجاجي وشهادة شكر",
     title: "كيف تخطط لحملة تقدير الموظفين في شركتك؟",
     excerpt:
       "دليل لتخطيط حملات تقدير الموظفين في السعودية، من تحديد الإنجاز والفريق إلى اختيار الفيلم أو الفعالية وطريقة قياس الأثر.",
@@ -201,6 +204,9 @@ export const BLOG_POSTS: BlogPost[] = [
     id: "employee-recognition-campaigns",
     lang: "en",
     path: "/en/blog/employee-recognition-campaigns",
+    image: "/blog/employee-recognition-campaigns.webp",
+    imageJpg: "/blog/employee-recognition-campaigns.jpg",
+    imageAlt: "Employees applauding around a meeting table with a glass award and a framed certificate",
     title: "How to plan an employee recognition campaign in Saudi Arabia",
     excerpt:
       "From choosing whose work to celebrate to deciding when a film or live event makes sense, and how to measure the impact.",
@@ -212,6 +218,9 @@ export const BLOG_POSTS: BlogPost[] = [
     id: "employee-appreciation-programs-films-live-events",
     lang: "en",
     path: "/en/blog/employee-appreciation-programs-films-live-events",
+    image: "/blog/employee-appreciation-programs.webp",
+    imageJpg: "/blog/employee-appreciation-programs.jpg",
+    imageAlt: "Employees in an event hall watching a film on a large screen",
     title:
       "Employee appreciation programs built around films and live events: design guide and 12-week launch timeline",
     excerpt:
@@ -224,6 +233,9 @@ export const BLOG_POSTS: BlogPost[] = [
     id: "employee-appreciation-programs-films-live-events",
     lang: "ar",
     path: "/ar/blog/employee-appreciation-programs-films-live-events",
+    image: "/blog/employee-appreciation-programs.webp",
+    imageJpg: "/blog/employee-appreciation-programs.jpg",
+    imageAlt: "موظفين وموظفات في قاعة فعالية يشاهدون فيلم على شاشة كبيرة",
     title: "برامج تقدير الموظفين بالأفلام والفعاليات: دليل التصميم وخطة إطلاق في 12 أسبوع",
     excerpt:
       "كم ياخذ برنامج تقدير فيه فيلم وفعالية حضورية (من 10 إلى 14 أسبوع)، وكيف تصممونه، وكيف تخلونه يشبه ثقافة شركتكم.",
@@ -264,4 +276,23 @@ export function permanentRedirect(request: Request, to: string) {
 
 export function findStory(lang: BlogLang, slug: string) {
   return BLOG_POSTS.find((p) => p.lang === lang && p.story && p.path === `/${lang}/blog/${slug}`);
+}
+
+/** Cover image (with its alt text) for the guide pages, and the meta tags that share it. */
+export function postCover(path: string) {
+  const p = BLOG_POSTS.find((x) => x.path === path);
+  return p?.image ? { src: p.image, alt: p.imageAlt ?? "", jpg: p.imageJpg } : undefined;
+}
+
+export function coverMeta(path: string) {
+  const c = postCover(path);
+  if (!c?.jpg) return [];
+  const url = `https://bookista.sa${c.jpg}`;
+  return [
+    { property: "og:image", content: url },
+    { property: "og:image:width", content: "1600" },
+    { property: "og:image:height", content: "838" },
+    { property: "og:image:alt", content: c.alt },
+    { name: "twitter:image", content: url },
+  ];
 }
