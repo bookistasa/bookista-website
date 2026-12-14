@@ -1,0 +1,86 @@
+{
+  "id": "saudis-private-sector-204k",
+  "published": "2026-12-16",
+  "publishAt": "2026-12-16T12:30:00+03:00",
+  "tag": "numbers",
+  "ar": {
+    "title": "السعوديين في القطاع الخاص زادوا 204 آلاف خلال سنة",
+    "excerpt": "ووصل عددهم 2.689 مليون، و130 ألف دخلوا القطاع الخاص لأول مرة.",
+    "imageAlt": "موظفون بالثوب والشماغ يمشون من الخلف باتجاه أبراج مكاتب زجاجية",
+    "story": {
+      "lead": "حسب تقرير «لمحة عن سوق العمل» من المرصد الوطني للعمل، وصل عدد السعوديين العاملين في القطاع الخاص قرابة 2.689 مليون بنهاية الربع الثاني 2026، بزيادة 204 آلاف خلال سنة.",
+      "sections": [
+        {
+          "heading": "130 ألف لأول مرة",
+          "paragraphs": [
+            "قرابة 130 ألف سعودي وسعودية دخلوا القطاع الخاص لأول مرة خلال نفس الربع."
+          ]
+        },
+        {
+          "heading": "الرياض أولاً",
+          "paragraphs": [
+            "46.4% من السعوديين في القطاع الخاص يشتغلون في الرياض، يعني قرابة 1.249 مليون، وبعدها المنطقة الشرقية بـ23% ومكة المكرمة بـ18.8%."
+          ]
+        },
+        {
+          "heading": "الرواتب",
+          "paragraphs": [
+            "متوسط الأجر الشهري وصل 9,493 ريال، بزيادة 5.4% خلال سنة، والأجر الوسيط 5,050 ريال."
+          ]
+        },
+        {
+          "heading": "القطاعات الأسرع نمواً",
+          "paragraphs": [
+            "توظيف السعوديين في الأنشطة العقارية زاد 29.3% خلال سنة، وبعده المعلومات والاتصالات بـ28.4%."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "مال، 29 أكتوبر 2026",
+          "url": "https://maaal.com/news/details/130-%D8%A3%D9%84%D9%81-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%88%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%8A%D8%AF%D8%AE/"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Saudis in the private sector grew by 204,000 in a year",
+    "excerpt": "Their number reached 2.689 million, with 130,000 joining the private sector for the first time.",
+    "imageAlt": "Men in thobes and shemaghs walking away from the camera towards glass office towers",
+    "story": {
+      "lead": "According to the National Labour Observatory's Labour Market Snapshot, about 2.689 million Saudis worked in the private sector at the end of Q2 2026, up 204,000 in a year.",
+      "sections": [
+        {
+          "heading": "130,000 first-timers",
+          "paragraphs": [
+            "About 130,000 Saudi men and women joined the private sector for the first time in the same quarter."
+          ]
+        },
+        {
+          "heading": "Riyadh leads",
+          "paragraphs": [
+            "46.4% of Saudis in the private sector work in Riyadh, about 1.249 million, followed by the Eastern Province at 23% and Makkah at 18.8%."
+          ]
+        },
+        {
+          "heading": "Pay",
+          "paragraphs": [
+            "The average monthly wage reached SAR 9,493, up 5.4% in a year, and the median wage is SAR 5,050."
+          ]
+        },
+        {
+          "heading": "Fastest-growing sectors",
+          "paragraphs": [
+            "Saudi employment in real estate grew 29.3% in a year, followed by information and communications at 28.4%."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Maaal, October 29, 2026",
+          "url": "https://maaal.com/news/details/130-%D8%A3%D9%84%D9%81-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%88%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%8A%D8%AF%D8%AE/"
+        }
+      ]
+    }
+  }
+}

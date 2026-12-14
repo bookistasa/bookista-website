@@ -1,0 +1,89 @@
+{
+  "id": "ai-saves-a-workday",
+  "published": "2026-12-13",
+  "tag": "ai",
+  "ar": {
+    "title": "42% من الموظفين اللي يستخدمون الذكاء الاصطناعي بانتظام يوفرون يوم شغل كامل كل أسبوع",
+    "excerpt": "بس أغلبهم ما أحد قال لهم وش يسوون بالوقت اللي وفّروه.",
+    "imageAlt": "موظفة من الخلف على مكتبها قدام لابتوب فيه أداة ذكاء اصطناعي",
+    "story": {
+      "lead": "حسب تقرير «الذكاء الاصطناعي في العمل» الرابع من مجموعة بوسطن الاستشارية (BCG)، 42% من موظفي الخط الأمامي اللي يستخدمون الذكاء الاصطناعي بانتظام يقولون إنه يوفر لهم يوم شغل كامل أو أكثر كل أسبوع.",
+      "sections": [
+        {
+          "heading": "74% صاروا يستخدمونه بانتظام",
+          "paragraphs": [
+            "نسبة موظفي الخط الأمامي، يعني الموظفين بدون مسؤوليات إدارية، اللي يستخدمون الذكاء الاصطناعي بانتظام وصلت 74%، بزيادة أكثر من 20 نقطة مئوية.",
+            "والشرق الأوسط من المناطق اللي استخدامها أعلى من المتوسط العالمي، مع الهند والبرازيل وجنوب أفريقيا."
+          ]
+        },
+        {
+          "heading": "الوقت يتوفر.. بس وين يروح؟",
+          "paragraphs": [
+            "66% من اللي يوفرون وقت بالذكاء الاصطناعي يقولون إنهم ياخذون توجيه محدود أو ما ياخذون أي توجيه عن وش يسوون بهالوقت.",
+            "و47% يقضون وقت في إدارة الذكاء الاصطناعي وتوجيهه أكثر من الشغل نفسه."
+          ]
+        },
+        {
+          "heading": "رضا أعلى وضغط ذهني أكثر",
+          "paragraphs": [
+            "67% من المستخدمين المنتظمين يقولون إن الذكاء الاصطناعي حسّن رضاهم عن شغلهم، بس 41% يقولون إنه زاد الحمل الذهني عليهم."
+          ]
+        },
+        {
+          "heading": "عن الدراسة",
+          "paragraphs": [
+            "شملت الدراسة 11,749 موظف في 14 سوق، ونشرتها BCG في 3 يونيو 2026."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "BCG، 3 يونيو 2026",
+          "url": "https://www.bcg.com/press/3june2026-ai-reshaping-jobs-faster-than-companies-reshaping-work"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "42% of regular AI users save a full workday every week",
+    "excerpt": "But most of them get little or no guidance on what to do with the time they save.",
+    "imageAlt": "An employee seen from behind at her desk in front of a laptop running an AI tool",
+    "story": {
+      "lead": "According to Boston Consulting Group's fourth annual AI at Work report, 42% of frontline employees who use AI regularly say it saves them a full workday or more every week.",
+      "sections": [
+        {
+          "heading": "74% now use it regularly",
+          "paragraphs": [
+            "74% of frontline employees, meaning workers without management duties, are now regular AI users, up more than 20 percentage points.",
+            "The Middle East is among the regions where regular use is above the global average, alongside India, Brazil and South Africa."
+          ]
+        },
+        {
+          "heading": "Time saved, but spent on what?",
+          "paragraphs": [
+            "66% of those who save time with AI say they get limited or no guidance on what to do with it.",
+            "And 47% spend more time managing and directing AI than doing the work itself."
+          ]
+        },
+        {
+          "heading": "More satisfaction, more mental load",
+          "paragraphs": [
+            "67% of regular users say AI has improved their job satisfaction, but 41% report a higher cognitive load."
+          ]
+        },
+        {
+          "heading": "About the study",
+          "paragraphs": [
+            "The study surveyed 11,749 workers across 14 markets and was published by BCG on June 3, 2026."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "BCG, June 3, 2026",
+          "url": "https://www.bcg.com/press/3june2026-ai-reshaping-jobs-faster-than-companies-reshaping-work"
+        }
+      ]
+    }
+  }
+}

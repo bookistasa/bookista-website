@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
-import { BLOG_POSTS } from "@/lib/blog";
+import { livePosts } from "@/lib/blog";
 
 const BASE_URL = "https://bookista.sa";
 
@@ -20,7 +20,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/en", changefreq: "weekly", priority: "0.9" },
           { path: "/ar/blog", changefreq: "weekly", priority: "0.8" },
           { path: "/en/blog", changefreq: "weekly", priority: "0.8" },
-          ...BLOG_POSTS.map((p) => ({
+          ...livePosts().map((p) => ({
             path: p.path,
             lastmod: p.published,
             changefreq: "monthly" as const,

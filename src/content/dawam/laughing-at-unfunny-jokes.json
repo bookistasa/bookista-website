@@ -1,0 +1,107 @@
+{
+  "id": "laughing-at-unfunny-jokes",
+  "published": "2026-12-14",
+  "tag": "numbers",
+  "ar": {
+    "title": "57% من الموظفين يضحكون على نكت ما ضحّكتهم",
+    "excerpt": "و77% يضحكون 3 مرات أو أكثر في يوم الشغل.",
+    "imageAlt": "طاولة اجتماعات عليها دفاتر وأقلام وقوارير ماء وأيدي موظفين",
+    "story": {
+      "lead": "في استطلاع لموقع Monster عن الضحك في بيئة العمل، اعترف 57% من الموظفين إنهم ضحكوا على نكت ما شافوها مضحكة فعلاً.",
+      "sections": [
+        {
+          "heading": "الضحك يخفف التوتر",
+          "paragraphs": [
+            "96% يقولون إن الضحك يخفف التوتر، و95% يقولون إنه يخليهم أقرب لزملائهم.",
+            "و77% يضحكون 3 مرات على الأقل في يوم الشغل العادي."
+          ]
+        },
+        {
+          "heading": "قدام الإدارة غير",
+          "paragraphs": [
+            "76% يقل مزحهم قدام الإدارة العليا، و69% يمسكون نفسهم عن المزح أحياناً عشان ما يبانون أقل احترافية."
+          ]
+        },
+        {
+          "heading": "لما يختفي الضحك",
+          "paragraphs": [
+            "52% يشوفون إن غياب الضحك في الشغل علامة على ضغط عالي أو احتراق وظيفي.",
+            "و32% يقولون إن جو الشغل صار أكثر جدية خلال السنة الأخيرة."
+          ]
+        },
+        {
+          "heading": "وين يصير المزح؟",
+          "bullets": [
+            "66% في المحادثات الفردية",
+            "52% في البريك أو الغدا",
+            "28% في اجتماعات الفريق",
+            "26% في سلاك أو المحادثات"
+          ]
+        },
+        {
+          "heading": "عن الاستطلاع",
+          "paragraphs": [
+            "نفّذته Pollfish في 2 فبراير 2026 على أكثر من ألف موظف في أمريكا."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "⁨Monster⁩، فبراير 2026",
+          "url": "https://www.monster.com/career-advice/research/workplace-laughter-report"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "57% of employees laugh at jokes they don't find funny",
+    "excerpt": "And 77% laugh three or more times in a workday.",
+    "imageAlt": "A meeting table with notebooks, pens, water bottles and employees' hands",
+    "story": {
+      "lead": "In a Monster survey on laughter at work, 57% of employees admitted to laughing at jokes they did not actually find funny.",
+      "sections": [
+        {
+          "heading": "Laughter eases stress",
+          "paragraphs": [
+            "96% say laughter reduces stress, and 95% say it helps them feel more connected to coworkers.",
+            "And 77% laugh at least three times in a typical workday."
+          ]
+        },
+        {
+          "heading": "Different in front of the bosses",
+          "paragraphs": [
+            "76% are less likely to joke around senior leadership, and 69% hold back humor at least sometimes to avoid seeming less professional."
+          ]
+        },
+        {
+          "heading": "When the laughter stops",
+          "paragraphs": [
+            "52% see an absence of laughter at work as a sign of high stress or burnout.",
+            "And 32% say their workplace has become more serious over the past year."
+          ]
+        },
+        {
+          "heading": "Where the jokes happen",
+          "bullets": [
+            "66% in one-on-one conversations",
+            "52% during breaks or lunch",
+            "28% in team meetings",
+            "26% in Slack or chat"
+          ]
+        },
+        {
+          "heading": "About the survey",
+          "paragraphs": [
+            "Pollfish ran it on February 2, 2026, among more than 1,000 employed US workers."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Monster, February 2026",
+          "url": "https://www.monster.com/career-advice/research/workplace-laughter-report"
+        }
+      ]
+    }
+  }
+}

@@ -13,6 +13,8 @@ export type BlogPost = {
   excerpt: string;
   /** ISO date, YYYY-MM-DD */
   published: string;
+  /** Optional ISO date-time: the post stays out of lists, the sitemap and related posts until then (its own page works) */
+  publishAt?: string;
   category: { ar: string; en: string };
   /** Topic tag, e.g. the نشرة دوام tag the post carried (دراسات، محلي…) */
   tag?: { ar: string; en: string };
@@ -58,6 +60,8 @@ type DawamStoryFile = {
   id: string;
   /** YYYY-MM-DD, the day the post went out on Instagram */
   published: string;
+  /** Optional ISO date-time with offset, e.g. 2026-12-16T13:00:00+03:00: hidden from lists until then */
+  publishAt?: string;
   tag: keyof typeof DAWAM_TAGS;
   /** Cover file name under /public/blog without extension; defaults to the id */
   image?: string;
@@ -80,6 +84,7 @@ function dawamStoriesFromFiles(): BlogPost[] {
         title: t.title,
         excerpt: t.excerpt,
         published: f.published,
+        publishAt: f.publishAt,
         category: DAWAM,
         tag: DAWAM_TAGS[f.tag],
         translationPath: `/${other}/blog/${f.id}`,
@@ -453,11 +458,22 @@ export const BLOG_POSTS: BlogPost[] = [
   },
 ];
 
+/** True once a post's publishAt time has passed (or it has none). */
+export function isLive(p: BlogPost, now = Date.now()) {
+  return !p.publishAt || Date.parse(p.publishAt) <= now;
+}
+
+/** Every post that is live now. Use this for lists, the sitemap and related posts. */
+export function livePosts() {
+  return BLOG_POSTS.filter((p) => isLive(p));
+}
+
 /** Posts shown on a blog home page: posts in that language first, then posts that only exist in the other language. */
 export function postsForBlogHome(lang: BlogLang) {
-  const own = BLOG_POSTS.filter((p) => p.lang === lang);
+  const all = livePosts();
+  const own = all.filter((p) => p.lang === lang);
   const ownIds = new Set(own.map((p) => p.id));
-  const otherOnly = BLOG_POSTS.filter((p) => p.lang !== lang && !ownIds.has(p.id));
+  const otherOnly = all.filter((p) => p.lang !== lang && !ownIds.has(p.id));
   const byDate = (a: BlogPost, b: BlogPost) => b.published.localeCompare(a.published);
   return [...own.sort(byDate), ...otherOnly.sort(byDate)];
 }

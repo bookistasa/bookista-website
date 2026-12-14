@@ -1,0 +1,88 @@
+{
+  "id": "ceo-shares-240-million",
+  "published": "2026-12-16",
+  "publishAt": "2026-12-16T19:30:00+03:00",
+  "tag": "global",
+  "ar": {
+    "title": "مدير باع شركته ووزّع 240 مليون دولار على موظفينه",
+    "excerpt": "540 موظف ياخذون بالمتوسط 443 ألف دولار لكل واحد.",
+    "imageAlt": "عاملة من الخلف تقرأ رسالة داخل مصنع",
+    "story": {
+      "lead": "جراهام ووكر، رئيس شركة Fibrebond في ولاية لويزيانا الأمريكية، باع الشركة بقرابة 1.7 مليار دولار، واشترط إن 15% من قيمة البيع تروح للموظفين، يعني قرابة 240 مليون دولار.",
+      "sections": [
+        {
+          "heading": "الشرط ما ينقاش",
+          "paragraphs": [
+            "الموظفين ما كانوا يملكون أسهم في الشركة، وووكر حط الشرط على أي مشتري، ووافقت عليه شركة Eaton اللي اشترت Fibrebond."
+          ]
+        },
+        {
+          "heading": "443 ألف دولار بالمتوسط",
+          "paragraphs": [
+            "المبلغ يتوزع على 540 موظف بدوام كامل، بمتوسط قرابة 443 ألف دولار لكل واحد.",
+            "الموظف لازم يكمل 5 سنوات بعد البيع عشان ياخذ المبلغ كامل، واللي فوق 65 سنة معفيين من الشرط."
+          ]
+        },
+        {
+          "heading": "من 5.35 دولار بالساعة",
+          "paragraphs": [
+            "ليسيا كي بدأت في الشركة سنة 1995 براتب 5.35 دولار بالساعة، واستخدمت مكافأتها في سداد قرض بيتها وفتحت محل ملابس."
+          ]
+        },
+        {
+          "heading": "في مدينة صغيرة",
+          "paragraphs": [
+            "الشركة في مدينة ميندن، وعدد سكانها قرابة 12 ألف، وأسسها أبو ووكر. وأول من نشر القصة صحيفة وول ستريت جورنال."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "⁨Fortune⁩، 30 ديسمبر 2025",
+          "url": "https://fortune.com/2025/12/30/fibrebond-ceo-graham-walker-leaves-443000-to-each-employee-240-million/"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "A CEO sold his company and shared $240 million with his employees",
+    "excerpt": "540 employees get about $443,000 each on average.",
+    "imageAlt": "A worker seen from behind reading a letter inside a factory",
+    "story": {
+      "lead": "Graham Walker, chief executive of Fibrebond in Louisiana, sold the company for about $1.7 billion and required that 15% of the proceeds go to employees: about $240 million.",
+      "sections": [
+        {
+          "heading": "A non-negotiable condition",
+          "paragraphs": [
+            "Employees owned no stock in the company. Walker made the payout a condition for any buyer, and Eaton, which bought Fibrebond, agreed."
+          ]
+        },
+        {
+          "heading": "About $443,000 on average",
+          "paragraphs": [
+            "The money is shared among 540 full-time employees, about $443,000 each on average.",
+            "Employees must stay five more years to collect the full amount; those over 65 are exempt."
+          ]
+        },
+        {
+          "heading": "From $5.35 an hour",
+          "paragraphs": [
+            "Lesia Key started at the company in 1995 at $5.35 an hour. She used her bonus to pay off her mortgage and open a clothing boutique."
+          ]
+        },
+        {
+          "heading": "In a small town",
+          "paragraphs": [
+            "The company is in Minden, a town of about 12,000 people, and was founded by Walker's father. The Wall Street Journal first reported the story."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Fortune, December 30, 2025",
+          "url": "https://fortune.com/2025/12/30/fibrebond-ceo-graham-walker-leaves-443000-to-each-employee-240-million/"
+        }
+      ]
+    }
+  }
+}

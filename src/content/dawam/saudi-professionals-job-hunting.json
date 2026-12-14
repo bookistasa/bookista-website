@@ -1,0 +1,96 @@
+{
+  "id": "saudi-professionals-job-hunting",
+  "published": "2026-12-15",
+  "publishAt": "2026-12-15T19:30:00+03:00",
+  "tag": "studies",
+  "ar": {
+    "title": "8 من كل 10 موظفين في السعودية يدورون وظيفة غير اللي هم فيها",
+    "excerpt": "و97% منفتحين على فرص جديدة، رغم إن التوظيف تباطأ في 2026.",
+    "imageAlt": "يد موظف تمسك جوال فيه تطبيق وظائف على طاولة مقهى جنب كوب قهوة",
+    "story": {
+      "lead": "حسب دليل رواتب Michael Page للسعودية 2027، 78% من الموظفين في السعودية يدورون فعلاً على وظيفة جديدة، و97% منفتحين على فرص جديدة.",
+      "sections": [
+        {
+          "heading": "الراتب والترقية",
+          "paragraphs": [
+            "60% يحطون الراتب من أهم العوامل لما يقيّمون أي وظيفة، و44% يقولون إن فرص الترقية من أهم أسباب تغيير شغلهم."
+          ]
+        },
+        {
+          "heading": "سوق أهدأ وشركات أكثر انتقائية",
+          "paragraphs": [
+            "التوظيف في السعودية تباطأ في 2026، والشركات صارت أكثر انتقائية، وتركز على تطوير أفضل موظفيها والمحافظة عليهم.",
+            "ونص الشركات اللي شملها الاستطلاع تخطط تستخدم أدوات توظيف بالذكاء الاصطناعي."
+          ]
+        },
+        {
+          "heading": "المهارات الأكثر طلباً",
+          "bullets": [
+            "الذكاء الاصطناعي",
+            "تعلّم الآلة",
+            "الأمن السيبراني",
+            "تطوير البرمجيات",
+            "علوم البيانات"
+          ]
+        },
+        {
+          "heading": "القطاعات اللي توظف",
+          "paragraphs": [
+            "التقنية والإنشاءات والطاقة والرعاية الصحية والطاقة المتجددة من أقوى القطاعات في التوظيف، والدليل متفائل بحذر بتحسن التوظيف في 2027."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "⁨Gulf Business⁩، 19 نوفمبر 2026",
+          "url": "https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-jobs-78-of-professionals-seeking-new-roles-despite-hiring-slowdown/"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "8 in 10 professionals in Saudi Arabia are looking for a new job",
+    "excerpt": "And 97% are open to new opportunities, even as hiring slowed in 2026.",
+    "imageAlt": "A hand holding a phone with a jobs app on a café table next to a cup of coffee",
+    "story": {
+      "lead": "According to the Michael Page Saudi Arabia Salary Guide 2027, 78% of professionals in Saudi Arabia are actively looking for a new job, and 97% are open to new opportunities.",
+      "sections": [
+        {
+          "heading": "Pay and promotion",
+          "paragraphs": [
+            "60% rank salary among the most important factors when weighing a job, and 44% cite promotion opportunities as a main reason for changing roles."
+          ]
+        },
+        {
+          "heading": "A quieter, choosier market",
+          "paragraphs": [
+            "Hiring in Saudi Arabia slowed in 2026, and employers have become more selective, focusing on developing and keeping their strongest people.",
+            "Half of the employers surveyed plan to adopt AI-powered recruitment tools."
+          ]
+        },
+        {
+          "heading": "Most in-demand skills",
+          "bullets": [
+            "Artificial intelligence",
+            "Machine learning",
+            "Cybersecurity",
+            "Software development",
+            "Data science"
+          ]
+        },
+        {
+          "heading": "Who is hiring",
+          "paragraphs": [
+            "Technology, construction, energy, healthcare and renewable energy are among the strongest hiring sectors, and the guide is cautiously optimistic about a hiring recovery in 2027."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Gulf Business, November 19, 2026",
+          "url": "https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-jobs-78-of-professionals-seeking-new-roles-despite-hiring-slowdown/"
+        }
+      ]
+    }
+  }
+}

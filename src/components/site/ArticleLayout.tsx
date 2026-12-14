@@ -4,7 +4,7 @@ import logo from "@/assets/brand/logo-color.svg.asset.json";
 import { Nav, type SwitchHref } from "@/components/site/Nav";
 import { QuickContact } from "@/components/site/QuickContact";
 import { useT, type Lang } from "@/lib/i18n";
-import { BLOG_POSTS } from "@/lib/blog";
+import { BLOG_POSTS, livePosts } from "@/lib/blog";
 import { PostCard } from "@/components/site/BlogPostCard";
 
 type ArticleLayoutProps = {
@@ -25,7 +25,7 @@ export function ArticleLayout({ locale, alternateHref, ctaHref, postPath, childr
   const blogHref: "/ar/blog" | "/en/blog" = displayLang === "en" ? "/en/blog" : "/ar/blog";
   const post = postPath ? BLOG_POSTS.find((p) => p.path === postPath) : undefined;
   const related = post
-    ? BLOG_POSTS.filter((p) => p.lang === post.lang && p.id !== post.id)
+    ? livePosts().filter((p) => p.lang === post.lang && p.id !== post.id)
         .sort((a, b) => b.published.localeCompare(a.published))
         .slice(0, 3)
     : [];

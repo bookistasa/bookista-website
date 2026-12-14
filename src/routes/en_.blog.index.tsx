@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { BlogHome } from "@/components/site/BlogHome";
-import { BLOG_POSTS } from "@/lib/blog";
+import { livePosts } from "@/lib/blog";
 
 const TITLE = "Bookista Blog | Ideas and News About the Workplace";
 const DESCRIPTION = "The Bookista Blog: ideas and news about the workplace in Saudi Arabia, from internal communications and recognition guides to employee news.";
@@ -15,7 +15,7 @@ const BLOG_JSON_LD = {
   url: URL,
   inLanguage: "en-SA",
   publisher: { "@type": "Organization", name: "Bookista", alternateName: "بوكيستا", url: "https://bookista.sa/" },
-  blogPost: BLOG_POSTS.filter((p) => p.lang === "en").map((p) => ({
+  blogPost: livePosts().filter((p) => p.lang === "en").map((p) => ({
     "@type": "BlogPosting",
     headline: p.title,
     description: p.excerpt,

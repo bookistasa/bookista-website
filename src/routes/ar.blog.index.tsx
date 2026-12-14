@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { BlogHome } from "@/components/site/BlogHome";
-import { BLOG_POSTS } from "@/lib/blog";
+import { livePosts } from "@/lib/blog";
 
 const TITLE = "مدونة بوكيستا | أفكار وأخبار تهم بيئة العمل";
 const DESCRIPTION = "مدونة بوكيستا: أفكار وأخبار تهم بيئة العمل في السعودية، من أدلة التواصل الداخلي وتقدير الموظفين إلى أخبار الموظفين.";
@@ -15,7 +15,7 @@ const BLOG_JSON_LD = {
   url: URL,
   inLanguage: "ar-SA",
   publisher: { "@type": "Organization", name: "Bookista", alternateName: "بوكيستا", url: "https://bookista.sa/" },
-  blogPost: BLOG_POSTS.filter((p) => p.lang === "ar").map((p) => ({
+  blogPost: livePosts().filter((p) => p.lang === "ar").map((p) => ({
     "@type": "BlogPosting",
     headline: p.title,
     description: p.excerpt,
