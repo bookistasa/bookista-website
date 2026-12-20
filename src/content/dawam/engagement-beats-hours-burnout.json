@@ -1,0 +1,88 @@
+{
+  "id": "engagement-beats-hours-burnout",
+  "published": "2026-12-28",
+  "publishAt": "2026-12-28T12:30:00+03:00",
+  "tag": "studies",
+  "ar": {
+    "title": "اللي يحرقك مو كثر ساعات الشغل، اللي يحرقك إنك مو متحمس لشغلك",
+    "excerpt": "والموظف المتحمس لشغله أقل عرضة للاحتراق الوظيفي بـ67%.",
+    "imageAlt": "موظف سعودي من الخلف واقف عند مكتب ويرسم أفكار على ورقة كبيرة.",
+    "story": {
+      "lead": "حسب Gallup، حماس الموظف لشغله له علاقة بالاحتراق الوظيفي أقوى بـ8.6 مرات من عدد ساعات الشغل، في استطلاع على أكثر من 21 ألف موظف بدوام كامل في أمريكا.",
+      "sections": [
+        {
+          "heading": "الحماس يحمي",
+          "paragraphs": [
+            "الموظفين المتحمسين لشغلهم أقل عرضة للاحتراق الوظيفي بـ67% مقارنة باللي مو متحمسين."
+          ]
+        },
+        {
+          "heading": "كم واحد محترق؟",
+          "paragraphs": [
+            "29% من الموظفين بدوام كامل في أمريكا يحسون بالاحتراق في الشغل دايماً أو غالباً، و72% يحسون فيه أحياناً على الأقل."
+          ]
+        },
+        {
+          "heading": "مين الأكثر احتراقاً؟",
+          "bullets": [
+            "جيل Z بنسبة 33%، والألفية 32%، وجيل X بنسبة 24%، وجيل الطفرة 19%.",
+            "المدراء 32%، والقادة 29%، والموظفين الأفراد 27%."
+          ]
+        },
+        {
+          "heading": "يدورون شغل ثاني",
+          "paragraphs": [
+            "74% من الموظفين المحترقين يدورون وظيفة ثانية أو يترقبونها، مقابل 45% من غيرهم."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "⁨Gallup⁩، 30 نوفمبر 2026",
+          "url": "https://www.gallup.com/workplace/716780/workers-report-frequent-burnout.aspx"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "It's not the hours that burn you out: engagement matters 8.6 times more",
+    "excerpt": "Engaged employees are 67% less likely to report burnout.",
+    "imageAlt": "A Saudi employee seen from behind at a standing desk sketching ideas on a large sheet of paper.",
+    "story": {
+      "lead": "Gallup finds employee engagement has an 8.6 times stronger relationship to burnout than hours worked, in a survey of more than 21,000 full-time US workers.",
+      "sections": [
+        {
+          "heading": "Engagement protects",
+          "paragraphs": [
+            "Engaged employees are 67% less likely to report burnout than those who are not engaged."
+          ]
+        },
+        {
+          "heading": "How many are burned out?",
+          "paragraphs": [
+            "29% of full-time US workers feel burned out at work very often or always, and 72% at least sometimes."
+          ]
+        },
+        {
+          "heading": "Who burns out most",
+          "bullets": [
+            "Gen Z 33%, Millennials 32%, Gen X 24%, Baby Boomers 19%.",
+            "Managers 32%, leaders 29%, individual contributors 27%."
+          ]
+        },
+        {
+          "heading": "Looking elsewhere",
+          "paragraphs": [
+            "74% of burned-out employees are actively looking or watching for another job, versus 45% of others."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Gallup, November 30, 2026",
+          "url": "https://www.gallup.com/workplace/716780/workers-report-frequent-burnout.aspx"
+        }
+      ]
+    }
+  }
+}
