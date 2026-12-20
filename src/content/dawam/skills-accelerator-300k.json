@@ -1,0 +1,86 @@
+{
+  "id": "skills-accelerator-300k",
+  "published": "2026-12-29",
+  "publishAt": "2026-12-29T19:30:00+03:00",
+  "tag": "local",
+  "ar": {
+    "title": "مسرّعة المهارات تدرّب أكثر من 300 ألف سعودي",
+    "excerpt": "ونسبة رضا المتدربين وصلت 95.6% بمتوسط تقييم 4.73 من 5.",
+    "imageAlt": "موظف سعودي من الخلف يكتب ملاحظات في قاعة تدريب فاضية أمام سبورة بيضاء.",
+    "story": {
+      "lead": "مبادرة «مسرّعة المهارات» من وزارة الموارد البشرية والتنمية الاجتماعية تستهدف تطوير مهارات أكثر من 300 ألف مستفيد من العاملين السعوديين في القطاع الخاص، حسب ما نشرته سبق.",
+      "sections": [
+        {
+          "heading": "رضا عالي",
+          "paragraphs": [
+            "نسبة رضا المتدربين وصلت 95.6%، بمتوسط تقييم 4.73 من 5، وارتفع مستوى اكتساب المعرفة المقاس 11.6%."
+          ]
+        },
+        {
+          "heading": "أكثر من 590 برنامج",
+          "paragraphs": [
+            "المبادرة قدّمت أكثر من 590 برنامج تدريبي في 10 قطاعات ذات أولوية، بالتعاون مع جهات حكومية ومنشآت خاصة ومنصات تعلّم ومزودين دوليين."
+          ]
+        },
+        {
+          "heading": "الذكاء الاصطناعي حاضر",
+          "paragraphs": [
+            "برنامج تنافسية مهارات الذكاء الاصطناعي سجّل فيه أكثر من 44 ألف متدرب، وشركاء المبادرة من القطاع الخاص تجاوزوا 35 شريك."
+          ]
+        },
+        {
+          "heading": "خدمات رقمية",
+          "paragraphs": [
+            "المبادرة تشمل المنصة الوطنية للمهارات وسجل المهارات اللي يوثّق المهارات والشهادات والخبرات، ويرتبط مع وزارة التعليم والتأمينات الاجتماعية والمؤسسة العامة للتدريب التقني والمهني."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "سبق، 19 أكتوبر 2026",
+          "url": "https://sabq.org/article/25natk4"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "The Skills Accelerator is training more than 300,000 Saudis",
+    "excerpt": "Trainee satisfaction reached 95.6%, with an average rating of 4.73 out of 5.",
+    "imageAlt": "A Saudi employee seen from behind taking notes in an empty training room facing a whiteboard.",
+    "story": {
+      "lead": "The Ministry of Human Resources and Social Development's Skills Accelerator aims to develop the skills of more than 300,000 Saudi private-sector workers, Sabq reported.",
+      "sections": [
+        {
+          "heading": "High satisfaction",
+          "paragraphs": [
+            "Trainee satisfaction reached 95.6%, with an average rating of 4.73 out of 5, and measured knowledge gain rose 11.6%."
+          ]
+        },
+        {
+          "heading": "More than 590 programs",
+          "paragraphs": [
+            "The initiative has offered more than 590 training programs across 10 priority sectors, working with government bodies, private companies, learning platforms and international providers."
+          ]
+        },
+        {
+          "heading": "AI skills",
+          "paragraphs": [
+            "Its AI skills competitiveness program drew more than 44,000 registrants, and the initiative has more than 35 private-sector partners."
+          ]
+        },
+        {
+          "heading": "Digital services",
+          "paragraphs": [
+            "It includes the National Skills Platform and a Skills Record that documents skills, certificates and experience, linked with the Ministry of Education, GOSI and TVTC."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sabq, October 19, 2026",
+          "url": "https://sabq.org/article/25natk4"
+        }
+      ]
+    }
+  }
+}
