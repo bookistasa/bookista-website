@@ -1,0 +1,78 @@
+{
+  "id": "on-the-job-training-2-percent",
+  "published": "2026-12-22",
+  "publishAt": "2026-12-22T19:30:00+03:00",
+  "tag": "local",
+  "ar": {
+    "title": "الشركات اللي فيها 50 موظف وأكثر ملزمة تدرّب 2% سنوياً",
+    "excerpt": "تدريب على رأس العمل للخريجين والباحثين عن عمل من المواطنين، من شهرين إلى 6 شهور.",
+    "imageAlt": "يدين بقفازات عمل تشير لأزرار لوحة تحكم في ورشة، ويد ثانية تمسك لوح ملاحظات فاضي.",
+    "story": {
+      "lead": "بقرار وزاري، منشآت القطاع الخاص اللي فيها 50 عامل وأكثر لازم تدرّب سنوياً خريجين وباحثين عن عمل من المواطنين بعدد لا يقل عن 2% من إجمالي موظفيها، حسب وزارة الموارد البشرية والتنمية الاجتماعية.",
+      "sections": [
+        {
+          "heading": "مدة التدريب",
+          "paragraphs": [
+            "التدريب على رأس العمل مدته من شهرين إلى 6 شهور، بعقد موثّق في منصة قوى يحدد فترة التدريب ومراحله والمهارة أو المهنة المستهدفة وحقوق وواجبات الطرفين."
+          ]
+        },
+        {
+          "heading": "الشركات الكبيرة",
+          "paragraphs": [
+            "المنشآت اللي فيها 5 آلاف عامل وأكثر ملزمة تدرّب 100 متدرب سنوياً، والالتزام ما يزيد مع زيادة عدد الموظفين."
+          ]
+        },
+        {
+          "heading": "التزامات المنشأة",
+          "bullets": [
+            "توفير برامج تدريب عملية والأدوات اللازمة.",
+            "تقارير دورية عن أداء المتدرب.",
+            "شهادة إتمام فيها مدة التدريب والمهارات اللي اكتسبها المتدرب."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "وزارة الموارد البشرية والتنمية الاجتماعية، 17 فبراير 2026",
+          "url": "https://www.hrsd.gov.sa/node/5579886"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Companies with 50 or more staff must train 2% a year",
+    "excerpt": "On-the-job training for citizen graduates and job seekers, lasting two to six months.",
+    "imageAlt": "Gloved hands pointing at buttons on a workshop control panel, another hand holding a blank clipboard.",
+    "story": {
+      "lead": "Under a ministerial decision, private-sector establishments with 50 or more workers must each year train citizen graduates and job seekers equal to at least 2% of their total workforce, according to the Ministry of Human Resources and Social Development.",
+      "sections": [
+        {
+          "heading": "Length of training",
+          "paragraphs": [
+            "The on-the-job training lasts between two and six months, under a contract documented on the Qiwa platform that sets out the period, its stages, the target skill or profession and both parties' rights and duties."
+          ]
+        },
+        {
+          "heading": "Large employers",
+          "paragraphs": [
+            "Establishments with 5,000 or more workers must train 100 people a year, and the requirement does not rise with headcount."
+          ]
+        },
+        {
+          "heading": "Employer duties",
+          "bullets": [
+            "Provide practical training programs and the equipment needed.",
+            "Issue periodic performance reports.",
+            "Give a completion certificate stating the duration and skills gained."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Human Resources and Social Development, February 17, 2026",
+          "url": "https://www.hrsd.gov.sa/node/5579886"
+        }
+      ]
+    }
+  }
+}

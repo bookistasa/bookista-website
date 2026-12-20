@@ -1,0 +1,74 @@
+{
+  "id": "ai-optimism-gap-41-points",
+  "published": "2026-12-23",
+  "publishAt": "2026-12-23T12:30:00+03:00",
+  "tag": "ai",
+  "ar": {
+    "title": "قادة الشركات متفائلين بالذكاء الاصطناعي أكثر من الموظفين بـ41 نقطة",
+    "excerpt": "أكثر من ثلثين القادة يتوقعون وضعهم المالي يتحسن بسببه خلال 5 سنوات، مقابل 27% بس من الموظفين.",
+    "imageAlt": "موظفة سعودية بعباية سوداء من الخلف تستخدم مساعد ذكاء اصطناعي على اللابتوب في مكتبها.",
+    "story": {
+      "lead": "حسب استطلاع Milken Institute و Harris Poll اللي نقلته نيويورك تايمز، أكثر من ثلثين قادة الشركات في أمريكا يتوقعون إن وضعهم المالي بيتحسن بسبب الذكاء الاصطناعي خلال 5 سنوات، مقابل 27% بس من القوى العاملة، بفرق 41 نقطة.",
+      "sections": [
+        {
+          "heading": "الشغل تغيّر؟",
+          "paragraphs": [
+            "تقرير من كلية وارتون لقى إن 73% من القادة يقولون الذكاء الاصطناعي «غيّر طريقة الشغل بشكل كبير»، مقابل 58% من الموظفين في المستويات المبتدئة والمتوسطة."
+          ]
+        },
+        {
+          "heading": "الشفافية",
+          "paragraphs": [
+            "في استطلاع من BCG، 40% من الموظفين قالوا إن الرئيس التنفيذي «ما كان شفاف كفاية» عن أثر الذكاء الاصطناعي على دورهم."
+          ]
+        },
+        {
+          "heading": "والرؤساء التنفيذيين؟",
+          "paragraphs": [
+            "15% بس من الرؤساء التنفيذيين قلقين إن طريقتهم في الذكاء الاصطناعي ممكن تضعف ثقة الموظفين، حسب BCG."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "⁨The New York Times⁩ (عبر ⁨The Star⁩)، 29 أكتوبر 2026",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/10/29/ceos-say-the-ai-rollout-is-going-well-employees-feel-differently"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Business leaders are 41 points more optimistic about AI than their employees",
+    "excerpt": "More than two-thirds of leaders expect AI to leave them better off in five years, versus 27% of workers.",
+    "imageAlt": "A Saudi woman in a black abaya seen from behind using an AI assistant on her laptop at the office.",
+    "story": {
+      "lead": "In the Milken Institute–Harris Poll Listening Project, reported by The New York Times, more than two-thirds of US business leaders expect to be better off financially in five years because of AI, versus just 27% of the US workforce: a 41-point gap.",
+      "sections": [
+        {
+          "heading": "Has work changed?",
+          "paragraphs": [
+            "A Wharton School report found 73% of leaders say AI has \"significantly changed the way work is done,\" versus 58% of entry- and mid-level employees."
+          ]
+        },
+        {
+          "heading": "Transparency",
+          "paragraphs": [
+            "In a BCG survey, 40% of workers said their CEO \"has not been transparent enough\" about AI's impact on their role."
+          ]
+        },
+        {
+          "heading": "And CEOs?",
+          "paragraphs": [
+            "Only 15% of CEOs were concerned their AI approach could erode employee trust, according to BCG."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "The New York Times (via The Star), October 29, 2026",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/10/29/ceos-say-the-ai-rollout-is-going-well-employees-feel-differently"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "finance-jobs-saudization-50",
+  "published": "2026-12-27",
+  "publishAt": "2026-12-27T19:30:00+03:00",
+  "tag": "local",
+  "ar": {
+    "title": "17 مهنة مالية في القطاع الخاص توطينها يوصل 50%",
+    "excerpt": "يبدأ التطبيق من 23 مايو 2027، بعد مهلة 6 شهور للمنشآت.",
+    "imageAlt": "موظف سعودي من الخلف أمام شاشتين فيها رسوم بيانية مالية في مكتب بنك.",
+    "story": {
+      "lead": "وزارة الموارد البشرية والتنمية الاجتماعية، بالشراكة مع الهيئة السعودية للمراجعين والمحاسبين، أقرّت توطين 17 مهنة مالية في القطاع الخاص بنسبة 50%، حسب سبق.",
+      "sections": [
+        {
+          "heading": "متى يبدأ؟",
+          "paragraphs": [
+            "القرار يبدأ تطبيقه في 23 مايو 2027، والمنشآت أخذت مهلة 6 شهور من تاريخ إطلاقه قبل بدء النفاذ."
+          ]
+        },
+        {
+          "heading": "مين يشمل؟",
+          "paragraphs": [
+            "يسري القرار على منشآت القطاع الخاص اللي يعمل فيها عاملان أو أكثر في المهن المستهدفة."
+          ]
+        },
+        {
+          "heading": "من المهن المشمولة",
+          "bullets": [
+            "أخصائي تحليل مالي",
+            "مدير استثمار",
+            "أخصائي خزينة",
+            "مدير ائتمان",
+            "محقق مالي",
+            "مستشار استثمار",
+            "مستشار مالي"
+          ]
+        },
+        {
+          "heading": "حوافز للمنشآت",
+          "paragraphs": [
+            "الدعم يشمل استقطاب الكفاءات الوطنية وترشيحها، والتدريب والتأهيل، ودعم التوظيف والاستقرار الوظيفي، والأولوية في برامج التوطين."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "سبق، 22 نوفمبر 2026",
+          "url": "https://sabq.org/article/6gk03e6"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Saudization of 17 finance jobs in the private sector reaches 50%",
+    "excerpt": "It applies from May 23, 2027, after a six-month grace period.",
+    "imageAlt": "A Saudi employee seen from behind at two monitors showing financial charts in a bank office.",
+    "story": {
+      "lead": "The Ministry of Human Resources and Social Development, with the Saudi Organization for Chartered and Professional Accountants, has set a 50% Saudization rate for 17 finance professions in the private sector, Sabq reported.",
+      "sections": [
+        {
+          "heading": "When",
+          "paragraphs": [
+            "The decision takes effect on May 23, 2027, after a six-month grace period from its launch."
+          ]
+        },
+        {
+          "heading": "Who it covers",
+          "paragraphs": [
+            "It applies to private-sector establishments employing two or more workers in the targeted professions."
+          ]
+        },
+        {
+          "heading": "Some of the professions",
+          "bullets": [
+            "Financial analysis specialist",
+            "Investment manager",
+            "Treasury specialist",
+            "Credit manager",
+            "Financial investigator",
+            "Investment advisor",
+            "Financial advisor"
+          ]
+        },
+        {
+          "heading": "Support for employers",
+          "paragraphs": [
+            "Incentives include recruiting and nominating national talent, training, employment and job-stability support, and priority access to Saudization programs."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sabq, November 22, 2026",
+          "url": "https://sabq.org/article/6gk03e6"
+        }
+      ]
+    }
+  }
+}

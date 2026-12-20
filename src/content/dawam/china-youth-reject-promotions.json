@@ -1,0 +1,74 @@
+{
+  "id": "china-youth-reject-promotions",
+  "published": "2026-12-23",
+  "publishAt": "2026-12-23T19:30:00+03:00",
+  "tag": "weird",
+  "ar": {
+    "title": "شباب في الصين يرفضون الترقيات عشان يبعدون عن ضغط الشغل",
+    "excerpt": "وصار لها اسم: «التخلي الواعي عن المنصب»، ومنشوراتها تجاوزت 40 مليون مشاهدة.",
+    "imageAlt": "موظف شاب من الخلف يرجع ظهره على الكرسي ويديه خلف راسه في مكتب بالليل.",
+    "story": {
+      "lead": "موظفين شباب في الصين صاروا يرفضون الترقيات عشان يبعدون عن ضغط الشركات، في ترند اسمه «التخلي الواعي عن المنصب» (Conscious unbossing)، حسب South China Morning Post.",
+      "sections": [
+        {
+          "heading": "40 مليون مشاهدة",
+          "paragraphs": [
+            "المنشورات عن الترند على منصات التواصل في الصين تجاوزت 40 مليون مشاهدة."
+          ]
+        },
+        {
+          "heading": "نصوص جاهزة للرفض",
+          "paragraphs": [
+            "الموظفين يتبادلون نصوص جاهزة لرفض الترقية: يشكرون المدير، ويقولون إنهم مو جاهزين كفاية للدور، ويطلبون راتب أو تقدير أفضل في وظيفتهم الحالية."
+          ]
+        },
+        {
+          "heading": "مقياس نجاح مختلف",
+          "paragraphs": [
+            "الترند يتحدى فكرة إن الترقية هي المقياس الأساسي للنجاح، ويفضّل أصحابه الراتب والتقدير على التقدم الوظيفي."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "⁨South China Morning Post⁩، سبتمبر 2026",
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3367390/conscious-unbossing-china-youth-reject-promotions-avoid-intense-corporate-stress"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Young workers in China are turning down promotions to escape work stress",
+    "excerpt": "The trend has a name, \"conscious unbossing,\" and related posts have passed 40 million views.",
+    "imageAlt": "A young office worker seen from behind leaning back with his hands behind his head in an office at night.",
+    "story": {
+      "lead": "Young employees in China are increasingly declining promotions to avoid intense corporate stress, a trend called \"conscious unbossing,\" the South China Morning Post reports.",
+      "sections": [
+        {
+          "heading": "40 million views",
+          "paragraphs": [
+            "Related posts on mainland social media have drawn more than 40 million views."
+          ]
+        },
+        {
+          "heading": "Scripts for saying no",
+          "paragraphs": [
+            "Workers share scripts for turning down a promotion: thank the manager, say they don't feel ready enough for the role, and ask for better pay or recognition in their current job."
+          ]
+        },
+        {
+          "heading": "A different measure of success",
+          "paragraphs": [
+            "The trend challenges the idea that advancement is the main measure of success, putting pay and recognition ahead of climbing the ladder."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "South China Morning Post, September 2026",
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3367390/conscious-unbossing-china-youth-reject-promotions-avoid-intense-corporate-stress"
+        }
+      ]
+    }
+  }
+}

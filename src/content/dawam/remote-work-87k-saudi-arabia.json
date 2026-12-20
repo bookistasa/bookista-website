@@ -1,0 +1,90 @@
+{
+  "id": "remote-work-87k-saudi-arabia",
+  "published": "2026-12-30",
+  "publishAt": "2026-12-30T12:30:00+03:00",
+  "tag": "numbers",
+  "ar": {
+    "title": "أكثر من 87 ألف شخص في السعودية يشتغلون عن بُعد",
+    "excerpt": "وأكثر من 119 ألف عامل حر نشط، حسب مؤشرات منظومة الموارد البشرية حتى الربع الثالث 2026.",
+    "imageAlt": "امرأة سعودية بعباية بيج من الخلف تشتغل على لابتوب عند شباك في صالة بيت.",
+    "story": {
+      "lead": "حسب مؤشرات منظومة الموارد البشرية والتنمية الاجتماعية حتى نهاية الربع الثالث من 2026، وصل عدد العاملين في العمل عن بُعد إلى 87,154 عامل، حسب صحيفة الجزيرة.",
+      "sections": [
+        {
+          "heading": "العمل الحر",
+          "paragraphs": [
+            "عدد العاملين الأحرار النشطين تجاوز 119 ألف."
+          ]
+        },
+        {
+          "heading": "العمل المرن",
+          "paragraphs": [
+            "11,214 عامل في العمل المرن."
+          ]
+        },
+        {
+          "heading": "دعم هدف",
+          "paragraphs": [
+            "أكثر من 406 آلاف مواطن ومواطنة توظفوا بدعم صندوق تنمية الموارد البشرية (هدف) حتى نهاية أغسطس 2026."
+          ]
+        },
+        {
+          "heading": "أرقام ثانية من المنظومة",
+          "bullets": [
+            "أكثر من 2.69 مليون سعودي وسعودية في القطاع الخاص.",
+            "البطالة بين السعوديين 6.5% في الربع الثاني 2026.",
+            "مشاركة السعوديات في القوى العاملة 33.7%."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "صحيفة الجزيرة، 25 نوفمبر 2026",
+          "url": "https://www.al-jazirahonline.com/2026/11/25/553578/"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "More than 87,000 people in Saudi Arabia work remotely",
+    "excerpt": "And more than 119,000 active freelancers, according to HR system indicators through Q3 2026.",
+    "imageAlt": "A Saudi woman in a beige abaya seen from behind working on a laptop by a window in her living room.",
+    "story": {
+      "lead": "According to the human resources and social development system's indicators through the third quarter of 2026, 87,154 workers were in remote work, Al-Jazirah reported.",
+      "sections": [
+        {
+          "heading": "Freelancing",
+          "paragraphs": [
+            "Active freelancers passed 119,000."
+          ]
+        },
+        {
+          "heading": "Flexible work",
+          "paragraphs": [
+            "11,214 people work under the flexible work scheme."
+          ]
+        },
+        {
+          "heading": "Hadaf support",
+          "paragraphs": [
+            "More than 406,000 Saudi men and women were employed with support from the Human Resources Development Fund (Hadaf) by the end of August 2026."
+          ]
+        },
+        {
+          "heading": "Other indicators",
+          "bullets": [
+            "More than 2.69 million Saudis work in the private sector.",
+            "Saudi unemployment was 6.5% in Q2 2026.",
+            "Saudi women's labor force participation was 33.7%."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Al-Jazirah, November 25, 2026",
+          "url": "https://www.al-jazirahonline.com/2026/11/25/553578/"
+        }
+      ]
+    }
+  }
+}

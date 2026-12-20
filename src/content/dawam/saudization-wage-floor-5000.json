@@ -1,0 +1,82 @@
+{
+  "id": "saudization-wage-floor-5000",
+  "published": "2026-12-29",
+  "publishAt": "2026-12-29T19:30:00+03:00",
+  "tag": "local",
+  "ar": {
+    "title": "أقل راتب يُحتسب فيه السعودي في التوطين يصير 5 آلاف ريال",
+    "excerpt": "من 25 أبريل 2027، ثم 6 آلاف ريال من 25 أبريل 2028.",
+    "imageAlt": "يدين بأكمام ثوب أبيض تمسك جوال عليه إشعار ملون، وجنبها كوب قهوة ودفتر على مكتب خشب.",
+    "story": {
+      "lead": "كشف نائب وزير الموارد البشرية والتنمية الاجتماعية لشؤون العمل الدكتور عبدالله أبو اثنين إن الحد الأدنى للأجر اللي يُحتسب فيه السعودي في نسب التوطين بيرتفع على مرحلتين، حسب عكاظ.",
+      "sections": [
+        {
+          "heading": "المرحلة الأولى",
+          "paragraphs": [
+            "من 25 أبريل 2027 يرتفع الحد الأدنى إلى 5 آلاف ريال، مع مهلة 6 شهور للمنشآت قبل التطبيق."
+          ]
+        },
+        {
+          "heading": "المرحلة الثانية",
+          "paragraphs": [
+            "من 25 أبريل 2028 يرتفع إلى 6 آلاف ريال، مع مهلة 12 شهر قبل التطبيق."
+          ]
+        },
+        {
+          "heading": "5 فئات",
+          "bullets": [
+            "العاملين بدوام كامل",
+            "العاملين بدوام جزئي",
+            "العمل المرن",
+            "الطلاب العاملين بدوام جزئي",
+            "الأشخاص ذوي الإعاقة القادرين على العمل"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "عكاظ، 26 أكتوبر 2026",
+          "url": "https://www.okaz.com.sa/economy/na/2272519"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "The minimum wage counted for Saudization rises to SR5,000",
+    "excerpt": "From April 25, 2027, then SR6,000 from April 25, 2028.",
+    "imageAlt": "Hands in white thobe sleeves holding a phone with a colourful notification, next to a coffee and a notebook on a wooden desk.",
+    "story": {
+      "lead": "Deputy Minister of Human Resources for Labor Affairs Dr. Abdullah Abu Athnain said the minimum wage at which a Saudi employee counts toward Saudization quotas will rise in two phases, Okaz reported.",
+      "sections": [
+        {
+          "heading": "Phase one",
+          "paragraphs": [
+            "From April 25, 2027, the minimum rises to SR5,000, with a six-month grace period for employers."
+          ]
+        },
+        {
+          "heading": "Phase two",
+          "paragraphs": [
+            "From April 25, 2028, it rises to SR6,000, with a 12-month grace period."
+          ]
+        },
+        {
+          "heading": "Five categories",
+          "bullets": [
+            "Full-time workers",
+            "Part-time workers",
+            "Flexible-work workers",
+            "Working students on part-time contracts",
+            "People with disabilities who are able to work"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Okaz, October 26, 2026",
+          "url": "https://www.okaz.com.sa/economy/na/2272519"
+        }
+      ]
+    }
+  }
+}

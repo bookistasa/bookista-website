@@ -1,0 +1,88 @@
+{
+  "id": "english-matters-more-92-percent",
+  "published": "2026-12-24",
+  "publishAt": "2026-12-24T19:30:00+03:00",
+  "tag": "growth",
+  "ar": {
+    "title": "92% من مسؤولي الموارد البشرية في السعودية يشوفون الإنجليزي صار أهم من قبل 5 سنوات",
+    "excerpt": "و9 من كل 10 في 17 دولة يقولون إتقان الإنجليزي ضروري لنجاح الشركة.",
+    "imageAlt": "موظف سعودي من الخلف يقف أمام سبورة بيضاء عليها مخططات وفقاعات كلام.",
+    "story": {
+      "lead": "حسب تقرير ETS العالمي لمهارات الإنجليزي (TOEIC)، 92% من المشاركين في السعودية يقولون إن إتقان الموظفين للإنجليزي صار أهم الحين مما كان قبل 5 سنوات.",
+      "sections": [
+        {
+          "heading": "ضروري لنجاح الشركة",
+          "paragraphs": [
+            "9 من كل 10 من صنّاع القرار في الموارد البشرية في 17 دولة يقولون إن إتقان الإنجليزي ضروري لنجاح المنشأة."
+          ]
+        },
+        {
+          "heading": "والذكاء الاصطناعي؟",
+          "paragraphs": [
+            "تقريباً 9 من كل 10 يقولون إن الإنجليزي لازم عشان تستخدم واجهات الذكاء الاصطناعي، وتقريباً 6 من كل 10 يقولون إن الذكاء الاصطناعي ما يعوّض ضعف مهارة الموظف."
+          ]
+        },
+        {
+          "heading": "تكلفة ضعف اللغة",
+          "bullets": [
+            "83% يقولون إن توظيف مرشحين إنجليزيهم ضعيف يكلّف المنشأة.",
+            "74% يقولون إن سوء التواصل بسبب ضعف اللغة أثّر على علاقتهم بالعملاء."
+          ]
+        },
+        {
+          "heading": "استثمار متوقع",
+          "paragraphs": [
+            "84% يتوقعون إن الشركات في بلدانهم بتستثمر في اختبارات اللغة وتعليم الموظفين خلال 5 سنوات. ومع ذلك، يقول التقرير إن العربي يبقى أساس هوية المنطقة وثقافة الأعمال والتعامل مع العملاء فيها."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "⁨Arab News⁩، 26 مايو 2026",
+          "url": "https://www.arabnews.com/node/2645039"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "92% of HR decision-makers in Saudi Arabia say English matters more than five years ago",
+    "excerpt": "And nine in 10 across 17 countries say English proficiency is critical to success.",
+    "imageAlt": "A Saudi employee seen from behind standing at a whiteboard covered with diagrams and speech bubbles.",
+    "story": {
+      "lead": "According to ETS's TOEIC Global English Skills Report, 92% of Saudi respondents say employees' English proficiency is more important now than five years ago.",
+      "sections": [
+        {
+          "heading": "Critical to success",
+          "paragraphs": [
+            "Nine in 10 HR decision-makers across 17 countries say English proficiency is critical to organizational success."
+          ]
+        },
+        {
+          "heading": "And AI?",
+          "paragraphs": [
+            "Roughly nine in 10 say English skills are necessary to use AI interfaces, and about six in 10 say AI cannot make up for a worker's lack of competency."
+          ]
+        },
+        {
+          "heading": "The cost of weak English",
+          "bullets": [
+            "83% say hiring candidates with insufficient English imposes costs on organizations.",
+            "74% say miscommunication from limited English strained client relationships."
+          ]
+        },
+        {
+          "heading": "Investment ahead",
+          "paragraphs": [
+            "84% expect companies in their countries to invest in English assessments and employee education within five years. The report also notes that Arabic remains fundamental to the region's identity, business culture and customer engagement."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Arab News, May 26, 2026",
+          "url": "https://www.arabnews.com/node/2645039"
+        }
+      ]
+    }
+  }
+}

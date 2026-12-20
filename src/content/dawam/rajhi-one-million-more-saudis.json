@@ -1,0 +1,74 @@
+{
+  "id": "rajhi-one-million-more-saudis",
+  "published": "2026-12-28",
+  "publishAt": "2026-12-28T19:30:00+03:00",
+  "tag": "quotes",
+  "ar": {
+    "title": "الراجحي: عدد السعوديين في سوق العمل زاد مليون خلال 5 سنوات",
+    "excerpt": "من 1.7 مليون قبل 5 سنوات إلى 2.7 مليون، وتنفيذ 97% من استراتيجية سوق العمل.",
+    "imageAlt": "موظف سعودي من الخلف على شرفة مكتب يطل على أبراج الرياض ومعه كوب قهوة.",
+    "story": {
+      "lead": "قال وزير الموارد البشرية والتنمية الاجتماعية أحمد الراجحي في منتدى الرياض الاقتصادي إن عدد السعوديين في سوق العمل ارتفع من 1.7 مليون قبل 5 سنوات إلى 2.7 مليون حالياً، حسب صحيفة مال.",
+      "sections": [
+        {
+          "heading": "97% من الاستراتيجية",
+          "paragraphs": [
+            "قال الوزير إن نسبة تنفيذ استراتيجية سوق العمل بلغت 97% بعد مرور 6 سنوات على إطلاقها."
+          ]
+        },
+        {
+          "heading": "المرأة في سوق العمل",
+          "paragraphs": [
+            "مشاركة المرأة في سوق العمل ارتفعت من 17% قبل إطلاق الاستراتيجية إلى 37% حالياً، متجاوزة مستهدف رؤية 2030 اللي كان 30%، وولي العهد رفع المستهدف إلى 40%."
+          ]
+        },
+        {
+          "heading": "مجالس قطاعية",
+          "paragraphs": [
+            "ذكر الوزير وجود 16 مجلس قطاعي، عضويتها مناصفة بين القطاعين العام والخاص."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "صحيفة مال، 12 أكتوبر 2026",
+          "url": "https://maaal.com/news/short/4zrvw"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Al-Rajhi: one million more Saudis in the labor market in five years",
+    "excerpt": "From 1.7 million five years ago to 2.7 million today, with 97% of the labor market strategy done.",
+    "imageAlt": "A Saudi employee seen from behind on an office terrace overlooking Riyadh's towers, holding a coffee.",
+    "story": {
+      "lead": "Human Resources and Social Development Minister Ahmed Al-Rajhi told the Riyadh Economic Forum that the number of Saudis in the labor market has risen from 1.7 million five years ago to 2.7 million today, Maaal reported.",
+      "sections": [
+        {
+          "heading": "97% of the strategy",
+          "paragraphs": [
+            "The minister said 97% of the labor market strategy has been implemented, six years after its launch."
+          ]
+        },
+        {
+          "heading": "Women at work",
+          "paragraphs": [
+            "Women's labor market participation rose from 17% before the strategy to 37% now, beating the Vision 2030 target of 30%, and the Crown Prince raised the target to 40%."
+          ]
+        },
+        {
+          "heading": "Sector councils",
+          "paragraphs": [
+            "He noted 16 sector councils, with membership split equally between the public and private sectors."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Maaal, October 12, 2026",
+          "url": "https://maaal.com/news/short/4zrvw"
+        }
+      ]
+    }
+  }
+}

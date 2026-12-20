@@ -1,0 +1,98 @@
+{
+  "id": "luxembourg-right-to-disconnect-fines",
+  "published": "2026-12-30",
+  "publishAt": "2026-12-30T19:30:00+03:00",
+  "tag": "global",
+  "ar": {
+    "title": "غرامة لين 25 ألف يورو على الشركات اللي ما تنظّم حق الموظف يفصل بعد الدوام",
+    "excerpt": "في لوكسمبورغ من يوليو 2026، والغرامة من 251 إلى 25 ألف يورو حسب حجم المخالفة.",
+    "imageAlt": "شخص من الخلف يقرأ كتاب على كنبة بالمساء، وقدامه لابتوب مقفل وجوال مقلوب على الطاولة.",
+    "story": {
+      "lead": "من يوليو 2026، صار بإمكان مفتشية العمل في لوكسمبورغ تغرّم الشركات اللي ما تنظّم حق الموظفين في الانفصال عن الشغل بعد الدوام، بغرامات إدارية من 251 إلى 25 ألف يورو، حسب Paperjam.",
+      "sections": [
+        {
+          "heading": "وش المطلوب من الشركات؟",
+          "bullets": [
+            "سياسة واضحة لترتيبات الانفصال بعد الدوام.",
+            "إجراءات تقنية، وتوعية، وتدريب.",
+            "قواعد للاستثناءات وتعويضها."
+          ]
+        },
+        {
+          "heading": "مين يشمل؟",
+          "paragraphs": [
+            "القانون يخص الموظفين اللي يستخدمون أدوات رقمية في شغلهم، ويشمل العاملين عن بُعد. وحسب Lockton، يطبق على الشركات اللي فيها 15 موظف وأكثر."
+          ]
+        },
+        {
+          "heading": "أمثلة",
+          "paragraphs": [
+            "رسائل تيمز الساعة 10 بالليل، وإشعارات واتساب في الويكند، ومكالمات «سريعة» في الإجازات."
+          ]
+        },
+        {
+          "heading": "مو حق مطلق",
+          "paragraphs": [
+            "فيه استثناءات للطوارئ الحقيقية مثل حوادث الأمن السيبراني والأعطال الحرجة واستمرارية الأعمال."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "⁨Paperjam⁩، يونيو 2026",
+          "url": "https://en.paperjam.lu/article/emails-teams-whatsapp-what-your-employer-needs-to-regulate"
+        },
+        {
+          "label": "⁨Lockton⁩، 10 يونيو 2026",
+          "url": "https://global.lockton.com/us/en/news-insights/luxembourg-enacts-right-to-disconnect"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Fines of up to €25,000 for companies that don't organize the right to disconnect",
+    "excerpt": "In Luxembourg from July 2026, with fines from €251 to €25,000 depending on the breach.",
+    "imageAlt": "A person seen from behind reading on a sofa in the evening, a closed laptop and a face-down phone on the table.",
+    "story": {
+      "lead": "Since July 2026, Luxembourg's labour inspectorate can fine companies that fail to organize employees' right to disconnect after working hours, with administrative fines from €251 to €25,000, Paperjam reports.",
+      "sections": [
+        {
+          "heading": "What employers must do",
+          "bullets": [
+            "Have a clear policy on how disconnection works.",
+            "Put technical measures, awareness and training in place.",
+            "Set rules for exceptions and how they are compensated."
+          ]
+        },
+        {
+          "heading": "Who it covers",
+          "paragraphs": [
+            "It concerns employees who use digital tools for work, including remote workers. According to Lockton, it applies to companies with 15 or more employees."
+          ]
+        },
+        {
+          "heading": "Examples",
+          "paragraphs": [
+            "Teams messages at 10 p.m., WhatsApp notifications at the weekend and \"quick\" calls during holidays."
+          ]
+        },
+        {
+          "heading": "Not absolute",
+          "paragraphs": [
+            "Genuine emergencies, such as cybersecurity incidents, critical failures and business continuity, are exceptions."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Paperjam, June 2026",
+          "url": "https://en.paperjam.lu/article/emails-teams-whatsapp-what-your-employer-needs-to-regulate"
+        },
+        {
+          "label": "Lockton, June 10, 2026",
+          "url": "https://global.lockton.com/us/en/news-insights/luxembourg-enacts-right-to-disconnect"
+        }
+      ]
+    }
+  }
+}

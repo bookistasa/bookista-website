@@ -1,0 +1,86 @@
+{
+  "id": "brisk-walking-under-5000-steps",
+  "published": "2026-12-21",
+  "publishAt": "2026-12-21T19:30:00+03:00",
+  "tag": "health",
+  "ar": {
+    "title": "حتى مع أقل من 5 آلاف خطوة باليوم، المشي السريع مرتبط بخطر وفاة أقل",
+    "excerpt": "والأقل خطراً كانوا اللي يمشون من 7500 إلى 10 آلاف خطوة، مهما كانت سرعتهم.",
+    "imageAlt": "امرأة سعودية بعباية سوداء وحذاء رياضي أبيض تمشي بسرعة في ممشى حديقة وقت الغروب.",
+    "story": {
+      "lead": "دراسة نُشرت في مجلة British Journal of Sports Medicine على قرابة 70 ألف شخص بين 40 و69 سنة لقت إن المشي السريع مرتبط بخطر وفاة مبكرة أقل، حتى عند اللي يمشون أقل من 5 آلاف خطوة باليوم.",
+      "sections": [
+        {
+          "heading": "السرعة تفرق",
+          "paragraphs": [
+            "الباحثين قاسوا متوسط الخطوات في الدقيقة خلال أنشط نص ساعة في اليوم. عند اللي يمشون أقل من 5 آلاف خطوة، الخطوات الأسرع (من 60 إلى 90 خطوة في الدقيقة) كانت مرتبطة بخطر وفاة أقل من المشي الأبطأ."
+          ]
+        },
+        {
+          "heading": "الأقل خطراً",
+          "paragraphs": [
+            "المجموعة اللي تمشي من 7500 إلى 10 آلاف خطوة باليوم كانت الأقل في خطر الوفاة، مهما كانت سرعة مشيها."
+          ]
+        },
+        {
+          "heading": "من وراء الدراسة",
+          "paragraphs": [
+            "الدراسة لباحثين من أستراليا وإسبانيا، ومنهم الدكتور نيكولاس كوميل من جامعة موناش، اللي قال إن «سرعة الخطوات الأعلى كانت مرتبطة بخطر أقل للوفاة المبكرة»."
+          ]
+        },
+        {
+          "heading": "ملاحظة",
+          "paragraphs": [
+            "المشاركين احتاجوا يسجلون نشاطهم 3 أيام بس عشان يدخلون الدراسة."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "⁨ABC News⁩، 11 سبتمبر 2026",
+          "url": "https://www.goodmorningamerica.com/wellness/story/walking-briskly-lower-risk-death-adults-study-136332164"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Even under 5,000 steps a day, brisk walking is linked to a lower risk of death",
+    "excerpt": "The lowest risk was among people walking 7,500 to 10,000 steps, whatever their pace.",
+    "imageAlt": "A Saudi woman in a black abaya and white sneakers walking briskly along a park path at sunset.",
+    "story": {
+      "lead": "A study in the British Journal of Sports Medicine of about 70,000 adults aged 40 to 69 found that a faster walking pace was linked to a lower risk of premature death, even among people taking fewer than 5,000 steps a day.",
+      "sections": [
+        {
+          "heading": "Pace matters",
+          "paragraphs": [
+            "Researchers measured the average steps per minute during each person's most active 30 minutes. Among those under 5,000 steps a day, a faster cadence (60 to 90 steps a minute) was associated with lower death risk than a slower pace."
+          ]
+        },
+        {
+          "heading": "Lowest risk",
+          "paragraphs": [
+            "The group taking 7,500 to 10,000 steps a day had the lowest chance of death, regardless of pace."
+          ]
+        },
+        {
+          "heading": "Who did the study",
+          "paragraphs": [
+            "The researchers are from Australia and Spain. Dr. Nicholas Koemel of Monash University said \"a faster stepping pace was associated with lower risk of premature death.\""
+          ]
+        },
+        {
+          "heading": "A caveat",
+          "paragraphs": [
+            "Participants only needed to log three days of activity to qualify."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "ABC News, September 11, 2026",
+          "url": "https://www.goodmorningamerica.com/wellness/story/walking-briskly-lower-risk-death-adults-study-136332164"
+        }
+      ]
+    }
+  }
+}
