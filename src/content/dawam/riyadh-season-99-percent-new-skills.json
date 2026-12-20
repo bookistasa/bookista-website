@@ -1,0 +1,84 @@
+{
+  "id": "riyadh-season-99-percent-new-skills",
+  "published": "2026-12-22",
+  "publishAt": "2026-12-22T19:30:00+03:00",
+  "tag": "numbers",
+  "ar": {
+    "title": "99% من اللي اشتغلوا بموسم الرياض يقولون طلعوا بمهارات جديدة",
+    "excerpt": "أكثرها مهارة التواصل بنسبة 88%، حسب دراسة المنظمة العربية للسياحة عن موسم الرياض 2025.",
+    "imageAlt": "منظم بثوب أبيض وصديري أسود من الخلف يأشر للزوار في ممر مليان أنوار بموسم الرياض.",
+    "story": {
+      "lead": "دراسة من المنظمة العربية للسياحة، أعدتها مع S-Cube Consulting عن موسم الرياض 2025، لقت إن 99% من الموظفين اللي شملهم الاستطلاع قالوا إن شغلهم بالموسم طوّر مهاراتهم.",
+      "sections": [
+        {
+          "heading": "وش المهارات؟",
+          "bullets": [
+            "التواصل: 88%.",
+            "حل المشكلات: 62%.",
+            "خدمة العملاء: 53%."
+          ],
+          "paragraphs": [
+            "كل موظف يقدر يختار أكثر من مهارة."
+          ]
+        },
+        {
+          "heading": "وأرقام ثانية من الدراسة",
+          "bullets": [
+            "كل ريال انصرف على موسم الرياض 2025 حقق قيمة اجتماعية تقديرها 5.80 ريال.",
+            "19% من الموظفين قالوا إن فرصهم المهنية تحسنت.",
+            "77% من أصحاب الأعمال قالوا إن المشاركة قوّت حضور علامتهم التجارية."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Saudi Gazette، 13 ديسمبر 2026",
+          "url": "https://saudigazette.com.sa/article/666931/saudi-arabia/study-every-riyal-invested-in-riyadh-season-2025-generates-sr58-in-social-value"
+        },
+        {
+          "label": "House of Saud، 17 ديسمبر 2026",
+          "url": "https://houseofsaud.com/riyadh-season-2025-social-return-jobs-business-revenue/"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "99% of Riyadh Season workers say they came away with new skills",
+    "excerpt": "Communication topped the list at 88%, according to an Arab Tourism Organization study of Riyadh Season 2025.",
+    "imageAlt": "An organizer in a white thobe and black vest, seen from behind, pointing the way for visitors on a brightly lit Riyadh Season walkway.",
+    "story": {
+      "lead": "A study by the Arab Tourism Organization, prepared with S-Cube Consulting, found that 99% of surveyed employees at Riyadh Season 2025 said the work helped them develop skills.",
+      "sections": [
+        {
+          "heading": "Which skills?",
+          "bullets": [
+            "Communication: 88%.",
+            "Problem-solving: 62%.",
+            "Customer service: 53%."
+          ],
+          "paragraphs": [
+            "Respondents could pick more than one."
+          ]
+        },
+        {
+          "heading": "Other findings",
+          "bullets": [
+            "Every riyal invested in Riyadh Season 2025 generated an estimated SR5.80 in social value.",
+            "19% of employees reported better career prospects.",
+            "77% of business owners said taking part strengthened their brand's presence."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Saudi Gazette, December 13, 2026",
+          "url": "https://saudigazette.com.sa/article/666931/saudi-arabia/study-every-riyal-invested-in-riyadh-season-2025-generates-sr58-in-social-value"
+        },
+        {
+          "label": "House of Saud, December 17, 2026",
+          "url": "https://houseofsaud.com/riyadh-season-2025-social-return-jobs-business-revenue/"
+        }
+      ]
+    }
+  }
+}

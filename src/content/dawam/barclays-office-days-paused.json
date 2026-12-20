@@ -1,0 +1,80 @@
+{
+  "id": "barclays-office-days-paused",
+  "published": "2026-12-31",
+  "publishAt": "2026-12-31T19:30:00+03:00",
+  "tag": "global",
+  "ar": {
+    "title": "بنك اقترح الدوام في المكتب 3 أيام، وبعد توقيع آلاف الموظفين وقّف القرار",
+    "excerpt": "بنك Barclays البريطاني، وطلب من موظفينه يكملون على نظامهم الحالي لين تحديث جديد بداية 2027.",
+    "imageAlt": "مكتب فاضي بالمساء فيه صف شاشات وكراسي، وموظف بمعطف وشنطة يمشي في الممر من الخلف.",
+    "story": {
+      "lead": "بنك Barclays البريطاني يراجع سياسة العمل المرن، حسب مذكرة داخلية شافتها رويترز، بعد ما اعترض آلاف الموظفين على خطة ترفع أيام الدوام في المكتب.",
+      "sections": [
+        {
+          "heading": "وش كانت الخطة؟",
+          "bullets": [
+            "الدوام في المكتب 3 أيام بالأسبوع على الأقل، بدل يومين.",
+            "بعض كبار الموظفين 4 أيام على الأقل.",
+            "تشمل بعض موظفي البنك في بريطانيا، وكل المدراء التنفيذيين حول العالم."
+          ]
+        },
+        {
+          "heading": "وش صار؟",
+          "paragraphs": [
+            "في سبتمبر وقّع آلاف الموظفين عريضة تحت مظلة نقابة Unite، وقالوا إن البنك ما قدّم مبرر مبني على أدلة لفوايد التغيير.",
+            "وبعدها قال متحدث باسم البنك إن الموظفين يكملون على ترتيبات دوامهم الحالية لين يجي تحديث جديد، والمذكرة وعدت بتحديث بداية السنة الجاية."
+          ]
+        },
+        {
+          "heading": "وغيره من البنوك؟",
+          "paragraphs": [
+            "Lloyds وNatWest يطلبون من أغلب موظفينهم يومين بالأسبوع على الأقل في المكتب."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "رويترز عبر Daily Maverick، 14 ديسمبر 2026",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-14-barclays-reviewing-return-to-office-policy-after-staff-backlash-memo-shows/"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "A bank proposed 3 office days a week, then paused it after thousands of staff signed a petition",
+    "excerpt": "Britain's Barclays told staff to keep their current arrangements until an update early in 2027.",
+    "imageAlt": "An empty office in the evening with rows of screens and chairs, and a man in a coat with a bag walking down the corridor.",
+    "story": {
+      "lead": "Barclays is reviewing its flexible working policy, according to an internal memo seen by Reuters, after thousands of staff objected to a plan to increase office days.",
+      "sections": [
+        {
+          "heading": "The plan",
+          "bullets": [
+            "At least three office days a week, up from two.",
+            "At least four days for some senior staff.",
+            "It covered some staff in Barclays' UK entities and all directors and managing directors globally."
+          ]
+        },
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "In September, thousands of staff signed a petition under the Unite union banner, saying the bank had not given an evidence-based rationale for the change.",
+            "A Barclays spokesperson said colleagues should continue with their current onsite arrangements until a further update, which the memo said would come early next year."
+          ]
+        },
+        {
+          "heading": "Other banks",
+          "paragraphs": [
+            "Lloyds and NatWest require most staff to be in the office at least two days a week."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reuters via Daily Maverick, December 14, 2026",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-14-barclays-reviewing-return-to-office-policy-after-staff-backlash-memo-shows/"
+        }
+      ]
+    }
+  }
+}

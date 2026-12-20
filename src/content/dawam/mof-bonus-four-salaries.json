@@ -1,0 +1,76 @@
+{
+  "id": "mof-bonus-four-salaries",
+  "published": "2026-12-20",
+  "publishAt": "2026-12-20T19:30:00+03:00",
+  "tag": "numbers",
+  "ar": {
+    "title": "مكافأة تصل لـ4 رواتب بالسنة للموظف اللي يساهم بزيادة إيرادات الدولة",
+    "excerpt": "مقترح من وزارة المالية، ومطروح لآراء العموم لين 1 يناير 2027.",
+    "imageAlt": "يدين موظف بثوب أبيض ماسكة جوال على مكتب خشب، وجنبه كوب قهوة ودفتر ومفاتيح.",
+    "story": {
+      "lead": "وزارة المالية طرحت تعديلات على اللائحة التنفيذية لنظام إيرادات الدولة، ومنها مكافأة للموظفين والعاملين السعوديين اللي يساهمون في زيادة إيرادات الدولة وتنميتها، حسب صحيفة المدينة.",
+      "sections": [
+        {
+          "heading": "كم المكافأة؟",
+          "bullets": [
+            "مكافأة الموظف الواحد ما تتجاوز ما يعادل 4 رواتب بالسنة.",
+            "لين 30% من الحوافز المالية تقدر تروح لمكافأة هالموظفين."
+          ]
+        },
+        {
+          "heading": "من وين تجي الحوافز؟",
+          "paragraphs": [
+            "الجهة الحكومية تاخذ 20% من الزيادة الفعلية في إيراداتها مقارنة بالسنة اللي قبلها، بدون الغرامات والجزاءات. والباقي يروح لتطوير الإيرادات والاستثمار وتدريب الموظفين."
+          ]
+        },
+        {
+          "heading": "وين وصل المقترح؟",
+          "paragraphs": [
+            "لسا مسودة. الوزارة تستقبل آراء العموم من 2 ديسمبر 2026 لين 1 يناير 2027."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "صحيفة المدينة، 3 ديسمبر 2026",
+          "url": "https://www.al-madina.com/article/1015737/محليات/4-رواتب-مكافأة-سنويا-للموظفين-المساهمين-بزيادة-إيرادات-الدولة"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "A bonus of up to 4 salaries a year for staff who help raise state revenue",
+    "excerpt": "A Ministry of Finance proposal, open for public comment until January 1, 2027.",
+    "imageAlt": "An employee's hands in a white thobe holding a phone on a wooden desk, next to a coffee mug, a notebook and keys.",
+    "story": {
+      "lead": "Saudi Arabia's Ministry of Finance has proposed amendments to the implementing regulations of the State Revenue Law, including a bonus for Saudi employees and workers who help increase and develop state revenue, Al-Madina reports.",
+      "sections": [
+        {
+          "heading": "How big is the bonus?",
+          "bullets": [
+            "One employee's bonus can't exceed the equivalent of 4 salaries a year.",
+            "Up to 30% of the financial incentives can go to rewarding these employees."
+          ]
+        },
+        {
+          "heading": "Where the incentives come from",
+          "paragraphs": [
+            "A government entity gets 20% of the actual increase in its revenue over the previous year, excluding fines and penalties. The rest goes to revenue and investment development and staff training."
+          ]
+        },
+        {
+          "heading": "Where it stands",
+          "paragraphs": [
+            "It is still a draft. The ministry is taking public comments from December 2, 2026 to January 1, 2027."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Al-Madina, December 3, 2026",
+          "url": "https://www.al-madina.com/article/1015737/محليات/4-رواتب-مكافأة-سنويا-للموظفين-المساهمين-بزيادة-إيرادات-الدولة"
+        }
+      ]
+    }
+  }
+}
